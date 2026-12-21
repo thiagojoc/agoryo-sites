@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rio &amp; Mato · Pesca e camping em Cuiabá</title>
+<meta name="description" content="Rio &amp; Mato: Shimano Point Oficial em Cuiabá. Equipamentos de pesca, caiaques, camping, airsoft e pressão no Campo Velho. Fale com a loja pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#10201a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310201a'/%3E%3Ctext x='32' y='46' font-family='Arial Narrow,Arial,sans-serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23e0692b'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#10201a;--ink:#eef1ea;--g:#8fa094;--acc:#e0692b;--line:rgba(238,241,234,.12);--deep:#0b1712}
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Barlow',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.cd{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.01em}
+.cd em{font-style:italic;color:var(--acc)}
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:inline-block}
+.k{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.32em;text-transform:uppercase;color:var(--acc);font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:24px}
+.k:before{content:'';width:26px;height:2px;background:currentColor}
+/* faixa */
+.pv{position:relative;z-index:60;background:var(--deep);color:var(--g);font-size:12.5px;text-align:center;padding:9px 5vw;border-bottom:1px solid var(--line)}
+.pv b{color:var(--ink);font-weight:600}
+nav{position:absolute;top:37px;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 5vw}
+.lg{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:26px;letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.lg b{color:var(--acc)}
+.nl{display:flex;gap:30px;font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.nl a{opacity:.7;transition:opacity .2s}.nl a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(238,241,234,.45);padding:14px 28px;border-radius:999px;font-family:'Barlow Condensed',sans-serif;font-size:16px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:background .3s,color .3s,border-color .3s;min-height:48px}
+.btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.f{background:var(--acc);border-color:var(--acc);color:#fff}.btn.f:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.s{padding:9px 18px;font-size:14px;min-height:42px}
+/* hero 3 camadas */
+.hero{height:100vh;min-height:620px;max-height:1000px;position:relative;overflow:hidden}
+.ly{position:absolute;left:0;right:0;will-change:transform}
+.l1{top:-12%;bottom:-12%;background:url(https://images.unsplash.com/photo-1769794305664-cfb57957246f?w=2200&q=80&auto=format&fit=crop) center/cover;filter:saturate(.75) brightness(.68) contrast(1.1)}
+.l1:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,32,26,.65),rgba(16,32,26,.15) 40%,rgba(16,32,26,.55))}
+.l2{bottom:-4%;height:62%}
+.l2 svg,.l3 svg{width:100%;height:100%;display:block}
+.l3{bottom:-2px;height:34%;z-index:4}
+.hero .tx{position:absolute;left:5vw;right:5vw;bottom:24%;z-index:3}
+.hero h1{font-size:clamp(66px,13.5vw,240px);line-height:.84;letter-spacing:-.015em}
+.hero .sub{position:absolute;left:5vw;right:5vw;bottom:6%;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.hero p{max-width:460px;font-size:17.5px;color:#cfd6cc}
+.hero .ac{display:flex;gap:12px;flex-wrap:wrap}
+/* linha de pesca */
+.main{position:relative}
+.fline{position:absolute;top:0;bottom:0;right:3.2vw;width:40px;z-index:6;pointer-events:none}
+.fline svg.ln-s{position:absolute;left:0;top:0;width:40px;height:100%}
+.fline .hook{position:absolute;left:0;top:0;width:40px;height:70px;margin-top:-6px}
+/* números */
+.nums{padding:140px 5vw 120px;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.st{padding:0 3vw;border-left:1px solid var(--line)}
+.st:first-child{padding-left:0;border-left:0}
+.st b{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:clamp(86px,11vw,190px);line-height:.82;letter-spacing:-.02em}
+.st b.tx{font-size:clamp(58px,7vw,124px);color:var(--acc);font-style:italic;line-height:.9;padding-top:.16em}
+.st>span{display:block;margin-top:18px;font-family:'Barlow Condensed',sans-serif;color:var(--g);font-size:16px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+/* seções */
+section{padding:140px 5vw;position:relative}
+h2{font-size:clamp(52px,7.4vw,132px);line-height:.86}
+.lead{font-size:18px;color:#c4ccc2;max-width:470px;margin-top:22px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;padding-right:40px}
+/* categorias */
+.grid{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:70px}
+.c{position:relative;overflow:hidden;border-radius:6px;min-height:360px;display:flex;align-items:flex-end;isolation:isolate}
+.c:nth-child(1){grid-row:span 2;min-height:740px}
+.c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.65) brightness(.62) contrast(1.08);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+.c:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,23,18,.92) 5%,rgba(11,23,18,.1) 60%)}
+.c:hover img{transform:scale(1.09);filter:saturate(.85) brightness(.72) contrast(1.08)}
+.c .in{padding:32px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.c .no{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.3em;color:var(--acc);font-weight:600}
+.c h3{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(44px,5vw,88px);line-height:.88;margin-top:8px}
+.c p{color:#c4ccc2;margin-top:8px;font-size:16px}
+.c .ar{flex:none;width:54px;height:54px;border-radius:50%;border:1px solid rgba(238,241,234,.4);display:grid;place-items:center;transition:background .3s,border-color .3s}
+.c .ar svg{width:18px;height:18px;stroke:var(--ink);fill:none;stroke-width:1.6}
+.c:hover .ar{background:var(--acc);border-color:var(--acc)}
+/* diferenciais */
+.difs{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:80px;border-top:1px solid var(--line)}
+.dif{padding:36px 3vw 10px 0}
+.dif+.dif{padding-left:3vw;border-left:1px solid var(--line)}
+.dif .n{font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.3em;color:var(--acc);font-weight:600}
+.dif h3{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(34px,3vw,50px);line-height:.95;margin-top:20px}
+.dif p{color:#aab8ad;margin-top:14px;font-size:17px;max-width:340px}
+/* visita */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:5vw;align-items:stretch}
+.info{margin-top:44px;border-top:1px solid var(--line)}
+.info div{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);font-size:17px}
+.info .l{font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--g);font-weight:600;padding-top:2px}
+.info a.u{color:var(--acc);border-bottom:1px solid currentColor}
+.map{border-radius:6px;overflow:hidden;position:relative;min-height:460px;background:#1a2d25;border:1px solid var(--line)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.9) contrast(.9) brightness(.85) sepia(.25) hue-rotate(60deg)}
+/* final */
+.end{min-height:min(100vh,960px);position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:120px 6vw}
+.end .im{position:absolute;inset:-10% 0;background:url(https://images.unsplash.com/photo-1724514415178-c87e1d00acd0?w=2200&q=80&auto=format&fit=crop) center/cover;filter:saturate(.6) brightness(.4) contrast(1.1)}
+.end .im:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(16,32,26,.2),rgba(16,32,26,.85) 80%)}
+.end .t{position:relative}
+.end h2{font-size:clamp(62px,11vw,200px);line-height:.84}
+.end p{margin:24px auto 0;max-width:440px;color:#cfd6cc;font-size:18px}
+.end .btn{margin-top:36px}
+footer{padding:36px 5vw 110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--g);font-size:14px;border-top:1px solid var(--line)}
+footer a:hover{color:var(--acc)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:90;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;padding:11px 18px 11px 13px;border-radius:999px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 12px 30px -12px rgba(0,0,0,.6);min-height:46px}
+.wa svg{width:20px;height:20px;fill:#fff}
+@media(max-width:860px){
+ .nl{display:none}
+ nav{top:52px;padding:16px 6vw}
+ .lg{font-size:22px}
+ .hero{height:auto;min-height:760px;max-height:none}
+ .hero .tx{bottom:auto;top:170px;left:6vw;right:6vw}
+ .hero .sub{left:6vw;right:6vw;bottom:5%;flex-direction:column;align-items:flex-start;gap:20px}
+ .l3{height:22%}
+ .l2{height:52%}
+ .fline{right:6px;width:24px}
+ .fline svg.ln-s,.fline .hook{width:24px}
+ .fline .hook{height:44px}
+ .nums{grid-template-columns:1fr;padding:90px 6vw 70px}
+ .st,.st:first-child{padding:28px 0;border-left:0;border-top:1px solid var(--line)}
+ .st:first-child{border-top:0;padding-top:0}
+ section{padding:96px 6vw}
+ .hd{padding-right:20px}
+ .grid{grid-template-columns:1fr;margin-top:46px}
+ .c,.c:nth-child(1){grid-row:auto;min-height:300px}
+ .c .in{padding:22px}
+ .dgrid{grid-template-columns:1fr;margin-top:50px}
+ .dif,.dif+.dif{padding:30px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .visit{grid-template-columns:1fr}
+ .info div{grid-template-columns:1fr;gap:4px}
+ .map{min-height:330px}
+}
+@media(max-width:420px){.wa span{display:none}.wa{padding:12px}}
+</style></head><body>
+<div class="pv">Prévia de site feita especialmente para a <b>Rio &amp; Mato</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="lg" href="#topo">Rio <b>&amp;</b> Mato</a>
+<div class="nl"><a href="#categorias">Categorias</a><a href="#por-que">Por que nós</a><a href="#visite">Visite</a></div>
+<a class="btn s" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais.">WhatsApp</a></nav>
+
+<header class="hero" id="topo">
+ <div class="ly l1" id="l1"></div>
+ <div class="ly l2" id="l2"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path fill="#10201a" fill-opacity=".55" d="M0 210c40-30 70-60 110-40s50-70 100-60 40 50 90 30 60-90 120-80 50 70 100 60 70-50 120-30 40 60 100 40 60-80 120-70 60 60 110 50 70-40 120-20 60 50 110 30 50-40 90-20V400H0z"/><path fill="#10201a" fill-opacity=".85" d="M0 290c50-20 90-50 140-30s70-30 120-20 60 40 120 30 80-50 140-30 50 40 110 30 80-40 130-20 70 30 120 20 60-40 110-30 70 30 120 20 80-30 140-10 50 20 90 10V400H0z"/></svg></div>
+ <div class="tx"><div class="k ln"><span>Shimano Point Oficial em Cuiabá</span></div>
+  <h1 class="cd" id="h1"><span class="ln"><span>Tudo pra sua</span></span><span class="ln"><span><em>pescaria.</em></span></span></h1></div>
+ <div class="ly l3" id="l3"><svg viewBox="0 0 1440 240" preserveAspectRatio="none"><path fill="#10201a" d="M0 120c20-10 30-70 38-100 6 40 10 80 20 96 8-40 18-90 26-108 4 50 6 90 16 110 12-30 24-50 40-60-8 30-10 50-8 70 60-10 140-20 220-18s170 12 260 10 190-14 290-12 190 12 270 8 160-14 230-10c10-30 22-60 30-76 2 30 2 60 8 78 8-20 16-40 26-50-4 20-4 40 0 58V240H0z"/><path d="M180 190c60-8 140-8 220 0M560 206c80-8 180-8 260 0M980 194c70-6 150-6 220 0" stroke="#e0692b" stroke-opacity=".35" stroke-width="1.5" fill="none"/></svg></div>
+ <div class="sub"><p class="hf">Equipamentos de pesca, caiaques, camping, airsoft e pressão no Campo Velho. Fale com a equipe e faça seu pedido pelo WhatsApp.</p>
+ <div class="ac hf"><a class="btn f" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais.">Falar com a loja</a><a class="btn" href="#categorias">Ver categorias</a></div></div>
+</header>
+
+<div class="main" id="main">
+ <div class="fline" aria-hidden="true">
+  <svg class="ln-s" viewBox="0 0 40 1000" preserveAspectRatio="none"><path id="fl" d="M20 0V1000" stroke="#e0692b" stroke-width="1.4" vector-effect="non-scaling-stroke" fill="none" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/></svg>
+  <svg class="hook" id="hook" viewBox="0 0 40 70" fill="none" stroke="#eef1ea" stroke-width="2" stroke-linecap="round"><circle cx="20" cy="10" r="5" fill="#e0692b" stroke="none"/><path d="M20 15v32c0 9-6 14-12 12-5-2-6-8-3-12"/><path d="M5 47l-2-5 5 1"/></svg>
+ </div>
+
+ <div class="nums" id="numeros">
+  <div class="st"><b class="tx">Shimano</b><span>Point Oficial</span></div>
+  <div class="st"><b class="cnt" data-to="347" data-d="0">347</b><span>avaliações no Google</span></div>
+  <div class="st"><b class="cnt" data-to="4.7" data-d="1">4,7</b><span>nota no Google</span></div>
+ </div>
+
+ <section id="categorias">
+  <div class="hd"><div><div class="k">As categorias</div><h2 class="cd mk"><span class="ln"><span>Do rio</span></span><span class="ln"><span><em>ao mato.</em></span></span></h2></div>
+  <p class="lead rv">Pesca, caiaques, camping, airsoft e pressão. Escolha a categoria e fale com a equipe pelo WhatsApp.</p></div>
+  <div class="grid">
+   <a class="c" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1593442998882-7cb49031174b?w=1400&q=80&auto=format&fit=crop" alt="Molinete de pesca" loading="lazy"><div class="in"><div><span class="no">01</span><h3>Pesca</h3><p>Equipamentos e acessórios</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+   <a class="c" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1635786881522-d920daac2227?w=1400&q=80&auto=format&fit=crop" alt="Caiaque laranja no rio" loading="lazy"><div class="in"><div><span class="no">02</span><h3>Caiaques</h3><p>Pra ir mais longe no rio</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+   <a class="c" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1688599132131-fec54366b46e?w=1400&q=80&auto=format&fit=crop" alt="Barraca montada perto de um lago" loading="lazy"><div class="in"><div><span class="no">03</span><h3>Camping</h3><p>Térmicas, bolsas e mais</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+  </div>
+  <div class="grid" style="grid-template-columns:1fr;margin-top:18px">
+   <a class="c" style="min-height:340px" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1771241137542-c27f466b2a81?w=1800&q=80&auto=format&fit=crop" alt="Equipamento tático camuflado" loading="lazy"><div class="in"><div><span class="no">04</span><h3>Airsoft e pressão</h3><p>Equipamentos e acessórios</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+  </div>
+ </section>
+
+ <section class="difs" id="por-que">
+  <div class="k">Por que a Rio &amp; Mato</div>
+  <h2 class="cd mk"><span class="ln"><span>O que dizem</span></span><span class="ln"><span><em>as avaliações.</em></span></span></h2>
+  <div class="dgrid">
+   <div class="dif"><span class="n">01</span><h3>Loja completa</h3><p>Clientes contam que encontram de tudo pra pesca, camping e airsoft num lugar só.</p></div>
+   <div class="dif"><span class="n">02</span><h3>Produtos de primeira</h3><p>Qualidade de primeira linha é o que mais destacam nas avaliações.</p></div>
+   <div class="dif"><span class="n">03</span><h3>Bom atendimento</h3><p>Atendimento elogiado por quem passa pela loja.</p></div>
+  </div>
+ </section>
+
+ <section id="visite">
+  <div class="visit">
+   <div>
+    <div class="k">Visite a loja</div>
+    <h2 class="cd mk"><span class="ln"><span>No Campo</span></span><span class="ln"><span><em>Velho.</em></span></span></h2>
+    <div class="info">
+     <div><span class="l">Endereço</span><span>Av. Carmindo de Campos, 1491, Campo Velho, Cuiabá, MT</span></div>
+     <div><span class="l">Horário</span><span>Seg a sex 7h30 às 17h30 · Sáb 7h30 às 12h</span></div>
+     <div><span class="l">Instagram</span><a class="u" href="https://www.instagram.com/rioemato/" target="_blank" rel="noopener">@rioemato</a></div>
+    </div>
+    <div style="margin-top:34px"><a class="btn f" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais.">Falar com a loja</a></div>
+   </div>
+   <div class="map"><iframe title="Mapa da Rio &amp; Mato" src="https://www.google.com/maps?q=Av.%20Carmindo%20de%20Campos%2C%201491%2C%20Campo%20Velho%2C%20Cuiab%C3%A1%2C%20MT&output=embed"></iframe></div>
+  </div>
+ </section>
+</div>
+
+<section class="end" id="contato"><div class="im" id="eimg"></div><div class="t">
+ <div class="k" style="justify-content:center">Próximo passo</div>
+ <h2 class="cd mk"><span class="ln"><span>A próxima pescaria</span></span><span class="ln"><span><em>começa aqui.</em></span></span></h2>
+ <p>Fale com a equipe da Rio &amp; Mato e faça seu pedido pelo WhatsApp.</p>
+ <a class="btn f" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais.">Falar com a loja</a></div></section>
+
+<footer><span>Rio &amp; Mato · Pesca e camping em Cuiabá, MT</span><a href="https://www.instagram.com/rioemato/" target="_blank" rel="noopener">@rioemato</a></footer>
+
+<a class="wa" href="https://wa.me/5565992290651?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Rio%20%26%20Mato%20e%20quero%20saber%20mais." aria-label="Falar com a Rio &amp; Mato no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function(){
+ if(!window.gsap) return;
+ const fl=document.getElementById('fl'),hook=document.getElementById('hook'),main=document.getElementById('main');
+ function hookAt(p){hook.style.top=(p*100)+'%'}
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){hookAt(1);return}
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.ticker.lagSmoothing(0);
+ const mob=innerWidth<860;
+ /* revelação por máscara, de baixo pra cima */
+ gsap.from('#h1 .ln>span',{yPercent:110,duration:1.2,stagger:.14,ease:'power4.out',delay:.2});
+ gsap.from('.hero .k>span',{yPercent:110,duration:1,ease:'power4.out',delay:.1});
+ gsap.from('.hero .hf',{opacity:0,y:24,duration:.9,stagger:.12,ease:'power3.out',delay:.8});
+ document.querySelectorAll('h2.mk').forEach(h=>gsap.from(h.querySelectorAll('.ln>span'),{yPercent:110,duration:1.1,stagger:.12,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 97%',once:true}}));
+ gsap.utils.toArray('section .k,.rv').forEach(e=>gsap.from(e,{opacity:0,y:30,duration:.9,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 97%',once:true}}));
+ /* parallax profundo: 3 camadas */
+ const st={trigger:'.hero',start:'top top',end:'bottom top',scrub:true};
+ gsap.to('#l1',{yPercent:22,scale:1.08,ease:'none',scrollTrigger:st});
+ gsap.to('#l2',{yPercent:-10,ease:'none',scrollTrigger:st});
+ gsap.to('#l3',{yPercent:-28,ease:'none',scrollTrigger:st});
+ gsap.to('.hero .tx',{yPercent:30,opacity:.2,ease:'none',scrollTrigger:st});
+ if(!mob)document.querySelector('.hero').addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+  gsap.to('#l1',{x:x*-14,duration:1.2,ease:'power2.out',overwrite:'auto'});gsap.to('#l2',{x:x*-30,duration:1.2,ease:'power2.out',overwrite:'auto'});gsap.to('#l3',{x:x*-56,duration:1.2,ease:'power2.out',overwrite:'auto'})});
+ /* linha de pesca que desce com o scroll */
+ gsap.set(fl,{strokeDashoffset:1});hookAt(0);
+ ScrollTrigger.create({trigger:main,start:'top 60%',end:'bottom 60%',scrub:.6,onUpdate(s){gsap.set(fl,{strokeDashoffset:1-s.progress});hookAt(s.progress)},onRefresh(s){gsap.set(fl,{strokeDashoffset:1-s.progress});hookAt(s.progress)}});
+ gsap.to(hook,{rotation:6,transformOrigin:'50% 0%',yoyo:true,repeat:-1,duration:1.6,ease:'sine.inOut'});
+ /* contadores */
+ document.querySelectorAll('.cnt').forEach(c=>{const to=+c.dataset.to,d=+c.dataset.d,o={v:0};
+  gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 97%',once:true},onUpdate(){c.textContent=o.v.toFixed(d).replace('.',',')},onComplete(){c.textContent=to.toFixed(d).replace('.',',')}})});
+ gsap.utils.toArray('.st').forEach((s,i)=>gsap.from(s,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 97%',once:true}}));
+ /* categorias */
+ gsap.utils.toArray('.c').forEach((c,i)=>{gsap.from(c,{clipPath:'inset(100% 0 0 0)',duration:1.2,ease:'power4.inOut',delay:mob?0:(i%3)*.12,scrollTrigger:{trigger:c,start:'top 97%',once:true}});
+  gsap.from(c.querySelector('img'),{scale:1.3,duration:1.6,ease:'power3.out',delay:mob?0:(i%3)*.12,scrollTrigger:{trigger:c,start:'top 97%',once:true}})});
+ gsap.utils.toArray('.dif').forEach((d,i)=>gsap.from(d,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 97%',once:true}}));
+ gsap.from('.map',{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.map',start:'top 97%',once:true}});
+ gsap.fromTo('#eimg',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.from('.end p,.end .btn',{opacity:0,y:24,duration:.9,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.end',start:'top 90%',once:true}});
+})();
+</script></body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uni Duni Tê · Brinquedos educativos em Florianópolis</title>
+<meta name="description" content="Uni Duni Tê: brinquedos educativos e de madeira, jogos e materiais de alfabetização no Estreito, em Florianópolis. Nota 4,8 no Google. Catálogo no WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fff8ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23e5573f'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23fff8ec'%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#fff8ec;--ink:#22314a;--g:#8a8f99;--acc:#e5573f;--sun:#ffd977;--line:rgba(34,49,74,.14);--tint:#dfe2e8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Nunito',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.serif{font-family:'DM Serif Display',serif;font-weight:400;letter-spacing:-.02em}
+.serif i{font-style:italic;color:var(--acc)}
+.k{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);font-weight:800;display:inline-flex;align-items:center;gap:12px;margin-bottom:26px}
+.k:before{content:'';width:10px;height:10px;border-radius:3px;background:var(--acc);transform:rotate(45deg)}
+/* faixa */
+.pv{font-size:12.5px;text-align:center;padding:10px 5vw;color:var(--g);border-bottom:1px solid var(--line);letter-spacing:.02em}
+.pv b{color:var(--ink);font-weight:700}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:relative;z-index:20}
+.lg{font-family:'DM Serif Display',serif;font-size:26px;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+.lg i{color:var(--acc)}
+.lg svg{width:30px;height:30px}
+.nl{display:flex;gap:30px;font-size:14px;font-weight:700}
+.nl a{opacity:.7;transition:opacity .2s}.nl a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--ink);padding:14px 26px;border-radius:999px;font-weight:800;font-size:15px;transition:background .3s,color .3s,transform .3s,border-color .3s;min-height:48px}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.f{background:var(--acc);border-color:var(--acc);color:#fff}.btn.f:hover{background:var(--ink);border-color:var(--ink)}
+.btn.s{padding:10px 18px;font-size:14px;min-height:42px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;padding:40px 5vw 100px;min-height:min(calc(100vh - 110px),900px);position:relative}
+.hero h1{font-size:clamp(56px,8.6vw,156px);line-height:.9;letter-spacing:-.035em}
+.hero h1 .w{display:inline-block}
+.hero p{max-width:480px;font-size:18.5px;color:#4b5770;margin-top:30px}
+.hero .ac{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.play{position:relative;width:100%;max-width:560px;aspect-ratio:1/1;justify-self:center;cursor:pointer}
+.play .fl{position:absolute;left:4%;right:4%;bottom:0;height:2px;background:var(--ink);border-radius:2px}
+.b{position:absolute;will-change:transform}
+.b svg{width:100%;height:100%;display:block;overflow:visible}
+.hint{position:absolute;right:0;bottom:-34px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g);font-weight:700}
+/* números */
+.nums{padding:120px 5vw;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.st{padding:10px 3vw 10px 0;border-right:1px solid var(--line)}
+.st+.st{padding-left:3vw}
+.st:last-child{border-right:0}
+.st b{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(84px,11vw,190px);line-height:.85;letter-spacing:-.04em;display:block}
+.st b.tx{font-size:clamp(54px,6vw,104px);font-style:italic;color:var(--acc);line-height:1.05;padding-top:.2em}
+.st>span{display:block;margin-top:16px;color:var(--g);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+.st .dot{display:inline-block;width:.16em;height:.16em;background:var(--acc);border-radius:50%;margin-left:.06em}
+/* seções */
+section{padding:130px 5vw;position:relative}
+h2{font-size:clamp(46px,6.4vw,112px);line-height:.94;letter-spacing:-.03em}
+.lead{font-size:18px;color:#4b5770;max-width:480px;margin-top:24px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+/* cards flip */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:70px;perspective:1400px}
+.card{position:relative;transform-style:preserve-3d;display:block}
+.face{backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;overflow:hidden}
+.front{background:#fff;border:1px solid var(--line);position:relative}
+.front .ph{aspect-ratio:4/5;overflow:hidden}
+.front .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.02);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card:hover .front .ph img{transform:scale(1.06)}
+.front .tx{padding:22px 22px 26px}
+.front h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,2.5vw,40px);line-height:1;letter-spacing:-.02em}
+.front p{color:var(--g);font-size:15px;margin-top:8px}
+.front .go{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:var(--acc)}
+.front .tag{position:absolute;top:16px;left:16px;background:var(--bg);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.14em}
+.back{position:absolute;inset:0;transform:rotateY(180deg);background:var(--acc);display:grid;place-items:center}
+.back svg{width:46%}
+/* diferenciais */
+.difs{background:var(--ink);color:var(--bg);border-radius:40px 40px 0 0}
+.difs .k{color:var(--bg)}
+.difs h2 i{color:var(--sun)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:80px}
+.dif{border-top:1px solid rgba(255,248,236,.2);padding-top:30px}
+.dif .ic{width:54px;height:54px;margin-bottom:28px}
+.dif h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,2.6vw,42px);line-height:1.05}
+.dif p{color:#b9c0cc;font-size:17px;margin-top:12px;max-width:340px}
+.strip{margin-top:100px;border-radius:26px;overflow:hidden;height:min(46vh,480px);min-height:260px;position:relative}
+.strip img{width:100%;height:130%;object-fit:cover;filter:saturate(.8) brightness(.9)}
+/* visita */
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;align-items:stretch;background:var(--ink);color:var(--bg);padding-top:40px}
+.visit .k{color:var(--bg)}
+.visit h2 i{color:var(--sun)}
+.info{margin-top:44px;border-top:1px solid rgba(255,248,236,.18)}
+.info div{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(255,248,236,.18);font-size:17px}
+.info .l{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9aa3b3;font-weight:800;padding-top:4px}
+.info a.u{color:var(--sun);border-bottom:1px solid currentColor}
+.visit .btn{border-color:var(--bg)}.visit .btn.f{border-color:var(--acc)}
+.map{border-radius:26px;overflow:hidden;position:relative;min-height:440px;background:#2c3d5a}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05) brightness(1.02) sepia(.18)}
+/* final */
+.end{min-height:min(100vh,940px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:120px 6vw}
+.end h2{font-size:clamp(56px,10vw,176px);line-height:.9;position:relative;z-index:2}
+.end p{position:relative;z-index:2;margin:44px auto 0;max-width:460px;font-size:18px;color:#4b5770}
+.end .btn{position:relative;z-index:2;margin-top:36px}
+.conf{position:absolute;inset:0;pointer-events:none}
+.conf .c{position:absolute}
+footer{padding:36px 5vw 110px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--g);font-size:14px;font-weight:600}
+footer a:hover{color:var(--acc)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:90;display:inline-flex;align-items:center;gap:10px;background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);padding:11px 18px 11px 13px;border-radius:999px;font-weight:800;font-size:14px;box-shadow:0 10px 28px -14px rgba(34,49,74,.5);min-height:46px}
+.wa svg{width:20px;height:20px;fill:var(--acc)}
+@media(max-width:860px){
+ .nl{display:none}
+ .lg{font-size:22px}
+ .hero{grid-template-columns:1fr;padding:30px 6vw 90px;min-height:auto;gap:40px}
+ .play{max-width:380px}
+ .nums{grid-template-columns:1fr;padding:80px 6vw}
+ .st,.st+.st{border-right:0;border-bottom:1px solid var(--line);padding:28px 0}
+ .st:last-child{border-bottom:0}
+ section{padding:96px 6vw}
+ .cats{grid-template-columns:1fr 1fr;gap:14px;margin-top:46px}
+ .front .tx{padding:16px 14px 18px}
+ .front h3{font-size:26px}
+ .dgrid{grid-template-columns:1fr;gap:46px;margin-top:56px}
+ .visit{grid-template-columns:1fr}
+ .info div{grid-template-columns:1fr;gap:4px}
+ .map{min-height:330px}
+ .difs{border-radius:28px 28px 0 0}
+}
+@media(max-width:420px){.cats{grid-template-columns:1fr}.front .ph{aspect-ratio:4/3}.wa span{display:none}.wa{padding:12px}}
+</style></head><body>
+<div class="pv">Prévia de site feita especialmente para a <b>Uni Duni Tê</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="lg" href="#topo"><svg viewBox="0 0 40 40"><rect x="3" y="20" width="16" height="16" rx="3" fill="#e5573f"/><path d="M21 36h16L29 21z" fill="#22314a"/><circle cx="11" cy="11" r="7" fill="#ffd977"/></svg>Uni Duni <i>Tê</i></a>
+<div class="nl"><a href="#brinquedos">Brinquedos</a><a href="#por-que">Por que nós</a><a href="#visite">Visite</a></div>
+<a class="btn s" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">WhatsApp</a></nav>
+
+<header class="hero" id="topo">
+ <div>
+  <div class="k hf">Brinquedos educativos no Estreito</div>
+  <h1 class="serif" id="h1"><span class="w">Brincar</span> <span class="w">também</span><br><i class="w">é aprender.</i></h1>
+  <p class="hf">Brinquedos educativos e de madeira, jogos e materiais de alfabetização, do chocalho do bebê ao jogo das crianças maiores. Venha escolher com a nossa ajuda ou peça pelo WhatsApp.</p>
+  <div class="ac hf"><a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a><a class="btn" href="#brinquedos">Conhecer a loja</a></div>
+ </div>
+ <div class="play" id="play" aria-hidden="true">
+  <div class="fl"></div>
+  <div class="b" style="left:6%;bottom:0;width:88%;height:13%"><svg viewBox="0 0 100 15" preserveAspectRatio="none"><rect width="100" height="15" rx="2.4" fill="#22314a"/></svg></div>
+  <div class="b" style="left:10%;bottom:13%;width:31%;height:31%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="8" fill="#e5573f"/><text x="50" y="72" font-family="DM Serif Display,Georgia,serif" font-style="italic" font-size="64" text-anchor="middle" fill="#fff8ec">a</text></svg></div>
+  <div class="b" style="left:46%;bottom:13%;width:44%;height:22%"><svg viewBox="0 0 200 100"><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="#dfe2e8"/><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="none" stroke="#22314a" stroke-width="2.5"/></svg></div>
+  <div class="b" style="left:10%;bottom:44%;width:31%;height:25%"><svg viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#22314a"/></svg></div>
+  <div class="b" style="left:59%;bottom:35%;width:16%;height:30%"><svg viewBox="0 0 50 100" preserveAspectRatio="none"><rect width="50" height="100" rx="4" fill="#fff8ec" stroke="#22314a" stroke-width="2.5"/><path d="M0 33h50M0 66h50" stroke="#22314a" stroke-width="2"/></svg></div>
+  <div class="b" style="left:56%;bottom:65%;width:22%;height:22%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#e5573f"/><path d="M50 0a50 50 0 0 1 0 100" fill="#c9462f"/></svg></div>
+  <div class="b" style="left:20.5%;bottom:69%;width:10%;height:10%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg></div>
+  <div class="b" style="left:78%;bottom:35%;width:13%;height:13%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#22314a"/><circle cx="50" cy="50" r="18" fill="#ffd977"/></svg></div>
+  <div class="hint" id="hint">Toque pra empilhar de novo</div>
+ </div>
+</header>
+
+<div class="nums" id="numeros">
+ <div class="st"><b><span class="cnt" data-to="4.8" data-d="1">4,8</span></b><span>nota no Google</span></div>
+ <div class="st"><b><span class="cnt" data-to="82" data-d="0">82</span></b><span>avaliações</span></div>
+ <div class="st"><b class="tx">Catálogo</b><span>no WhatsApp</span></div>
+</div>
+
+<section id="brinquedos">
+ <div class="hd"><div><div class="k">Os brinquedos</div><h2 class="serif rv">Pra cada idade,<br><i>um jeito de brincar.</i></h2></div>
+ <p class="lead rv">Escolha a categoria e peça o catálogo pelo WhatsApp. A equipe ajuda a achar o brinquedo certo.</p></div>
+ <div class="cats">
+  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1505003098838-83ce5356c228?w=1000&q=80&auto=format&fit=crop" alt="Trenzinho de madeira" loading="lazy"></div><span class="tag">01</span><div class="tx"><h3>Madeira</h3><p>Carrinhos, fogõezinhos e encaixes</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="10" fill="#fff8ec"/></svg></div></a>
+  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1489850846882-35ef10a4b480?w=1000&q=80&auto=format&fit=crop" alt="Criança montando um jogo de blocos" loading="lazy"></div><span class="tag">02</span><div class="tx"><h3>Jogos</h3><p>Enigmas e jogos pra toda idade</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M50 10l42 76H8z" fill="#fff8ec"/></svg></div></a>
+  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1539632346654-dd4c3cffad8c?w=1000&q=80&auto=format&fit=crop" alt="Brinquedo de letras do alfabeto" loading="lazy"></div><span class="tag">03</span><div class="tx"><h3>Alfabetização</h3><p>Pra aprender brincando</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#fff8ec"/></svg></div></a>
+  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1504484656217-38f8ffc617f9?w=1000&q=80&auto=format&fit=crop" alt="Bebê brincando com xilofone" loading="lazy"></div><span class="tag">04</span><div class="tx"><h3>Bebês</h3><p>Chocalhos e primeiros brinquedos</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M10 80a40 40 0 0 1 80 0z" fill="#fff8ec"/></svg></div></a>
+ </div>
+</section>
+
+<section class="difs" id="por-que">
+ <div class="k">Por que a Uni Duni Tê</div>
+ <h2 class="serif rv">O que as famílias<br><i>contam no Google.</i></h2>
+ <div class="dgrid">
+  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><rect x="2" y="2" width="50" height="50" rx="8" fill="#e5573f"/></svg><h3>Ajuda pra escolher</h3><p>A equipe explica os brinquedos e indica o ideal pra idade e o jeito de cada criança.</p></div>
+  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><path d="M27 2l25 48H2z" fill="#ffd977"/></svg><h3>Indicada por quem entende</h3><p>Tem cliente que chegou por indicação da fonoaudióloga do filho.</p></div>
+  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="none" stroke="#fff8ec" stroke-width="2"/><circle cx="27" cy="27" r="10" fill="#fff8ec"/></svg><h3>Preço justo</h3><p>Bons produtos e preço justo, como contam os clientes no Google.</p></div>
+ </div>
+ <div class="strip"><img id="simg" src="https://images.unsplash.com/photo-1777351396220-9a3801de44df?w=1800&q=80&auto=format&fit=crop" alt="Cesto com blocos de madeira coloridos" loading="lazy"></div>
+</section>
+
+<section class="visit" id="visite">
+ <div>
+  <div class="k">Visite a loja</div>
+  <h2 class="serif rv">Pertinho,<br><i>no Estreito.</i></h2>
+  <div class="info">
+   <div><span class="l">Endereço</span><span>R. Profa. Antonieta de Barros, 68, Estreito, Florianópolis, SC</span></div>
+   <div><span class="l">Horário</span><span>Seg a sex 9h às 18h · Sáb 9h às 12h</span></div>
+   <div><span class="l">Instagram</span><a class="u" href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">@unidunitefloripa</a></div>
+  </div>
+  <div style="margin-top:34px"><a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a></div>
+ </div>
+ <div class="map"><iframe title="Mapa da Uni Duni Tê" src="https://www.google.com/maps?q=Rua%20Professora%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC&output=embed"></iframe></div>
+</section>
+
+<section class="end" id="contato">
+ <div class="conf" id="conf">
+  <svg class="c" style="left:8%;top:14%;width:70px" viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#e5573f"/></svg>
+  <svg class="c" style="right:10%;top:18%;width:84px" viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#22314a"/></svg>
+  <svg class="c" style="left:14%;bottom:14%;width:56px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg>
+  <svg class="c" style="right:14%;bottom:16%;width:92px" viewBox="0 0 200 100"><path d="M0 100a100 100 0 0 1 200 0z" fill="#dfe2e8" stroke="#22314a" stroke-width="3"/></svg>
+ </div>
+ <div>
+  <div class="k" style="position:relative;z-index:2">Próximo passo</div>
+  <h2 class="serif rv">Vamos escolher<br><i>juntos?</i></h2>
+  <p>Conte a idade e o jeito da criança. A Uni Duni Tê ajuda a achar o brinquedo certo.</p>
+  <a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a>
+ </div>
+</section>
+
+<footer><span>Uni Duni Tê · Brinquedos educativos em Florianópolis, SC</span><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">@unidunitefloripa</a></footer>
+
+<a class="wa" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais." aria-label="Falar com a Uni Duni Tê no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function(){
+ if(!window.gsap) return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.getElementById('hint').style.display='none';return}
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.ticker.lagSmoothing(0);
+ const mob=innerWidth<860;
+ /* título */
+ gsap.from('#h1 .w',{opacity:0,y:50,duration:1,stagger:.1,ease:'power3.out',delay:.1});
+ gsap.from('.hero .hf',{opacity:0,y:24,duration:.9,stagger:.1,ease:'power3.out',delay:.5});
+ /* blocos caindo com física simples (bounce) */
+ const play=document.getElementById('play'),bl=gsap.utils.toArray('#play .b');
+ function drop(){
+  const H=play.offsetHeight;
+  gsap.killTweensOf(bl);
+  bl.forEach((b,i)=>{
+   const r=b.getBoundingClientRect(),pr=play.getBoundingClientRect();
+   const fall=(r.bottom-pr.top)+H*.35;
+   const rot=i===0?0:gsap.utils.random(-28,28);
+   const tl=gsap.timeline({delay:.35+i*.22});
+   tl.fromTo(b,{y:-fall,rotation:rot,opacity:1},{y:0,duration:.95,ease:'bounce.out'})
+     .to(b,{rotation:0,duration:.55,ease:'elastic.out(1,.45)'},'-=.55')
+     .fromTo(b,{scaleY:1,scaleX:1},{scaleY:.9,scaleX:1.06,transformOrigin:'50% 100%',duration:.08,yoyo:true,repeat:1,ease:'power1.out'},.34);
+  });
+ }
+ drop();
+ play.addEventListener('click',drop);
+ /* leve balanço com o mouse */
+ if(!mob)play.addEventListener('mousemove',e=>{const r=play.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;gsap.to(bl.slice(1),{x:i=>x*(6+i*4),duration:.8,ease:'power2.out',overwrite:'auto'})});
+ /* contadores */
+ document.querySelectorAll('.cnt').forEach(c=>{const to=+c.dataset.to,d=+c.dataset.d,o={v:0};
+  gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 97%',once:true},onUpdate(){c.textContent=o.v.toFixed(d).replace('.',',')},onComplete(){c.textContent=to.toFixed(d).replace('.',',')}})});
+ gsap.utils.toArray('.st').forEach((s,i)=>gsap.from(s,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 97%',once:true}}));
+ /* cards que viram (flip 3D) */
+ gsap.utils.toArray('.card').forEach((c,i)=>gsap.fromTo(c,{rotationY:180,y:30},{rotationY:0,y:0,duration:1.2,delay:mob?0:i*.14,ease:'power3.inOut',scrollTrigger:{trigger:c,start:'top 97%',once:true}}));
+ /* revelações */
+ gsap.utils.toArray('.rv,section .k').forEach(e=>gsap.from(e,{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 97%',once:true}}));
+ gsap.utils.toArray('.dif').forEach((d,i)=>{gsap.from(d,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 97%',once:true}});
+  gsap.from(d.querySelector('.ic'),{y:-80,rotation:-40,duration:1,delay:mob?.1:.1+i*.12,ease:'bounce.out',scrollTrigger:{trigger:d,start:'top 97%',once:true}})});
+ gsap.to('#simg',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.strip',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.from('.map',{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.map',start:'top 97%',once:true}});
+ gsap.utils.toArray('#conf .c').forEach((c,i)=>{gsap.from(c,{y:-300,rotation:gsap.utils.random(-90,90),opacity:0,duration:1.2,delay:i*.15,ease:'bounce.out',scrollTrigger:{trigger:'.end',start:'top 90%',once:true}});
+  gsap.to(c,{yPercent:(i%2?-1:1)*60,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}})});
+ gsap.from('.end p,.end .btn',{opacity:0,y:24,duration:.9,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.end',start:'top 90%',once:true}});
+})();
+</script></body></html>
