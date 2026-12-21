@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poa Bike Shop · Bicicletaria no Camaquã, Porto Alegre</title>
+<meta name="description" content="Poa Bike Shop: serviços, peças e acessórios para bike na R. Camaquã, 440, Porto Alegre. Nota 4,5 no Google com 54 avaliações. Chama no WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0f0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0f0f'/%3E%3Ctext x='32' y='49' font-family='Impact,Arial Narrow,sans-serif' font-size='44' text-anchor='middle' fill='%23c6f24e'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#0e0f0f;--tx:#ecebe6;--g:#8a8c86;--acc:#c6f24e;--line:rgba(236,235,230,.12);--pad:clamp(96px,15vh,170px);--fh:'Anton',Impact,sans-serif;--fb:'Space Grotesk',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font-family:var(--fb);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--acc);color:var(--bg)}
+.h{font-family:var(--fh);font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:-.005em;overflow-wrap:break-word}
+.h .a{color:var(--acc)}
+.k{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--g);margin-bottom:26px}
+.k b{width:8px;height:8px;border-radius:50%;background:var(--acc);flex:none}
+.pill{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(236,235,230,.35);border-radius:999px;padding:16px 28px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;transition:background .3s,color .3s,border-color .3s}
+.pill:hover{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.pill.acc{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.pill.acc:hover{background:var(--tx);border-color:var(--tx)}
+.pill svg{width:16px;height:16px}
+
+.strip{font-size:12px;letter-spacing:.05em;text-align:center;padding:9px 5vw;color:var(--g);border-bottom:1px solid var(--line)}
+.strip b{color:var(--tx);font-weight:600}
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;background:rgba(14,15,15,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-size:22px;letter-spacing:.02em;text-transform:uppercase}
+.logo svg{width:26px;height:26px}
+.nl{display:flex;gap:30px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#c3c2bc}
+.nl a:hover{color:var(--acc)}
+nav .pill{padding:10px 18px;font-size:12px}
+
+main{position:relative}
+#route{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;overflow:visible}
+#route .bgp{stroke:rgba(236,235,230,.1);stroke-width:1.5;fill:none;stroke-dasharray:2 8}
+#route .fgp{stroke:var(--acc);stroke-width:2;fill:none;stroke-linecap:round}
+.wp{position:absolute;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--g);background:var(--bg);z-index:2;transform:translate(-50%,-50%);transition:border-color .4s,box-shadow .4s}
+.wp.on{border-color:var(--acc);box-shadow:0 0 0 6px rgba(198,242,78,.12)}
+section,header{position:relative}
+.z{position:relative;z-index:3}.cats,.difs,.visit,.nums{overflow:hidden}
+
+/* hero */
+.hero{min-height:clamp(660px,calc(100svh - 110px),980px);display:flex;flex-direction:column;justify-content:flex-end;padding:120px 4vw 8vh;overflow:hidden}
+.hero .bgi{position:absolute;inset:0;background:url(https://images.unsplash.com/photo-1605235186583-a8272b61f9fe?w=1600&q=80&auto=format&fit=crop) 30% center/cover;filter:grayscale(1) brightness(.32) contrast(1.15)}
+.hero .bgi:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,15,.92) 20%,rgba(14,15,15,.3)),linear-gradient(0deg,var(--bg),transparent 40%)}
+.hero h1{font-size:clamp(60px,11.4vw,196px);max-width:12ch}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block}
+.hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:40px}
+.hero p{max-width:440px;color:#c3c2bc;font-size:17px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.wheel{position:absolute;right:-12vw;top:50%;width:min(64vw,880px);aspect-ratio:1;transform:translateY(-50%);z-index:2;pointer-events:none}
+.wheel svg{width:100%;height:100%;overflow:visible}
+.wheel .tire{fill:none;stroke:#1c1e1d;stroke-width:30}
+.wheel .rim{fill:none;stroke:var(--g);stroke-width:4}
+.wheel .rim2{fill:none;stroke:rgba(236,235,230,.15);stroke-width:1}
+.wheel .sp line{stroke:rgba(236,235,230,.42);stroke-width:1.4}
+.wheel .hub{fill:var(--bg);stroke:var(--acc);stroke-width:3}
+.wheel .gear{fill:var(--acc)}
+
+/* títulos deslizando */
+.slides{position:relative;z-index:3;padding:var(--pad) 0 calc(var(--pad)*.6);overflow:hidden;border-top:1px solid var(--line)}
+.srow{display:flex;white-space:nowrap;font-family:var(--fh);text-transform:uppercase;font-size:clamp(70px,12vw,210px);line-height:1;will-change:transform}
+.srow span{padding-right:.35em;display:inline-flex;align-items:center;gap:.35em}
+.srow i{display:inline-block;width:.32em;height:.32em;border-radius:50%;border:.06em solid var(--acc)}
+.srow.o{color:transparent;-webkit-text-stroke:1.5px rgba(236,235,230,.4)}
+.srow.r{transform:translateX(-30%)}
+
+/* números */
+.nums{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:4vw;align-items:end;padding:calc(var(--pad)*.6) 4vw var(--pad)}
+.n{border-top:1px solid var(--tx);padding-top:22px}
+.n b{display:block;font-family:var(--fh);font-weight:400;font-size:clamp(96px,14vw,240px);line-height:.85;color:var(--tx)}
+.n b sup{font-size:.28em;color:var(--acc);vertical-align:top;margin-left:.1em}
+.n>span{display:block;margin-top:14px;color:var(--g);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.bigq{border-top:1px solid var(--line);padding-top:22px}
+.bigq p{font-family:var(--fh);text-transform:uppercase;font-size:clamp(38px,4.2vw,72px);line-height:.95}
+.bigq p em{font-style:normal;color:var(--acc)}
+.bigq small{display:block;margin-top:16px;color:var(--g);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+
+/* categorias */
+.cats{padding:var(--pad) 4vw;border-top:1px solid var(--line)}
+.cats .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:64px}
+.cats h2{font-size:clamp(56px,8vw,140px)}
+.cats .top p{max-width:360px;color:var(--g)}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.c{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#141616;transition:border-color .4s,transform .4s}
+.c:hover{border-color:var(--acc);transform:translateY(-6px)}
+.c .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
+.c .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.7) contrast(1.1);transition:filter .6s,transform .9s}
+.c:hover .ph img{filter:grayscale(.2) brightness(.85);transform:scale(1.05)}
+.c .ph .no{position:absolute;left:18px;top:16px;font-family:var(--fh);font-size:20px;color:var(--acc)}
+.c .tx{padding:22px 22px 26px}
+.c h3{font-family:var(--fh);font-weight:400;text-transform:uppercase;font-size:34px;line-height:1}
+.c p{color:var(--g);font-size:14.5px;margin-top:10px}
+.c .ar{position:absolute;right:20px;bottom:22px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .3s,border-color .3s}
+.c .ar svg{width:14px;height:14px;stroke:var(--tx)}
+.c:hover .ar{background:var(--acc);border-color:var(--acc)}.c:hover .ar svg{stroke:var(--bg)}
+
+/* diferenciais */
+.difs{padding:var(--pad) 4vw;border-top:1px solid var(--line)}
+.difs h2{font-size:clamp(56px,8vw,140px);margin-bottom:64px}
+.d{display:grid;grid-template-columns:120px 1fr 1.1fr;gap:3vw;align-items:start;padding:40px 0;border-top:1px solid var(--line)}
+.d:last-child{border-bottom:1px solid var(--line)}
+.d .no{font-family:var(--fh);font-size:34px;color:var(--acc)}
+.d h3{font-family:var(--fh);font-weight:400;text-transform:uppercase;font-size:clamp(40px,4.4vw,76px);line-height:.92}
+.d blockquote{font-size:19px;line-height:1.5;color:#c3c2bc}
+.d blockquote:before{content:'\201C';color:var(--acc)}.d blockquote:after{content:'\201D';color:var(--acc)}
+.d small{display:block;margin-top:12px;color:var(--g);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+
+/* visite */
+.visit{padding:var(--pad) 4vw;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.visit h2{font-size:clamp(56px,7vw,124px)}
+.addr{margin-top:36px;font-size:18px;color:#c3c2bc}
+.addr a{color:var(--tx);border-bottom:1px solid var(--acc)}
+.week{margin-top:44px;border-top:1px solid var(--line)}
+.wd{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.wd span{font-family:var(--fh);text-transform:uppercase;font-size:18px;letter-spacing:.03em}
+.wd.off{color:var(--g)}.wd.off span{color:var(--g)}
+.wd em{font-style:normal;color:var(--acc);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-left:10px}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:480px;background:#151717}
+.map iframe{width:100%;height:100%;min-height:480px;border:0;filter:grayscale(1) invert(.9) contrast(.9) brightness(.95)}
+
+/* final */
+.end{min-height:clamp(640px,100svh,980px);display:grid;place-items:center;text-align:center;overflow:hidden;border-top:1px solid var(--line);padding:var(--pad) 5vw}
+.end .gearbig{position:absolute;left:50%;top:50%;width:min(110vw,1000px);aspect-ratio:1;transform:translate(-50%,-50%);opacity:.08;pointer-events:none}
+.end .gearbig svg{width:100%;height:100%;fill:var(--tx)}
+.end h2{font-size:clamp(64px,12.5vw,220px)}
+.end p{color:#c3c2bc;max-width:460px;margin:26px auto 0;font-size:17px}
+.end .pill{margin-top:40px}
+footer{position:relative;z-index:3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:40px 4vw 100px;border-top:1px solid var(--line);font-size:13px;color:var(--g);letter-spacing:.04em}
+footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:var(--bg);border-radius:999px;padding:12px 18px 12px 14px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 30px -10px rgba(198,242,78,.45);transition:background .3s}
+.wa svg{width:20px;height:20px;fill:var(--bg)}
+.wa:hover{background:var(--tx)}
+
+@media(max-width:860px){
+ .nl,nav .pill{display:none}
+ .hero{padding:90px 6vw 64px 9vw;min-height:clamp(640px,calc(100svh - 100px),860px)}
+ .hero h1{font-size:clamp(54px,16vw,92px)}
+ .wheel{width:120vw;right:-62vw;top:34%;opacity:.55}
+ .nums{grid-template-columns:1fr 1fr;padding:60px 6vw var(--pad) 9vw}
+ .n b{font-size:clamp(84px,24vw,130px)}
+ .bigq{grid-column:1/-1}
+ .cats,.difs,.visit{padding:var(--pad) 6vw var(--pad) 9vw}
+ .cg{grid-template-columns:1fr 1fr;gap:12px}
+ .c .tx{padding:16px 14px 58px}
+ .c h3{font-size:24px}
+ .c p{font-size:13px}
+ .c .ar{right:14px;bottom:14px;width:32px;height:32px}
+ .d{grid-template-columns:1fr;gap:14px;padding:32px 0}
+ .visit{grid-template-columns:1fr;gap:48px}
+ .map,.map iframe{min-height:340px}
+ .end h2{font-size:clamp(56px,17vw,110px)}
+ .wa span{display:none}.wa{padding:14px}
+}
+@media(max-width:420px){.cg{grid-template-columns:1fr}.c{flex-direction:row}.c .ph{aspect-ratio:auto;width:42%;flex:none}.c .tx{padding:18px 16px 56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></symbol>
+</defs></svg>
+
+<div class="strip">Prévia de site feita especialmente para a <b>Poa Bike Shop</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="logo" href="#topo"><svg viewBox="-50 -50 100 100" id="lgear"><path class="gp" fill="#c6f24e"/><circle r="14" fill="#0e0f0f"/></svg>Poa Bike Shop</a>
+ <div class="nl"><a href="#servicos">Serviços</a><a href="#porque">Por que nós</a><a href="#horario">Horário</a></div>
+ <a class="pill" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais.">Chamar no WhatsApp</a></nav>
+
+<main id="main">
+<svg id="route" aria-hidden="true"><path class="bgp"/><path class="fgp"/></svg>
+
+<header class="hero" id="topo">
+ <div class="bgi"></div>
+ <div class="wheel"><svg viewBox="-200 -200 400 400" id="wheel"><circle class="tire" r="184"/><circle class="rim" r="166"/><circle class="rim2" r="150"/><g class="sp" id="spokes"></g><path class="gear" id="cog"/><circle class="hub" r="16"/></svg></div>
+ <span class="wp" data-x=".08" data-y=".2" data-mx=".035"></span>
+ <div class="z">
+  <div class="k"><b></b>Bicicletaria no Camaquã, Porto Alegre</div>
+  <h1 class="h" id="h1"><span class="ln"><span>Cuidamos</span></span><span class="ln"><span>da sua bike</span></span><span class="ln"><span class="a">do jeito certo.</span></span></h1>
+  <div class="sub" id="hsub"><p>Serviços, peças e acessórios na Rua Camaquã, na zona sul de Porto Alegre. Chama no WhatsApp e tira a dúvida antes de vir.</p>
+   <div class="acts"><a class="pill acc" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais.">Chamar no WhatsApp <svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></a><a class="pill" href="#horario">Ver horário</a></div></div>
+ </div>
+</header>
+
+<section class="slides" aria-hidden="true">
+ <div class="srow" data-dir="-1"><span>Serviços<i></i></span><span>Peças<i></i></span><span>Acessórios<i></i></span><span>Serviços<i></i></span><span>Peças<i></i></span></div>
+ <div class="srow o r" data-dir="1"><span>Zona sul<i></i></span><span>Porto Alegre<i></i></span><span>Camaquã<i></i></span><span>Zona sul<i></i></span><span>Porto Alegre<i></i></span></div>
+</section>
+
+<section class="nums" id="numeros">
+ <span class="wp" data-x=".93" data-y=".1" data-mx=".035"></span>
+ <div class="n z rv"><b><span class="cnt" data-to="4.5" data-d="1">4,5</span></b><span>Nota no Google</span></div>
+ <div class="n z rv"><b><span class="cnt" data-to="54" data-d="0">54</span></b><span>Avaliações no Google</span></div>
+ <div class="bigq z rv"><p>“Excelente atendimento e <em>melhor preço</em> da zona sul!”</p><small>Avaliação no Google</small></div>
+</section>
+
+<section class="cats" id="servicos">
+ <span class="wp" data-x=".06" data-y=".08" data-mx=".035"></span>
+ <div class="top z"><div><div class="k"><b></b>O que a gente faz</div><h2 class="h slt" data-dir="1">Pra sua bike <span class="a">rodar.</span></h2></div><p class="rv">Do conserto à peça nova. Escolha e chama a equipe no WhatsApp.</p></div>
+ <div class="cg z">
+  <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=1600&q=80&auto=format&fit=crop" alt="Bicicleta de estrada preta" loading="lazy"><span class="no">01</span></div><div class="tx"><h3>Serviços</h3><p>Cuidado com a sua bike, feito do jeito certo.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
+  <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1600&q=80&auto=format&fit=crop" alt="Bicicleta urbana" loading="lazy"><span class="no">02</span></div><div class="tx"><h3>Peças</h3><p>Pra trocar o que gastou e seguir pedalando.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
+  <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1475666675596-cca2035b3d79?w=1600&q=80&auto=format&fit=crop" alt="Guidão de bicicleta na estrada" loading="lazy"><span class="no">03</span></div><div class="tx"><h3>Acessórios</h3><p>Pra completar o seu pedal.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
+  <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=1600&q=80&auto=format&fit=crop" alt="Ciclistas pedalando" loading="lazy"><span class="no">04</span></div><div class="tx"><h3>WhatsApp</h3><p>Chama no WhatsApp e tira a dúvida antes de vir.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
+ </div>
+</section>
+
+<section class="difs" id="porque">
+ <span class="wp" data-x=".94" data-y=".07" data-mx=".035"></span>
+ <div class="z"><div class="k"><b></b>Por que a Poa Bike Shop</div><h2 class="h slt" data-dir="-1">O que dizem <span class="a">no Google.</span></h2></div>
+ <div class="z">
+  <div class="d rv"><div class="no">01</div><h3>Valor justo</h3><div><blockquote>Atendimento excepcional, valores justos, serviços rápidos e de qualidade, recomendo!</blockquote><small>Avaliação no Google</small></div></div>
+  <div class="d rv"><div class="no">02</div><h3>Honestidade</h3><div><blockquote>Achei um valor justo e honestos em dizer o problema da bike.</blockquote><small>Avaliação no Google</small></div></div>
+  <div class="d rv"><div class="no">03</div><h3>Cliente que volta</h3><div><blockquote>Frequento há alguns anos já, atendimento excepcional.</blockquote><small>Avaliação no Google</small></div></div>
+ </div>
+</section>
+
+<section class="visit" id="horario">
+ <span class="wp" data-x=".05" data-y=".08" data-mx=".035"></span>
+ <div class="z">
+  <div class="k"><b></b>Onde e quando</div>
+  <h2 class="h slt" data-dir="1">Passa <span class="a">aqui.</span></h2>
+  <p class="addr rv">R. Camaquã, 440, Camaquã<br>Porto Alegre, RS, 91910-630<br><a href="tel:+5551994845597">(51) 99484-5597</a></p>
+  <div class="week rv">
+   <div class="wd"><span>Seg</span><div>9h às 12h e 13h30 às 18h</div></div>
+   <div class="wd"><span>Ter</span><div>9h às 12h e 13h30 às 18h</div></div>
+   <div class="wd"><span>Qua</span><div>9h às 12h e 13h30 às 18h</div></div>
+   <div class="wd off"><span>Qui</span><div>Fechado</div></div>
+   <div class="wd"><span>Sex</span><div>9h às 12h e 13h30 às 18h</div></div>
+   <div class="wd"><span>Sáb</span><div>9h às 12h</div></div>
+   <div class="wd off"><span>Dom</span><div>Fechado</div></div>
+  </div>
+ </div>
+ <div class="map z rv"><iframe loading="lazy" title="Mapa da Poa Bike Shop" src="https://www.google.com/maps?q=R.%20Camaqu%C3%A3%2C%20440%2C%20Camaqu%C3%A3%2C%20Porto%20Alegre%2C%20RS%2C%2091910-630&output=embed"></iframe></div>
+</section>
+
+<section class="end" id="fim">
+ <span class="wp" data-x=".5" data-y=".16" data-mx=".5"></span>
+ <div class="gearbig"><svg viewBox="-50 -50 100 100" id="bgear"><path class="gp"/><circle r="22" fill="#0e0f0f"/></svg></div>
+ <div class="z">
+  <div class="k" style="justify-content:center"><b></b>Próxima parada</div>
+  <h2 class="h rv">Bora pro<br><span class="a">próximo pedal?</span></h2>
+  <p class="rv">Chama a Poa Bike Shop no WhatsApp, conta o que a sua bike precisa e combina a melhor hora pra passar na loja.</p>
+  <a class="pill acc rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais.">Chamar no WhatsApp <svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></a>
+ </div>
+</section>
+</main>
+
+<footer><span>Poa Bike Shop · R. Camaquã, 440, Porto Alegre, RS</span><a href="https://www.instagram.com/poabikeshop/" target="_blank" rel="noopener">@poabikeshop</a><span>Prévia criada pela Agoryo</span></footer>
+
+<a class="wa" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais." aria-label="Falar com a Poa Bike Shop no WhatsApp"><svg viewBox="0 0 32 32"><use href="#wa"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function(){
+ var NS='http://www.w3.org/2000/svg';
+ // raios da roda e coroa
+ var sp=document.getElementById('spokes');
+ for(var i=0;i<32;i++){var l=document.createElementNS(NS,'line'),a=i*360/32,o=(i%2?1:-1)*9;
+  l.setAttribute('x1',Math.cos((a+o)*Math.PI/180)*15);l.setAttribute('y1',Math.sin((a+o)*Math.PI/180)*15);
+  l.setAttribute('x2',Math.cos(a*Math.PI/180)*150);l.setAttribute('y2',Math.sin(a*Math.PI/180)*150);sp.appendChild(l)}
+ function gearPath(teeth,ro,ri){var d='',st=Math.PI*2/teeth;for(var t=0;t<teeth;t++){var a=t*st;
+  var pts=[[ri,a],[ro,a+st*.18],[ro,a+st*.48],[ri,a+st*.66]];
+  pts.forEach(function(p,j){d+=(t===0&&j===0?'M':'L')+(Math.cos(p[1])*p[0]).toFixed(2)+' '+(Math.sin(p[1])*p[0]).toFixed(2)})}
+  return d+'Z'}
+ document.getElementById('cog').setAttribute('d',gearPath(14,40,33));
+ document.querySelectorAll('.gp').forEach(function(p){p.setAttribute('d',gearPath(p.closest('#lgear')?10:24,48,p.closest('#lgear')?37:42))});
+
+ // percurso: linha que liga as seções
+ var main=document.getElementById('main'),route=document.getElementById('route'),bgp=route.querySelector('.bgp'),fgp=route.querySelector('.fgp'),wps=[].slice.call(document.querySelectorAll('.wp'));
+ function build(){
+  var W=main.clientWidth,H=main.scrollHeight,mob=innerWidth<861,mr=main.getBoundingClientRect(),pts=[];
+  route.setAttribute('width',W);route.setAttribute('height',H);route.setAttribute('viewBox','0 0 '+W+' '+H);route.style.height=H+'px';
+  wps.forEach(function(w){var s=w.parentElement,sr=s.getBoundingClientRect(),x=(mob?+w.dataset.mx:+w.dataset.x)*W,y=sr.top-mr.top+(+w.dataset.y)*sr.height;
+   if(mob&&w.dataset.mx==='.5'){x=W*.5}
+   w.style.left=(x-(sr.left-mr.left))+'px';w.style.top=(+w.dataset.y*100)+'%';pts.push([x,y])});
+  var d='M'+pts[0][0]+' '+pts[0][1];
+  for(var i=1;i<pts.length;i++){var a=pts[i-1],b=pts[i],dy=(b[1]-a[1])*.5;d+=' C'+a[0]+' '+(a[1]+dy)+' '+b[0]+' '+(b[1]-dy)+' '+b[0]+' '+b[1]}
+  bgp.setAttribute('d',d);fgp.setAttribute('d',d);
+  var L=fgp.getTotalLength();fgp.style.strokeDasharray=L;return L;
+ }
+ var L=build();
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(!window.gsap||!window.ScrollTrigger||RM){fgp.style.strokeDashoffset=0;wps.forEach(function(w){w.classList.add('on')});addEventListener('resize',build);return}
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.set(fgp,{strokeDashoffset:L});
+ var draw=gsap.to(fgp,{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:main,start:'top 40%',end:'bottom bottom',scrub:.6,invalidateOnRefresh:true}});
+ ScrollTrigger.addEventListener('refreshInit',function(){L=build();gsap.set(fgp,{strokeDasharray:L})});
+ wps.forEach(function(w){ScrollTrigger.create({trigger:w,start:'top 62%',onToggle:function(s){w.classList.toggle('on',s.isActive||s.progress>0)},onEnter:function(){w.classList.add('on')},onLeaveBack:function(){w.classList.remove('on')}})});
+ // roda e engrenagens girando com a rolagem
+ gsap.to('#wheel',{rotation:900,transformOrigin:'50% 50%',ease:'none',scrollTrigger:{start:0,end:'max',scrub:.4}});
+ gsap.to('#lgear',{rotation:-1080,transformOrigin:'50% 50%',ease:'none',scrollTrigger:{start:0,end:'max',scrub:.4}});
+ gsap.fromTo('#bgear',{rotation:-120},{rotation:120,transformOrigin:'50% 50%',ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:.4}});
+ // hero
+ gsap.from('#h1 .ln>span',{yPercent:105,duration:1.1,stagger:.1,ease:'power4.out',delay:.1});
+ gsap.from('#hsub',{y:30,opacity:0,duration:1,delay:.55,ease:'power3.out'});
+ gsap.from('.wheel',{xPercent:30,opacity:0,duration:1.6,ease:'power3.out'});
+ // títulos que deslizam na horizontal (scrub)
+ gsap.utils.toArray('.srow').forEach(function(r){var dir=+r.dataset.dir;
+  gsap.fromTo(r,{xPercent:dir<0?0:-30},{xPercent:dir<0?-30:0,ease:'none',scrollTrigger:{trigger:'.slides',start:'top bottom',end:'bottom top',scrub:.5}})});
+ gsap.utils.toArray('.slt').forEach(function(h){var dir=+h.dataset.dir;
+  gsap.fromTo(h,{x:function(){return dir*Math.min(innerWidth*.12,160)}},{x:0,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 45%',scrub:.6}})});
+ // revelações e contadores
+ gsap.utils.toArray('.rv').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
+ document.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,d=+c.dataset.d,o={v:0};
+  var f=function(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  c.textContent=f(0);
+  gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=f(o.v)},onComplete:function(){c.textContent=f(to)}});
+ });
+ addEventListener('load',function(){ScrollTrigger.refresh()});
+})();
+</script>
+</body></html>

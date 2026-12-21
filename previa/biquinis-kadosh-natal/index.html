@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biquínis Kadosh · Moda praia de produção própria em Natal</title>
+<meta name="description" content="Biquínis Kadosh: biquínis, saídas de praia e beachwear de produção própria, estilo resort. Loja na R. dos Potiguares, 2062, Lagoa Nova, Natal, e compra pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f1e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23c8603b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='38' text-anchor='middle' fill='%23f7f1e8'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#f7f1e8;--ink:#1d2b2d;--g:#8c8a83;--acc:#c8603b;--line:rgba(29,43,45,.14);--pad:clamp(96px,15vh,170px);--fh:'Cormorant Garamond',Georgia,serif;--fb:'Jost',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-weight:400;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;max-width:100%}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--acc);color:var(--bg)}
+.h{font-family:var(--fh);font-weight:400;line-height:.9;letter-spacing:-.025em;overflow-wrap:break-word}
+.h em{font-style:italic;color:var(--acc)}
+.k{display:flex;align-items:center;gap:14px;font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--g);margin-bottom:26px}
+.k:before{content:'';width:30px;height:1px;background:var(--acc)}
+.pill{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ink);border-radius:999px;padding:16px 30px;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:background .35s,color .35s,border-color .35s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill.acc{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.pill.acc:hover{background:var(--ink);border-color:var(--ink)}
+.pill svg{width:16px;height:16px}
+.wave{display:block;width:100%;height:clamp(50px,8vw,120px)}
+
+.strip{font-size:12px;letter-spacing:.05em;text-align:center;padding:9px 5vw;color:var(--g);border-bottom:1px solid var(--line)}
+.strip b{color:var(--ink);font-weight:500}
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(247,241,232,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.logo{font-family:var(--fh);font-size:28px;font-style:italic;letter-spacing:-.01em;line-height:1}
+.logo small{font-family:var(--fb);font-style:normal;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--g);margin-left:8px}
+.nl{display:flex;gap:30px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+.nl a{opacity:.7;transition:opacity .3s}.nl a:hover{opacity:1}
+nav .pill{padding:11px 20px;font-size:11.5px}
+
+/* hero */
+.hero{position:relative;min-height:clamp(680px,calc(100svh - 100px),960px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:clamp(40px,6vh,80px) 5vw clamp(120px,16vh,180px);overflow:hidden}
+.hero h1{font-size:clamp(64px,9.4vw,168px)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block}
+.hero p{max-width:460px;font-size:17px;color:#4c5859;margin-top:30px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.layers{position:relative;height:min(74vh,700px);min-height:480px}
+.ly{position:absolute;overflow:hidden;background:#e6dccd}
+.ly img{width:100%;height:120%;object-fit:cover;filter:saturate(.78) sepia(.12) contrast(1.02)}
+.ly1{right:0;top:0;width:72%;height:82%;border-radius:300px 300px 6px 6px}
+.ly2{left:2%;bottom:4%;width:44%;height:46%;border-radius:6px;box-shadow:0 30px 60px -30px rgba(29,43,45,.45)}
+.ly3{right:8%;bottom:-2%;width:30%;aspect-ratio:1;border-radius:50%;box-shadow:0 30px 60px -30px rgba(29,43,45,.45);border:6px solid var(--bg)}
+.sun{position:absolute;left:18%;top:8%;width:84px;height:84px;border-radius:50%;background:var(--acc);opacity:.9}
+.hero .wv{position:absolute;left:0;right:0;bottom:-1px}
+
+/* números (fundo escuro) */
+.dark{background:var(--ink);color:var(--bg)}
+.dark .k{color:#a9b0ad}
+.nums{padding:calc(var(--pad)*.7) 5vw var(--pad)}
+.nums h2{font-size:clamp(46px,6vw,104px);max-width:900px}
+.ng{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px}
+.n{padding:30px 2vw 0 0;border-top:1px solid rgba(247,241,232,.3)}
+.n+.n{padding-left:2vw;border-left:1px solid rgba(247,241,232,.14)}
+.n b{display:block;font-family:var(--fh);font-weight:400;font-size:clamp(76px,9vw,156px);line-height:.88;letter-spacing:-.03em}
+.n b small{font-size:.42em;font-style:italic;color:var(--acc);letter-spacing:0}
+.n>span{display:block;margin-top:16px;color:#a9b0ad;font-size:14px;letter-spacing:.06em}
+
+/* categorias */
+.cats{padding:var(--pad) 5vw}
+.cats .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:64px}
+.cats h2{font-size:clamp(50px,6.6vw,116px);max-width:820px}
+.cats .top p{max-width:360px;color:#5d6869}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.c{display:block}
+.c:nth-child(even){margin-top:70px}
+.c .ph{aspect-ratio:3/4;overflow:hidden;border-radius:200px 200px 4px 4px;background:#e6dccd}
+.c:nth-child(even) .ph{border-radius:4px}
+.c .ph img{width:100%;height:122%;object-fit:cover;filter:saturate(.78) sepia(.12);transition:transform 1s}
+.c:hover .ph img{transform:scale(1.05)}
+.c .no{display:block;margin-top:20px;font-size:11px;letter-spacing:.3em;color:var(--acc)}
+.c h3{font-family:var(--fh);font-weight:400;font-size:clamp(32px,2.6vw,44px);line-height:1;margin-top:6px}
+.c p{color:#5d6869;font-size:15px;margin-top:8px}
+
+/* galeria das coleções */
+.gal{position:relative;overflow:hidden;background:#efe6d8}
+.track{display:flex;gap:2.4vw;align-items:center;padding:var(--pad) 5vw;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:5vw;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.gal.pin .track{overflow:visible;height:100vh;padding-top:0;padding-bottom:0;will-change:transform}
+.gt{flex:none;width:min(36vw,520px);scroll-snap-align:start}
+.gt h2{font-size:clamp(50px,6.4vw,112px)}
+.gt p{color:#5d6869;margin-top:22px;max-width:380px}
+.gt .hint{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--g)}
+.gt .hint i{display:block;width:60px;height:1px;background:var(--acc)}
+.col{flex:none;width:min(30vw,440px);scroll-snap-align:start}
+.col .ph{position:relative;height:min(64vh,600px);min-height:420px;overflow:hidden;border-radius:4px;background:#e6dccd}
+.col:nth-child(odd) .ph{height:min(54vh,520px);min-height:380px}
+.col .ph img{position:absolute;top:0;left:-10%;width:120%;height:100%;object-fit:cover;filter:saturate(.75) sepia(.14)}
+.col .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(29,43,45,.55),transparent 55%)}
+.col .lab{position:absolute;left:24px;bottom:22px;right:24px;z-index:2;color:var(--bg)}
+.col .lab small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+.col .lab h3{font-family:var(--fh);font-weight:400;font-style:italic;font-size:clamp(44px,4vw,68px);line-height:1}
+.col .lk{display:inline-flex;margin-top:16px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--acc);padding-bottom:3px}
+.col.more .ph{display:grid;place-items:center;background:var(--ink)}
+.col.more .ph:after{display:none}
+.col.more .ph .in{position:relative;z-index:2;text-align:center;color:var(--bg);padding:30px}
+.col.more .ph .in h3{font-family:var(--fh);font-weight:400;font-size:clamp(44px,4vw,68px);line-height:1}
+.col.more .ph .in h3 em{color:var(--acc)}
+.col.more .ph .in p{color:#a9b0ad;margin-top:14px}
+
+/* diferenciais */
+.difs{padding:var(--pad) 5vw}
+.difs h2{font-size:clamp(50px,6.6vw,116px);max-width:900px}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;margin-top:72px}
+.d{border-top:1px solid var(--ink);padding-top:28px}
+.d .no{font-family:var(--fh);font-style:italic;font-size:26px;color:var(--acc)}
+.d h3{font-family:var(--fh);font-weight:400;font-size:clamp(34px,3vw,50px);line-height:1;margin-top:14px}
+.d p{color:#5d6869;margin-top:16px;max-width:360px}
+
+/* visite */
+.visit{padding:var(--pad) 5vw;display:grid;grid-template-columns:1fr 1.1fr;gap:5vw}
+.visit h2{font-size:clamp(50px,6vw,104px)}
+.rows{margin-top:48px}
+.row{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line);font-size:16.5px}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--g);padding-top:5px}
+.row a{border-bottom:1px solid var(--acc)}
+.map{border-radius:4px;overflow:hidden;min-height:460px;background:#e6dccd}
+.map iframe{width:100%;height:100%;min-height:460px;border:0;filter:grayscale(1) sepia(.35) contrast(.9) brightness(1.03)}
+
+/* final */
+.end{position:relative;min-height:clamp(640px,100svh,980px);display:grid;place-items:center;text-align:center;overflow:hidden;color:var(--bg)}
+.end .bgi{position:absolute;inset:-10% 0;background:#16393c url(https://images.unsplash.com/photo-1530053969600-caed2596d242?w=1600&q=80&auto=format&fit=crop) center/cover;filter:saturate(.7) brightness(.6)}
+.end .bgi:after{content:'';position:absolute;inset:0;background:rgba(29,43,45,.45)}
+.end .t{position:relative;z-index:2;padding:0 6vw}
+.end .k{justify-content:center;color:#e3d8c8}
+.end h2{font-size:clamp(60px,10vw,176px)}
+.end h2 em{color:#f2c4ac}
+.end p{max-width:460px;margin:26px auto 0;color:#e3d8c8}
+.end .pill{margin-top:40px;border-color:var(--bg);color:var(--bg)}
+.end .pill:hover{background:var(--bg);color:var(--ink)}
+.end .wt,.end .wb{position:absolute;left:0;right:0;z-index:2}
+.end .wt{top:-1px;transform:scaleY(-1)}
+.end .wb{bottom:-1px}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:40px 5vw 100px;font-size:13px;color:var(--g);letter-spacing:.04em}
+footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 18px 12px 14px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 10px 30px -12px rgba(29,43,45,.6);transition:background .3s}
+.wa svg{width:20px;height:20px;fill:var(--acc)}
+.wa:hover{background:var(--acc)}.wa:hover svg{fill:var(--bg)}
+
+@media(max-width:860px){
+ .nl,nav .pill{display:none}
+ .hero{grid-template-columns:1fr;padding:40px 6vw 110px;gap:50px;min-height:0}
+ .hero h1{font-size:clamp(58px,17vw,104px)}
+ .layers{height:auto;min-height:0;aspect-ratio:1/1.05}
+ .sun{width:60px;height:60px;left:4%}
+ .nums,.cats,.difs,.visit{padding:var(--pad) 6vw}
+ .ng{grid-template-columns:1fr}
+ .n,.n+.n{padding:24px 0 20px;border-left:0}
+ .n b{font-size:clamp(76px,24vw,120px)}
+ .cg{grid-template-columns:1fr 1fr;gap:28px 14px}
+ .c:nth-child(even){margin-top:44px}
+ .c h3{font-size:28px}
+ .c p{font-size:14px}
+ .track{padding:var(--pad) 6vw;gap:14px;scroll-padding-left:6vw}
+ .gt{width:80vw}
+ .col{width:76vw}
+ .col .ph,.col:nth-child(odd) .ph{height:110vw;max-height:520px;min-height:0}
+ .dg{grid-template-columns:1fr;gap:44px}
+ .visit{grid-template-columns:1fr}
+ .row{grid-template-columns:1fr;gap:6px}
+ .map,.map iframe{min-height:340px}
+ .end h2{font-size:clamp(54px,15vw,100px)}
+ .wa span{display:none}.wa{padding:14px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="wa" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></symbol>
+</defs></svg>
+
+<div class="strip">Prévia de site feita especialmente para a <b>Biquínis Kadosh</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="logo" href="#topo">Kadosh<small>Biquínis</small></a>
+ <div class="nl"><a href="#categorias">Peças</a><a href="#colecoes">Coleções</a><a href="#visite">Visite</a></div>
+ <a class="pill" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp</a></nav>
+
+<header class="hero" id="topo">
+ <div style="position:relative;z-index:2">
+  <div class="k">Produção própria em Natal</div>
+  <h1 class="h" id="h1"><span class="ln"><span>Biquínis</span></span><span class="ln"><span>diferentes,</span></span><span class="ln"><span><em>estilo resort.</em></span></span></h1>
+  <p id="hp">Biquínis, saídas de praia e beachwear de produção própria. Escolha na loja da Rua dos Potiguares, na Lagoa Nova, ou peça pelo WhatsApp.</p>
+  <div class="acts" id="ha"><a class="pill acc" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp <svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a><a class="pill" href="#colecoes">Ver coleções</a></div>
+ </div>
+ <div class="layers" id="layers">
+  <div class="ly ly1" data-speed="-6"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1600&q=80&auto=format&fit=crop" alt="Praia com coqueiro e mar azul"></div>
+  <div class="sun" data-speed="-30"></div>
+  <div class="ly ly2" data-speed="-16"><img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1600&q=80&auto=format&fit=crop" alt="Piscina de resort à beira-mar"></div>
+  <div class="ly ly3" data-speed="-26"><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=1600&q=80&auto=format&fit=crop" alt="Óculos de sol na areia"></div>
+ </div>
+ <svg class="wave wv" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path data-w="0" fill="#c8603b" fill-opacity=".18"/><path data-w="1" fill="#1d2b2d" fill-opacity=".14"/><path data-w="2" fill="#1d2b2d"/></svg>
+</header>
+
+<section class="dark nums" id="numeros">
+ <div class="k">Os números</div>
+ <h2 class="h rv">Uma marca que <em>Natal</em> já veste.</h2>
+ <div class="ng">
+  <div class="n rv"><b><span class="cnt" data-to="82.2" data-d="1">82,2</span> <small>mil</small></b><span>seguidoras no Instagram</span></div>
+  <div class="n rv"><b><span class="cnt" data-to="159" data-d="0">159</span></b><span>avaliações no Google</span></div>
+  <div class="n rv"><b><span class="cnt" data-to="2" data-d="0">2</span> <small>lojas</small></b><span>Natal e Fortaleza</span></div>
+ </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true" style="background:var(--bg);transform:scaleY(-1);margin-top:-1px"><path data-w="0" fill="#1d2b2d" fill-opacity=".25"/><path data-w="2" fill="#1d2b2d"/></svg>
+
+<section class="cats" id="categorias">
+ <div class="top"><div><div class="k">As peças</div><h2 class="h rv">Do mar à <em>piscina.</em></h2></div><p class="rv">Escolha a categoria e fale direto com a equipe no WhatsApp. A gente mostra opções, combinações, tamanhos e cores.</p></div>
+ <div class="cg">
+  <a class="c rv" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais."><div class="ph"><img data-par src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1600&q=80&auto=format&fit=crop" alt="Mulher de biquíni em fundo amarelo" loading="lazy"></div><span class="no">01</span><h3>Biquínis</h3><p>Modelos diferentes, estilo resort.</p></a>
+  <a class="c rv" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais."><div class="ph"><img data-par src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?w=1600&q=80&auto=format&fit=crop" alt="Coqueiros na beira da praia" loading="lazy"></div><span class="no">02</span><h3>Saídas de praia</h3><p>Pra completar o look.</p></a>
+  <a class="c rv" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais."><div class="ph"><img data-par src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600&q=80&auto=format&fit=crop" alt="Piscina de resort ao entardecer" loading="lazy"></div><span class="no">03</span><h3>Beachwear</h3><p>Peças pra praia e piscina.</p></a>
+  <a class="c rv" href="#colecoes"><div class="ph"><img data-par src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop" alt="Praia ao pôr do sol" loading="lazy"></div><span class="no">04</span><h3>Coleções</h3><p>Mônaco, Coconut, Mocha e mais.</p></a>
+ </div>
+</section>
+
+<section class="gal" id="colecoes">
+ <div class="track" id="track">
+  <div class="gt"><div class="k">As coleções</div><h2 class="h">Uma praia <em>pra cada</em> coleção.</h2><p>Mônaco, Coconut, Mocha e mais. Peça as fotos das peças e a disponibilidade pelo WhatsApp.</p><div class="hint"><i></i>Role para ver</div></div>
+  <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=1600&q=80&auto=format&fit=crop" alt="Mar azul visto de cima" loading="lazy"><div class="lab"><small>Coleção</small><h3>Mônaco</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
+  <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?w=1600&q=80&auto=format&fit=crop" alt="Coqueiro contra o céu" loading="lazy"><div class="lab"><small>Coleção</small><h3>Coconut</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
+  <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?w=1600&q=80&auto=format&fit=crop" alt="Areia e mar sob o céu claro" loading="lazy"><div class="lab"><small>Coleção</small><h3>Mocha</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
+  <div class="col more" style="margin-right:5vw"><div class="ph"><div class="in"><h3>E <em>mais</em> no Instagram</h3><p>As novidades saem primeiro no @biquiniskadoshoficial.</p><a class="lk" href="https://www.instagram.com/biquiniskadoshoficial/" target="_blank" rel="noopener">Abrir o Instagram</a></div></div></div>
+ </div>
+</section>
+
+<section class="difs" id="porque">
+ <div class="k">Por que a Kadosh</div>
+ <h2 class="h rv">O que as clientes <em>elogiam.</em></h2>
+ <div class="dg">
+  <div class="d rv"><div class="no">i.</div><h3>Produção própria</h3><p>As peças são feitas pela Kadosh, com modelos que você não encontra em qualquer lugar.</p></div>
+  <div class="d rv"><div class="no">ii.</div><h3>Ajuda pra escolher</h3><p>Clientes elogiam a equipe por mostrar opções, combinações, tamanhos e cores.</p></div>
+  <div class="d rv"><div class="no">iii.</div><h3>Compra fácil pelo WhatsApp</h3><p>Atendimento online rápido e prático, como contam as clientes no Google.</p></div>
+ </div>
+</section>
+
+<section class="visit" id="visite">
+ <div>
+  <div class="k">Visite</div>
+  <h2 class="h rv">Venha provar na <em>Lagoa Nova.</em></h2>
+  <div class="rows">
+   <div class="row rv"><span>Endereço</span><div>R. dos Potiguares, 2062<br>Lagoa Nova, Natal, RN</div></div>
+   <div class="row rv"><span>Horário</span><div>Seg a sex: a partir das 9h<br>Sáb: 9h às 16h</div></div>
+   <div class="row rv"><span>Lojas</span><div>Natal e Fortaleza</div></div>
+   <div class="row rv"><span>WhatsApp</span><div><a href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp</a></div></div>
+  </div>
+ </div>
+ <div class="map rv"><iframe loading="lazy" title="Mapa da Biquínis Kadosh em Natal" src="https://www.google.com/maps?q=R.%20dos%20Potiguares%2C%202062%2C%20Lagoa%20Nova%2C%20Natal%2C%20RN&output=embed"></iframe></div>
+</section>
+
+<section class="end" id="fim">
+ <div class="bgi" id="ebg"></div>
+ <svg class="wave wt" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path data-w="1" fill="#f7f1e8" fill-opacity=".35"/><path data-w="2" fill="#f7f1e8"/></svg>
+ <div class="t">
+  <div class="k">Próximo passo</div>
+  <h2 class="h rv">O seu biquíni<br><em>te espera.</em></h2>
+  <p class="rv">Chame a Kadosh no WhatsApp, peça as fotos das peças e escolha com a ajuda da equipe.</p>
+  <a class="pill rv" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp <svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" fill="none"/></svg></a>
+ </div>
+ <svg class="wave wb" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path data-w="0" fill="#c8603b" fill-opacity=".35"/><path data-w="2" fill="#f7f1e8"/></svg>
+</section>
+
+<footer><span>Biquínis Kadosh · R. dos Potiguares, 2062, Lagoa Nova, Natal</span><a href="https://www.instagram.com/biquiniskadoshoficial/" target="_blank" rel="noopener">@biquiniskadoshoficial</a><span>Prévia criada pela Agoryo</span></footer>
+
+<a class="wa" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais." aria-label="Falar com a Biquínis Kadosh no WhatsApp"><svg viewBox="0 0 32 32"><use href="#wa"/></svg><span>WhatsApp</span></a>
+
+<script>
+(function(){
+ // ondas: três camadas com amplitude e fase diferentes
+ var W=[{a:16,l:520,s:.6,b:46},{a:12,l:380,s:-.9,b:62},{a:9,l:700,s:.4,b:80}];
+ var paths=[].slice.call(document.querySelectorAll('svg.wave path'));
+ function draw(t){paths.forEach(function(p){var c=W[+p.dataset.w],d='M0 120 L0 '+c.b;
+  for(var x=0;x<=1440;x+=24){var y=c.b+Math.sin((x/c.l)*Math.PI*2+t*c.s)*c.a+Math.sin((x/(c.l*.43))*Math.PI*2-t*c.s*.7)*c.a*.3;d+=' L'+x+' '+y.toFixed(1)}
+  p.setAttribute('d',d+' L1440 120Z')})}
+ draw(0);
+ var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(!window.gsap||!window.ScrollTrigger||RM)return;
+ gsap.registerPlugin(ScrollTrigger);
+ var t0=0;gsap.ticker.add(function(time){draw(time)});
+ // hero
+ gsap.from('#h1 .ln>span',{yPercent:110,duration:1.3,stagger:.12,ease:'power4.out',delay:.1});
+ gsap.from(['#hp','#ha'],{y:24,opacity:0,duration:1,stagger:.1,delay:.6,ease:'power3.out'});
+ gsap.from('.ly',{y:80,opacity:0,duration:1.4,stagger:.15,ease:'power3.out',delay:.2});
+ // parallax em camadas
+ gsap.utils.toArray('#layers [data-speed]').forEach(function(el){
+  gsap.to(el,{y:function(){return +el.dataset.speed*6},ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})});
+ gsap.utils.toArray('#layers img').forEach(function(im){gsap.fromTo(im,{yPercent:0},{yPercent:-14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})});
+ gsap.utils.toArray('img[data-par]').forEach(function(im,i){
+  gsap.fromTo(im,{yPercent:-4},{yPercent:-16,ease:'none',scrollTrigger:{trigger:im.parentElement,start:'top bottom',end:'bottom top',scrub:true}})});
+ // revelações e contadores
+ gsap.utils.toArray('.rv').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
+ document.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,d=+c.dataset.d,o={v:0};
+  var f=function(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  c.textContent=f(0);
+  gsap.to(o,{v:to,duration:2.2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=f(o.v)},onComplete:function(){c.textContent=f(to)}});
+ });
+ // galeria das coleções: rolagem horizontal pinada (só desktop)
+ var mm=gsap.matchMedia();
+ mm.add('(min-width:861px) and (max-height:1300px)',function(){
+  var gal=document.getElementById('colecoes'),tr=document.getElementById('track');
+  gal.classList.add('pin');
+  var dist=function(){return tr.scrollWidth-innerWidth};
+  var tw=gsap.to(tr,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:gal,start:'top top',end:function(){return '+='+dist()},pin:true,scrub:.8,invalidateOnRefresh:true}});
+  gsap.utils.toArray('.col .ph img').forEach(function(im){
+   gsap.fromTo(im,{xPercent:6},{xPercent:-6,ease:'none',scrollTrigger:{trigger:im.parentElement,containerAnimation:tw,start:'left right',end:'right left',scrub:true}})});
+  return function(){gal.classList.remove('pin')};
+ });
+ // final
+ gsap.fromTo('#ebg',{yPercent:-6,scale:1.12},{yPercent:6,scale:1,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}});
+ addEventListener('load',function(){ScrollTrigger.refresh()});
+})();
+</script>
+</body></html>
