@@ -83,18 +83,23 @@ nav .pill{padding:11px 20px;font-size:11.5px}
 .c p{color:#5d6869;font-size:15px;margin-top:8px}
 
 /* galeria das coleções */
-.gal{position:relative;overflow:hidden;background:#efe6d8}
-.track{display:flex;gap:2.4vw;align-items:center;padding:var(--pad) 5vw;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:5vw;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.track::-webkit-scrollbar{display:none}
-.gal.pin .track{overflow:visible;height:100vh;padding-top:0;padding-bottom:0;will-change:transform}
-.gt{flex:none;width:min(36vw,520px);scroll-snap-align:start}
-.gt h2{font-size:clamp(50px,6.4vw,112px)}
+.gal{position:relative;overflow:hidden;background:#efe6d8;padding:var(--pad) 0}
+.gt{padding:0 5vw;margin-bottom:56px}
+.gt h2{font-size:clamp(50px,6.4vw,112px);max-width:760px}
 .gt p{color:#5d6869;margin-top:22px;max-width:380px}
 .gt .hint{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--g)}
 .gt .hint i{display:block;width:60px;height:1px;background:var(--acc)}
-.col{flex:none;width:min(30vw,440px);scroll-snap-align:start}
+.gt .hint .m{display:none}
+.vp{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding:0 5vw;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.vp::-webkit-scrollbar{display:none}
+.track{display:flex;gap:2.4vw;align-items:flex-end;padding:0 5vw;width:max-content}
+.gal.pin{height:100vh;padding:0;display:grid;grid-template-columns:min(34vw,520px) 1fr;align-items:center}
+.gal.pin .gt{margin:0;padding:0 0 0 5vw}
+.gal.pin .vp{overflow:hidden;scroll-snap-type:none}
+.gal.pin .track{padding:0 5vw 0 3vw;will-change:transform}
+.col{flex:none;width:min(28vw,420px);scroll-snap-align:start}
 .col .ph{position:relative;height:min(64vh,600px);min-height:420px;overflow:hidden;border-radius:4px;background:#e6dccd}
-.col:nth-child(odd) .ph{height:min(54vh,520px);min-height:380px}
+.col:nth-child(even) .ph{height:min(54vh,520px);min-height:380px}
 .col .ph img{position:absolute;top:0;left:-10%;width:120%;height:100%;object-fit:cover;filter:saturate(.75) sepia(.14)}
 .col .ph:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(29,43,45,.55),transparent 55%)}
 .col .lab{position:absolute;left:24px;bottom:22px;right:24px;z-index:2;color:var(--bg)}
@@ -163,10 +168,14 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
  .c:nth-child(even){margin-top:44px}
  .c h3{font-size:28px}
  .c p{font-size:14px}
- .track{padding:var(--pad) 6vw;gap:14px;scroll-padding-left:6vw}
- .gt{width:80vw}
- .col{width:76vw}
- .col .ph,.col:nth-child(odd) .ph{height:110vw;max-height:520px;min-height:0}
+ .gt{padding:0 6vw;margin-bottom:40px}
+ .gt .hint .d{display:none}.gt .hint .m{display:inline}
+ .vp{scroll-padding:0 6vw}
+ .track{gap:14px;padding:0 6vw}
+ .col{width:76vw;max-width:340px}
+ .col .ph,.col:nth-child(even) .ph{height:auto;min-height:0;aspect-ratio:4/5}
+ .col .lab{left:20px;right:20px;bottom:18px}
+ .col .lab h3,.col.more .ph .in h3{font-size:40px}
  .dg{grid-template-columns:1fr;gap:44px}
  .visit{grid-template-columns:1fr}
  .row{grid-template-columns:1fr;gap:6px}
@@ -223,13 +232,13 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
 </section>
 
 <section class="gal" id="colecoes">
- <div class="track" id="track">
-  <div class="gt"><div class="k">As coleções</div><h2 class="h">Uma praia <em>pra cada</em> coleção.</h2><p>Mônaco, Coconut, Mocha e mais. Peça as fotos das peças e a disponibilidade pelo WhatsApp.</p><div class="hint"><i></i>Role para ver</div></div>
+  <div class="gt"><div class="k">As coleções</div><h2 class="h">Uma praia <em>pra cada</em> coleção.</h2><p>Mônaco, Coconut, Mocha e mais. Peça as fotos das peças e a disponibilidade pelo WhatsApp.</p><div class="hint"><i></i><span class="d">Role para ver</span><span class="m">Deslize para o lado</span></div></div>
+ <div class="vp" id="vp"><div class="track" id="track">
   <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=1600&q=80&auto=format&fit=crop" alt="Mar azul visto de cima" loading="lazy"><div class="lab"><small>Coleção</small><h3>Mônaco</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
   <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?w=1600&q=80&auto=format&fit=crop" alt="Coqueiro contra o céu" loading="lazy"><div class="lab"><small>Coleção</small><h3>Coconut</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
   <div class="col"><div class="ph"><img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?w=1600&q=80&auto=format&fit=crop" alt="Areia e mar sob o céu claro" loading="lazy"><div class="lab"><small>Coleção</small><h3>Mocha</h3><a class="lk" href="https://wa.me/5584988656219?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Biqu%C3%ADnis%20Kadosh%20e%20quero%20saber%20mais.">Ver no WhatsApp</a></div></div></div>
-  <div class="col more" style="margin-right:5vw"><div class="ph"><div class="in"><h3>E <em>mais</em> no Instagram</h3><p>As novidades saem primeiro no @biquiniskadoshoficial.</p><a class="lk" href="https://www.instagram.com/biquiniskadoshoficial/" target="_blank" rel="noopener">Abrir o Instagram</a></div></div></div>
- </div>
+  <div class="col more"><div class="ph"><div class="in"><h3>E <em>mais</em> no Instagram</h3><p>As novidades saem primeiro no @biquiniskadoshoficial.</p><a class="lk" href="https://www.instagram.com/biquiniskadoshoficial/" target="_blank" rel="noopener">Abrir o Instagram</a></div></div></div>
+ </div></div>
 </section>
 
 <section class="difs" id="porque">
@@ -299,15 +308,16 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
  gsap.utils.toArray('.rv').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
  document.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,d=+c.dataset.d,o={v:0};
   var f=function(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  if(c.getBoundingClientRect().top<innerHeight)return;
   c.textContent=f(0);
   gsap.to(o,{v:to,duration:2.2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=f(o.v)},onComplete:function(){c.textContent=f(to)}});
  });
  // galeria das coleções: rolagem horizontal pinada (só desktop)
  var mm=gsap.matchMedia();
  mm.add('(min-width:861px) and (max-height:1300px)',function(){
-  var gal=document.getElementById('colecoes'),tr=document.getElementById('track');
+  var gal=document.getElementById('colecoes'),tr=document.getElementById('track'),vp=document.getElementById('vp');
   gal.classList.add('pin');
-  var dist=function(){return tr.scrollWidth-innerWidth};
+  var dist=function(){return Math.max(0,tr.scrollWidth-vp.clientWidth)};
   var tw=gsap.to(tr,{x:function(){return -dist()},ease:'none',scrollTrigger:{trigger:gal,start:'top top',end:function(){return '+='+dist()},pin:true,scrub:.8,invalidateOnRefresh:true}});
   gsap.utils.toArray('.col .ph img').forEach(function(im){
    gsap.fromTo(im,{xPercent:6},{xPercent:-6,ease:'none',scrollTrigger:{trigger:im.parentElement,containerAnimation:tw,start:'left right',end:'right left',scrub:true}})});

@@ -53,7 +53,7 @@ section,header{position:relative}
 .hero h1{font-size:clamp(60px,11.4vw,196px);max-width:12ch}
 .hero h1 .ln{display:block;overflow:hidden}
 .hero h1 .ln>span{display:inline-block}
-.hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:40px}
+.hero .sub{display:flex;flex-direction:column;align-items:flex-start;gap:30px;flex-wrap:wrap;margin-top:40px}
 .hero p{max-width:440px;color:#c3c2bc;font-size:17px}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap}
 .wheel{position:absolute;right:-12vw;top:50%;width:min(64vw,880px);aspect-ratio:1;transform:translateY(-50%);z-index:2;pointer-events:none}
@@ -66,7 +66,7 @@ section,header{position:relative}
 .wheel .gear{fill:var(--acc)}
 
 /* títulos deslizando */
-.slides{position:relative;z-index:3;padding:var(--pad) 0 calc(var(--pad)*.6);overflow:hidden;border-top:1px solid var(--line)}
+.slides{position:relative;z-index:3;background:var(--bg);padding:var(--pad) 0 calc(var(--pad)*.6);overflow:hidden;border-top:1px solid var(--line)}
 .srow{display:flex;white-space:nowrap;font-family:var(--fh);text-transform:uppercase;font-size:clamp(70px,12vw,210px);line-height:1;will-change:transform}
 .srow span{padding-right:.35em;display:inline-flex;align-items:center;gap:.35em}
 .srow i{display:inline-block;width:.32em;height:.32em;border-radius:50%;border:.06em solid var(--acc)}
@@ -89,10 +89,10 @@ section,header{position:relative}
 .cats .top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:64px}
 .cats h2{font-size:clamp(56px,8vw,140px)}
 .cats .top p{max-width:360px;color:var(--g)}
-.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .c{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#141616;transition:border-color .4s,transform .4s}
 .c:hover{border-color:var(--acc);transform:translateY(-6px)}
-.c .ph{aspect-ratio:4/5;overflow:hidden;position:relative}
+.c .ph{aspect-ratio:4/3.6;overflow:hidden;position:relative}
 .c .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.7) contrast(1.1);transition:filter .6s,transform .9s}
 .c:hover .ph img{filter:grayscale(.2) brightness(.85);transform:scale(1.05)}
 .c .ph .no{position:absolute;left:18px;top:16px;font-family:var(--fh);font-size:20px;color:var(--acc)}
@@ -143,25 +143,26 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
 
 @media(max-width:860px){
  .nl,nav .pill{display:none}
- .hero{padding:90px 6vw 64px 9vw;min-height:clamp(640px,calc(100svh - 100px),860px)}
+ #route,.wp{display:none}
+ .hero{padding:90px 6vw 64px;min-height:clamp(640px,calc(100svh - 100px),860px)}
  .hero h1{font-size:clamp(54px,16vw,92px)}
  .wheel{width:120vw;right:-62vw;top:34%;opacity:.55}
- .nums{grid-template-columns:1fr 1fr;padding:60px 6vw var(--pad) 9vw}
+ .nums{grid-template-columns:1fr 1fr;padding:60px 6vw var(--pad)}
  .n b{font-size:clamp(84px,24vw,130px)}
  .bigq{grid-column:1/-1}
- .cats,.difs,.visit{padding:var(--pad) 6vw var(--pad) 9vw}
- .cg{grid-template-columns:1fr 1fr;gap:12px}
- .c .tx{padding:16px 14px 58px}
- .c h3{font-size:24px}
- .c p{font-size:13px}
- .c .ar{right:14px;bottom:14px;width:32px;height:32px}
+ .cats,.difs,.visit{padding:var(--pad) 6vw}
+ .cg{grid-template-columns:1fr;gap:14px}
+ .c{flex-direction:row}.c .ph{aspect-ratio:auto;width:42%;flex:none;min-height:170px}
+ .c .tx{padding:20px 18px 60px}
+ .c h3{font-size:30px}
+ .c p{font-size:14px}
+ .c .ar{right:16px;bottom:16px;width:34px;height:34px}
  .d{grid-template-columns:1fr;gap:14px;padding:32px 0}
  .visit{grid-template-columns:1fr;gap:48px}
  .map,.map iframe{min-height:340px}
  .end h2{font-size:clamp(56px,17vw,110px)}
  .wa span{display:none}.wa{padding:14px}
 }
-@media(max-width:420px){.cg{grid-template-columns:1fr}.c{flex-direction:row}.c .ph{aspect-ratio:auto;width:42%;flex:none}.c .tx{padding:18px 16px 56px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -179,7 +180,7 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
 <header class="hero" id="topo">
  <div class="bgi"></div>
  <div class="wheel"><svg viewBox="-200 -200 400 400" id="wheel"><circle class="tire" r="184"/><circle class="rim" r="166"/><circle class="rim2" r="150"/><g class="sp" id="spokes"></g><path class="gear" id="cog"/><circle class="hub" r="16"/></svg></div>
- <span class="wp" data-x=".08" data-y=".2" data-mx=".035"></span>
+ <span class="wp" data-x=".02" data-y=".22" data-mx=".035"></span>
  <div class="z">
   <div class="k"><b></b>Bicicletaria no Camaquã, Porto Alegre</div>
   <h1 class="h" id="h1"><span class="ln"><span>Cuidamos</span></span><span class="ln"><span>da sua bike</span></span><span class="ln"><span class="a">do jeito certo.</span></span></h1>
@@ -194,26 +195,25 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
 </section>
 
 <section class="nums" id="numeros">
- <span class="wp" data-x=".93" data-y=".1" data-mx=".035"></span>
+ <span class="wp" data-x=".028" data-y=".1" data-mx=".035"></span>
  <div class="n z rv"><b><span class="cnt" data-to="4.5" data-d="1">4,5</span></b><span>Nota no Google</span></div>
  <div class="n z rv"><b><span class="cnt" data-to="54" data-d="0">54</span></b><span>Avaliações no Google</span></div>
  <div class="bigq z rv"><p>“Excelente atendimento e <em>melhor preço</em> da zona sul!”</p><small>Avaliação no Google</small></div>
 </section>
 
 <section class="cats" id="servicos">
- <span class="wp" data-x=".06" data-y=".08" data-mx=".035"></span>
+ <span class="wp" data-x=".014" data-y=".08" data-mx=".035"></span>
  <div class="top z"><div><div class="k"><b></b>O que a gente faz</div><h2 class="h slt" data-dir="1">Pra sua bike <span class="a">rodar.</span></h2></div><p class="rv">Do conserto à peça nova. Escolha e chama a equipe no WhatsApp.</p></div>
  <div class="cg z">
   <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?w=1600&q=80&auto=format&fit=crop" alt="Bicicleta de estrada preta" loading="lazy"><span class="no">01</span></div><div class="tx"><h3>Serviços</h3><p>Cuidado com a sua bike, feito do jeito certo.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
   <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=1600&q=80&auto=format&fit=crop" alt="Bicicleta urbana" loading="lazy"><span class="no">02</span></div><div class="tx"><h3>Peças</h3><p>Pra trocar o que gastou e seguir pedalando.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
   <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1475666675596-cca2035b3d79?w=1600&q=80&auto=format&fit=crop" alt="Guidão de bicicleta na estrada" loading="lazy"><span class="no">03</span></div><div class="tx"><h3>Acessórios</h3><p>Pra completar o seu pedal.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
-  <a class="c rv" href="https://wa.me/5551994845597?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Poa%20Bike%20Shop%20e%20quero%20saber%20mais."><div class="ph"><img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=1600&q=80&auto=format&fit=crop" alt="Ciclistas pedalando" loading="lazy"><span class="no">04</span></div><div class="tx"><h3>WhatsApp</h3><p>Chama no WhatsApp e tira a dúvida antes de vir.</p></div><span class="ar"><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" stroke-width="1.6" fill="none"/></svg></span></a>
  </div>
 </section>
 
 <section class="difs" id="porque">
- <span class="wp" data-x=".94" data-y=".07" data-mx=".035"></span>
- <div class="z"><div class="k"><b></b>Por que a Poa Bike Shop</div><h2 class="h slt" data-dir="-1">O que dizem <span class="a">no Google.</span></h2></div>
+ <span class="wp" data-x=".028" data-y=".07" data-mx=".035"></span>
+ <div class="z"><div class="k"><b></b>Por que a Poa Bike Shop</div><h2 class="h slt" data-dir="1">O que dizem <span class="a">no Google.</span></h2></div>
  <div class="z">
   <div class="d rv"><div class="no">01</div><h3>Valor justo</h3><div><blockquote>Atendimento excepcional, valores justos, serviços rápidos e de qualidade, recomendo!</blockquote><small>Avaliação no Google</small></div></div>
   <div class="d rv"><div class="no">02</div><h3>Honestidade</h3><div><blockquote>Achei um valor justo e honestos em dizer o problema da bike.</blockquote><small>Avaliação no Google</small></div></div>
@@ -222,7 +222,7 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
 </section>
 
 <section class="visit" id="horario">
- <span class="wp" data-x=".05" data-y=".08" data-mx=".035"></span>
+ <span class="wp" data-x=".014" data-y=".08" data-mx=".035"></span>
  <div class="z">
   <div class="k"><b></b>Onde e quando</div>
   <h2 class="h slt" data-dir="1">Passa <span class="a">aqui.</span></h2>
@@ -241,7 +241,7 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
 </section>
 
 <section class="end" id="fim">
- <span class="wp" data-x=".5" data-y=".16" data-mx=".5"></span>
+ <span class="wp" data-x=".024" data-y=".5" data-mx=".035"></span>
  <div class="gearbig"><svg viewBox="-50 -50 100 100" id="bgear"><path class="gp"/><circle r="22" fill="#0e0f0f"/></svg></div>
  <div class="z">
   <div class="k" style="justify-content:center"><b></b>Próxima parada</div>
@@ -277,7 +277,6 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
   var W=main.clientWidth,H=main.scrollHeight,mob=innerWidth<861,mr=main.getBoundingClientRect(),pts=[];
   route.setAttribute('width',W);route.setAttribute('height',H);route.setAttribute('viewBox','0 0 '+W+' '+H);route.style.height=H+'px';
   wps.forEach(function(w){var s=w.parentElement,sr=s.getBoundingClientRect(),x=(mob?+w.dataset.mx:+w.dataset.x)*W,y=sr.top-mr.top+(+w.dataset.y)*sr.height;
-   if(mob&&w.dataset.mx==='.5'){x=W*.5}
    w.style.left=(x-(sr.left-mr.left))+'px';w.style.top=(+w.dataset.y*100)+'%';pts.push([x,y])});
   var d='M'+pts[0][0]+' '+pts[0][1];
   for(var i=1;i<pts.length;i++){var a=pts[i-1],b=pts[i],dy=(b[1]-a[1])*.5;d+=' C'+a[0]+' '+(a[1]+dy)+' '+b[0]+' '+(b[1]-dy)+' '+b[0]+' '+b[1]}
@@ -303,12 +302,13 @@ footer a{color:var(--tx);border-bottom:1px solid var(--acc)}
  // títulos que deslizam na horizontal (scrub)
  gsap.utils.toArray('.srow').forEach(function(r){var dir=+r.dataset.dir;
   gsap.fromTo(r,{xPercent:dir<0?0:-30},{xPercent:dir<0?-30:0,ease:'none',scrollTrigger:{trigger:'.slides',start:'top bottom',end:'bottom top',scrub:.5}})});
- gsap.utils.toArray('.slt').forEach(function(h){var dir=+h.dataset.dir;
+ if(innerWidth>860)gsap.utils.toArray('.slt').forEach(function(h){var dir=+h.dataset.dir;
   gsap.fromTo(h,{x:function(){return dir*Math.min(innerWidth*.12,160)}},{x:0,ease:'none',scrollTrigger:{trigger:h,start:'top bottom',end:'top 45%',scrub:.6}})});
  // revelações e contadores
  gsap.utils.toArray('.rv').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
  document.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,d=+c.dataset.d,o={v:0};
   var f=function(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  if(c.getBoundingClientRect().top<innerHeight)return;
   c.textContent=f(0);
   gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=f(o.v)},onComplete:function(){c.textContent=f(to)}});
  });

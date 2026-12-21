@@ -53,11 +53,7 @@ nav .pill{padding:11px 20px;font-size:13px}
 .badge{position:absolute;left:-46px;bottom:12%;width:132px;height:132px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
 .badge svg.ring{position:absolute;inset:0;width:100%;height:100%;font-family:var(--fb);font-size:10.4px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;fill:var(--ink)}
 .badge svg.pw{width:34px;height:34px;fill:var(--ink)}
-.hero .trail{position:absolute;left:38%;top:0;width:180px;height:100%;pointer-events:none;opacity:.9}
 
-/* trilhas de patinhas */
-.trail use{fill:var(--acc)}
-.trail.dk{opacity:.13}.trail.dk use{fill:var(--ink)}.trail{z-index:0}.nums>*:not(.trail),.why>*:not(.trail){position:relative;z-index:1}
 
 /* números */
 .nums{position:relative;padding:var(--pad) 5vw;border-top:1px solid var(--line);overflow:hidden}
@@ -70,7 +66,6 @@ nav .pill{padding:11px 20px;font-size:13px}
 .n b{display:block;font-family:var(--fh);font-weight:400;font-size:clamp(64px,8.6vw,148px);line-height:.9;letter-spacing:-.04em}
 .n b small{font-size:.4em;color:var(--acc);letter-spacing:0}
 .n span{display:block;margin-top:16px;color:var(--g);font-size:14px;max-width:230px}
-.nums .trail{position:absolute;right:2vw;top:0;width:160px;height:100%;pointer-events:none}
 
 /* serviços */
 .svc{position:relative;background:var(--ink);color:var(--bg);overflow:hidden}
@@ -116,7 +111,6 @@ nav .pill{padding:11px 20px;font-size:13px}
 .q small{display:block;margin-top:18px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
 .tag{display:inline-flex;align-items:center;gap:10px;margin-top:64px;border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-size:13px;color:#4b5347}
 .tag svg{width:16px;height:16px;fill:var(--acc);flex:none}
-.why .trail{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
 
 /* visite */
 .visit{display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;padding:var(--pad) 5vw;border-top:1px solid var(--line)}
@@ -155,7 +149,6 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
  .arch{justify-self:center;width:min(86%,360px)}
  .badge{left:-22px;width:108px;height:108px}
  .badge svg.ring{font-size:12.6px}
- .hero .trail{left:auto;right:-30px;width:120px}
  .nums,.why,.visit{padding:var(--pad) 6vw}
  .ngrid{grid-template-columns:1fr}
  .n,.n+.n{padding:26px 0 18px;border-left:0}
@@ -186,7 +179,6 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
  <a class="pill" href="https://wa.me/554192411122?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Pet%20Folia%20Pet%20Shop%20e%20quero%20saber%20mais.">Falar no WhatsApp</a></nav>
 
 <header class="hero" id="topo">
- <svg class="trail" data-path="M90 1000 C 40 820, 150 700, 90 520 S 30 220, 110 0" data-n="9" viewBox="0 0 180 1000" preserveAspectRatio="none"></svg>
  <div style="position:relative;z-index:2">
   <div class="k">Pet shop no Portão, Curitiba</div>
   <h1 class="h" id="h1"><span class="ln"><span>Sai feliz.</span></span><span class="ln"><span>Volta</span></span><span class="ln"><span><em>lindo.</em></span></span></h1>
@@ -200,7 +192,6 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
 </header>
 
 <section class="nums" id="numeros">
- <svg class="trail dk" data-path="M80 0 C 140 200, 20 380, 90 560 S 140 860, 70 1000" data-n="8" viewBox="0 0 160 1000" preserveAspectRatio="none"></svg>
  <div class="top"><div><div class="k">Os números</div><h2 class="h rv">Quem traz o pet, <em>volta.</em></h2></div><p class="rv">Números da ficha do Google e do Instagram da Pet Folia, conferidos em dezembro de 2026.</p></div>
  <div class="ngrid">
   <div class="n rv"><b class="cnt" data-to="4.7" data-d="1">4,7</b><span>nota média no Google</span></div>
@@ -221,7 +212,6 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
 </section>
 
 <section class="why" id="clientes">
- <svg class="trail dk" data-path="M0 900 C 250 860, 300 620, 520 640 S 820 420, 1000 120" data-n="14" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
  <div class="k">Por que a Pet Folia</div>
  <h2 class="h rv">O que os clientes <em>contam</em> no Google.</h2>
  <div class="qs">
@@ -264,21 +254,6 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
 (function(){
  var nav=document.getElementById('nav');
  addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>20)},{passive:true});
- // monta as trilhas de patinhas (decoração)
- var NS='http://www.w3.org/2000/svg';
- document.querySelectorAll('svg.trail').forEach(function(svg){
-  var p=document.createElementNS(NS,'path');p.setAttribute('d',svg.dataset.path);p.setAttribute('fill','none');svg.appendChild(p);
-  var L=p.getTotalLength(),n=+svg.dataset.n,vb=svg.viewBox.baseVal,sx=svg.clientWidth/vb.width||1,sy=svg.clientHeight/vb.height||1;
-  for(var i=0;i<n;i++){
-   var t=(i+.5)/n*L,a=p.getPointAtLength(Math.max(0,t-2)),b=p.getPointAtLength(Math.min(L,t+2)),c=p.getPointAtLength(t);
-   var ang=Math.atan2((b.y-a.y)*sy,(b.x-a.x)*sx),side=i%2?1:-1,off=9;
-   var x=c.x+Math.cos(ang+Math.PI/2)*off*side/sx,y=c.y+Math.sin(ang+Math.PI/2)*off*side/sy;
-   var g=document.createElementNS(NS,'g');
-   g.setAttribute('transform','translate('+x+' '+y+') scale('+(1/sx)+' '+(1/sy)+') rotate('+(ang*180/Math.PI+90)+')');
-   var u=document.createElementNS(NS,'use');u.setAttribute('href','#paw');u.setAttribute('x','-11');u.setAttribute('y','-11');u.setAttribute('width','22');u.setAttribute('height','22');
-   g.appendChild(u);svg.appendChild(g);
-  }
- });
  var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
  if(!window.gsap||!window.ScrollTrigger||RM)return;
  gsap.registerPlugin(ScrollTrigger);
@@ -288,17 +263,12 @@ footer a{color:var(--ink);border-bottom:1px solid var(--acc)}
  gsap.from('#arch',{clipPath:'inset(100% 0 0 0)',duration:1.4,ease:'power4.inOut',delay:.15,clearProps:'clipPath'});
  gsap.to('#himg',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
  gsap.to('#ring',{rotation:360,transformOrigin:'50% 50%',duration:22,repeat:-1,ease:'none'});
- // patinhas aparecendo em sequência ao rolar
- document.querySelectorAll('svg.trail').forEach(function(svg){
-  var paws=svg.querySelectorAll('use');
-  var sec=svg.parentElement;
-  gsap.fromTo(paws,{opacity:0,scale:.2,transformOrigin:'50% 50%'},{opacity:1,scale:1,stagger:.6,duration:.6,ease:'back.out(2)',scrollTrigger:{trigger:sec,start:'top 85%',end:'bottom 45%',scrub:.6}});
- });
  // revelações
  gsap.utils.toArray('.rv').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
  // contadores
  document.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,d=+c.dataset.d,o={v:0};
   var f=function(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d})};
+  if(c.getBoundingClientRect().top<innerHeight)return;
   c.textContent=f(0);
   gsap.to(o,{v:to,duration:2.2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=f(o.v)},onComplete:function(){c.textContent=f(to)}});
  });
