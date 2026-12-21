@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Jujubinha · Moda infantil em Salvador</title>
+<meta name="description" content="Use Jujubinha: moda infantil em Pernambués, Salvador. Uma forma divertida de vestir. Compre pelo WhatsApp, com entrega ou retirada na loja.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fdf4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e86a92'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23fdf4ee'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#fdf4ee;--tx:#2d2240;--g:#8b8496;--ac:#e86a92;--ln:rgba(45,34,64,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--tx);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.serif{font-family:'Young Serif',serif;font-weight:400;letter-spacing:-.03em}
+.ac{color:var(--ac)}
+.k{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--ac);margin-bottom:24px}
+.k:before{content:'';width:9px;height:9px;border-radius:50%;background:var(--ac)}
+section{padding:130px 5vw;position:relative}
+h2{font-size:clamp(42px,6.4vw,108px);line-height:.93;overflow-wrap:break-word}
+/* faixa */
+.faixa{padding:10px 5vw;text-align:center;font-size:12.5px;letter-spacing:.04em;color:var(--g);border-bottom:1px solid var(--ln)}
+.faixa b{color:var(--tx);font-weight:600}
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 5vw;background:rgba(253,244,238,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.logo{font-family:'Young Serif',serif;font-size:24px;letter-spacing:-.03em;white-space:nowrap}
+.logo span{color:var(--ac)}
+.nl{display:flex;gap:30px;font-size:14px;font-weight:500}
+.nl a{position:relative}.nl a:after{content:'';position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--ac);transform:scaleX(0);transition:transform .35s;transform-origin:left}.nl a:hover:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:14px 26px;border-radius:999px;border:1px solid var(--tx);font-size:14px;font-weight:600;letter-spacing:.04em;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn:hover{background:var(--tx);color:var(--bg)}
+.btn.f{background:var(--ac);border-color:var(--ac);color:#fff}.btn.f:hover{background:var(--tx);border-color:var(--tx)}
+nav .btn{min-height:42px;padding:10px 20px;font-size:13px}
+/* hero */
+.hero{min-height:min(calc(100vh - 110px),980px);display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;align-items:center;padding:60px 5vw 90px}
+.hero h1{font-size:clamp(54px,9.4vw,168px);line-height:.9;letter-spacing:-.04em}
+.hero h1 .wd{display:inline-block;white-space:nowrap}
+.hero h1 .ch{display:inline-block}
+.hero p{max-width:470px;margin-top:34px;font-size:18px;color:#4d445c}
+.hero .bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.pic{position:relative;justify-self:end;width:100%;max-width:520px}
+.pic .fr{aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;background:#f6d9e2}
+.pic .fr img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(.96)}
+.stk{position:absolute;left:-46px;bottom:56px;width:150px;height:150px;border-radius:50%;background:var(--tx);color:var(--bg);display:grid;place-items:center}
+.stk svg.rt{position:absolute;inset:0;width:100%;height:100%}
+.stk text{font-family:'DM Sans',sans-serif;font-size:11.4px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;fill:var(--bg)}
+.stk .ct{width:34px;height:34px}
+.tag{position:absolute;right:18px;top:26px;background:var(--bg);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;box-shadow:0 1px 0 var(--ln)}
+.tag b{color:var(--ac)}
+/* numbers */
+.nums{padding:110px 5vw;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.ng{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:20px}
+.n{padding-top:26px;border-top:1px solid var(--ln)}
+.n b{display:block;font-family:'Young Serif',serif;font-weight:400;font-size:clamp(76px,10vw,170px);line-height:.88;letter-spacing:-.05em}
+.n b small{font-size:.38em;letter-spacing:-.02em;color:var(--ac);margin-left:.08em}
+.n>span{display:block;margin-top:16px;color:var(--g);font-size:16px;max-width:240px}
+/* categorias */
+.cat{overflow:hidden;min-height:min(100vh,1000px)}
+.cat .hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.cat .hd p{max-width:360px;color:var(--g)}
+.fan{display:flex;justify-content:center;align-items:flex-start;margin-top:90px;padding-bottom:40px}
+.cd{flex:none;width:min(21vw,310px);margin:0 .5vw;background:#fff;border-radius:26px;padding:12px 12px 24px;box-shadow:0 30px 60px -40px rgba(45,34,64,.45);border:1px solid var(--ln);transition:box-shadow .4s}
+.cd .ph{aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#f6d9e2}
+.cd .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.cd:hover .ph img{transform:scale(1.05)}
+.cd .no{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--ac);margin:20px 10px 6px}
+.cd h3{font-family:'Young Serif',serif;font-weight:400;font-size:clamp(26px,2.3vw,36px);line-height:1;margin:0 10px;letter-spacing:-.02em}
+.cd p{color:var(--g);font-size:15px;margin:10px 10px 0;line-height:1.5}
+/* diferenciais */
+.dif .rows{margin-top:70px;border-top:1px solid var(--ln)}
+.rw{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:4vw;align-items:baseline;padding:44px 0;border-bottom:1px solid var(--ln)}
+.rw .i{font-family:'Young Serif',serif;font-size:22px;color:var(--ac)}
+.rw h3{font-family:'Young Serif',serif;font-weight:400;font-size:clamp(30px,3.2vw,52px);line-height:1;letter-spacing:-.03em}
+.rw q{font-size:clamp(19px,1.6vw,24px);line-height:1.45;color:#4d445c;quotes:"\201C" "\201D"}
+.rw small{display:block;margin-top:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
+/* visite */
+.vis{display:grid;grid-template-columns:1fr 1.15fr;gap:5vw;align-items:stretch}
+.inf{margin-top:44px}
+.inf div{padding:22px 0;border-top:1px solid var(--ln);display:grid;grid-template-columns:130px 1fr;gap:20px}
+.inf div:last-child{border-bottom:1px solid var(--ln)}
+.inf dt{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--g);padding-top:4px}
+.inf dd{font-size:18px}
+.map{border-radius:30px;overflow:hidden;min-height:460px;border:1px solid var(--ln);background:#efe4dc}
+.map iframe{width:100%;height:100%;min-height:460px;border:0;filter:grayscale(1) sepia(.18) contrast(.95) brightness(1.03)}
+/* final */
+.end{min-height:min(100vh,960px);background:var(--tx);color:var(--bg);display:grid;place-items:center;text-align:center;overflow:hidden}
+.end h2{font-size:clamp(50px,8.6vw,150px);max-width:1200px}
+.end p{color:#bdb3c9;margin:30px auto 0;max-width:460px}
+.end .btn{margin-top:42px;border-color:var(--ac)}
+.blob{position:absolute;border-radius:50%;background:var(--ac);opacity:.14}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:30px 5vw 96px;color:var(--g);font-size:14px;border-top:1px solid var(--ln)}
+footer a:hover{color:var(--ac)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:9px;background:var(--tx);color:var(--bg);border-radius:999px;padding:12px 18px 12px 14px;font-size:14px;font-weight:600;box-shadow:0 14px 30px -14px rgba(45,34,64,.6);transition:background .3s}
+.wa:hover{background:var(--ac)}
+.wa svg{width:20px;height:20px}
+@media(max-width:860px){
+ body{font-size:16px}
+ section{padding:96px 6vw}
+ .nl{display:none}
+ nav .btn{display:none}
+ .hero{grid-template-columns:1fr;padding:40px 6vw 80px;gap:56px}
+ .pic{justify-self:center;max-width:340px;margin-right:14px}
+ .stk{left:-18px;bottom:26px;width:118px;height:118px}
+ .stk text{font-size:11.4px}
+ .ng{grid-template-columns:1fr;gap:0}
+ .n{padding:26px 0 30px}
+ .fan{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;margin-top:56px}
+ .cd{width:auto;margin:0;padding:8px 8px 18px;border-radius:20px}
+ .cd .ph{border-radius:14px}
+ .cd .no{margin:14px 6px 4px;font-size:11px}
+ .cd h3{margin:0 6px;font-size:22px}
+ .cd p{margin:8px 6px 0;font-size:13.5px}
+ .rw{grid-template-columns:1fr;gap:12px;padding:34px 0}
+ .vis{grid-template-columns:1fr}
+ .inf div{grid-template-columns:1fr;gap:6px}
+ .map,.map iframe{min-height:340px}
+ .cat{min-height:0}
+}
+</style></head><body>
+<div class="faixa">Prévia de site feita especialmente para a <b>Use Jujubinha</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="logo" href="#topo">use jujubinha<span>.</span></a>
+ <div class="nl"><a href="#looks">Looks</a><a href="#porque">Por que a Juju</a><a href="#visite">Visite</a></div>
+ <a class="btn f" href="https://wa.me/message/H2VA2KUE75EZI1" target="_blank" rel="noopener">Comprar no WhatsApp</a></nav>
+
+<header class="hero" id="topo">
+ <div>
+  <div class="k hk">Moda infantil · Pernambués, Salvador</div>
+  <h1 class="serif" id="h1">Uma forma <span class="ac">divertida</span> de vestir.</h1>
+  <p class="hf">Roupa bonita e de qualidade para a criançada, com atendimento rápido e cuidadoso. Escolha pelo WhatsApp e receba em casa ou retire na loja.</p>
+  <div class="bt hf"><a class="btn f" href="https://wa.me/message/H2VA2KUE75EZI1" target="_blank" rel="noopener">Comprar no WhatsApp</a><a class="btn" href="#visite">Como chegar</a></div>
+ </div>
+ <div class="pic hf2">
+  <div class="fr"><img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=1600&q=80&auto=format&fit=crop" alt="Camiseta infantil branca com acessórios sobre fundo rosa"></div>
+  <div class="tag"><b>4,9</b> no Google</div>
+  <div class="stk" aria-label="Entrega e retirada na loja">
+   <svg class="rt" id="stk" viewBox="0 0 150 150"><defs><path id="cp" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#cp" textLength="350">entrega e retirada na loja · entrega e retirada na loja ·</textPath></text></svg>
+   <svg class="ct" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="#e86a92"/></svg>
+  </div>
+ </div>
+</header>
+
+<section class="nums">
+ <div class="k">Os números</div>
+ <div class="ng">
+  <div class="n"><b><span class="cnt" data-to="4.9" data-d="1">4,9</span></b><span>nota média no Google</span></div>
+  <div class="n"><b><span class="cnt" data-to="98" data-d="0">98</span></b><span>avaliações de clientes no Google</span></div>
+  <div class="n"><b><span class="cnt" data-to="17.8" data-d="1">17,8</span><small>mil</small></b><span>seguidores no Instagram @usejujubinha</span></div>
+ </div>
+</section>
+
+<section class="cat" id="looks">
+ <div class="hd"><div><div class="k">O guarda-roupa</div><h2 class="serif">Tem look pra<br>cada <span class="ac">aventura.</span></h2></div>
+ <p>Para elas, para eles e para todo dia. Você escolhe pelo WhatsApp e a gente cuida do resto.</p></div>
+ <div class="fan" id="fan">
+  <article class="cd"><div class="ph"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=900&q=80&auto=format&fit=crop" alt="Menina sorrindo com laço no cabelo" loading="lazy"></div><div class="no">01</div><h3>Menina</h3><p>Looks para elas brincarem, passearem e arrasarem.</p></article>
+  <article class="cd"><div class="ph"><img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=900&q=80&auto=format&fit=crop" alt="Menino com cardigã e bermuda" loading="lazy"></div><div class="no">02</div><h3>Menino</h3><p>Peças para eles, confortáveis e cheias de estilo.</p></article>
+  <article class="cd"><div class="ph"><img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=900&q=80&auto=format&fit=crop" alt="Criança de camiseta vermelha ao ar livre" loading="lazy"></div><div class="no">03</div><h3>Dia a dia</h3><p>Roupa bonita e de qualidade para a rotina da criançada.</p></article>
+  <article class="cd"><div class="ph"><img src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=900&q=80&auto=format&fit=crop" alt="Dois irmãos sorrindo" loading="lazy"></div><div class="no">04</div><h3>Entrega e retirada</h3><p>Compre no WhatsApp: a gente entrega ou você retira na loja.</p></article>
+ </div>
+</section>
+
+<section class="dif" id="porque">
+ <div class="k">Por que a Juju</div>
+ <h2 class="serif">Quem compra,<br><span class="ac">volta e indica.</span></h2>
+ <div class="rows">
+  <div class="rw"><div class="i">01</div><h3>Qualidade que se vê</h3><div><q>As roupas são de qualidade, fora a beleza.</q><small>Avaliação no Google</small></div></div>
+  <div class="rw"><div class="i">02</div><h3>Rápida no retorno e na entrega</h3><div><q>Retorno rápido, comunicação clara e muita praticidade.</q><small>Avaliação no Google</small></div></div>
+  <div class="rw"><div class="i">03</div><h3>Atendimento com carinho</h3><div><q>Sempre solícita, educada e ágil!</q><small>Avaliação no Google</small></div></div>
+ </div>
+</section>
+
+<section class="vis" id="visite">
+ <div>
+  <div class="k">Visite a loja</div>
+  <h2 class="serif">Pertinho de você, em <span class="ac">Pernambués.</span></h2>
+  <dl class="inf">
+   <div><dt>Endereço</dt><dd>Rua Thomaz Gonzaga, 315<br>Pernambués, Salvador, BA<br>41100-000</dd></div>
+   <div><dt>Horário</dt><dd>Seg a sáb: 9h às 18h30<br>Dom: 9h às 13h</dd></div>
+   <div><dt>Telefone</dt><dd><a href="tel:+5571987072463">(71) 98707-2463</a></dd></div>
+  </dl>
+ </div>
+ <div class="map"><iframe title="Mapa da Use Jujubinha" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Thomaz%20Gonzaga%2C%20315%2C%20Pernambu%C3%A9s%2C%20Salvador%2C%20BA%2C%2041100-000&output=embed"></iframe></div>
+</section>
+
+<section class="end">
+ <div class="blob" style="width:44vw;height:44vw;left:-14vw;top:-12vw"></div>
+ <div class="blob" style="width:30vw;height:30vw;right:-8vw;bottom:-10vw"></div>
+ <div style="position:relative">
+  <div class="k">Próximo passo</div>
+  <h2 class="serif" id="eh">O próximo look está a <span class="ac">uma mensagem.</span></h2>
+  <p>Chama no WhatsApp, conta o que procura e escolha entre entrega ou retirada na loja.</p>
+  <a class="btn f" href="https://wa.me/message/H2VA2KUE75EZI1" target="_blank" rel="noopener">Falar no WhatsApp</a>
+ </div>
+</section>
+<footer><span>Use Jujubinha · Moda infantil em Salvador, BA</span><a href="https://www.instagram.com/usejujubinha/" target="_blank" rel="noopener">@usejujubinha</a></footer>
+
+<a class="wa" href="https://wa.me/message/H2VA2KUE75EZI1" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>WhatsApp</a>
+
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(!window.gsap||reduce)return;
+ gsap.registerPlugin(ScrollTrigger);gsap.ticker.lagSmoothing(0);
+ var mob=innerWidth<860;
+ /* titulo letra por letra */
+ var h1=document.getElementById('h1');
+ function split(node){Array.prototype.slice.call(node.childNodes).forEach(function(n){
+  if(n.nodeType===3){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(w){if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(' '));return}var s=document.createElement('span');s.className='wd';w.split('').forEach(function(c){var x=document.createElement('span');x.className='ch';x.textContent=c;s.appendChild(x)});f.appendChild(s)});n.parentNode.replaceChild(f,n)}
+  else if(n.nodeType===1)split(n)})}
+ split(h1);
+ var tl=gsap.timeline();
+ tl.from('#h1 .ch',{y:70,opacity:0,rotation:-8,scale:.6,transformOrigin:'50% 100%',duration:.8,stagger:.035,ease:'back.out(2.6)'})
+   .from('.hk,.hf',{opacity:0,y:24,duration:.8,stagger:.1,ease:'power3.out'},'-=.6')
+   .from('.hf2 .fr',{opacity:0,scale:.92,y:40,duration:1.1,ease:'back.out(1.4)'},0.2)
+   .from('.hf2 .tag,.hf2 .stk',{opacity:0,scale:.4,duration:.8,stagger:.15,ease:'back.out(2.2)'},'-=.5');
+ /* sticker girando */
+ gsap.to('#stk',{rotation:360,transformOrigin:'50% 50%',duration:16,repeat:-1,ease:'none'});
+ gsap.to('.hf2 .fr img',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ /* contadores */
+ document.querySelectorAll('.cnt').forEach(function(c){var o={v:0},to=+c.dataset.to,d=+c.dataset.d;c.textContent=(0).toFixed(d).replace('.',',');
+  gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=o.v.toFixed(d).replace('.',',')}})});
+ gsap.from('.n',{opacity:0,y:40,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.nums',start:'top 85%',once:true}});
+ /* cards em leque */
+ var cds=gsap.utils.toArray('.cd'),rot=mob?[-3,2.5,-2,3]:[-10,-3.5,3.5,10],yo=mob?[0,10,0,10]:[46,6,6,46];
+ var fan=document.getElementById('fan'),fr=fan.getBoundingClientRect(),cx=fr.left+fr.width/2;
+ cds.forEach(function(c,i){var r=c.getBoundingClientRect(),dx=mob?0:cx-(r.left+r.width/2);
+  gsap.fromTo(c,{x:dx,y:mob?60:140,rotation:0,opacity:0},{x:0,y:yo[i],rotation:rot[i],opacity:1,duration:1.3,delay:mob?(i%2)*.12:i*.08,ease:'back.out(1.3)',scrollTrigger:{trigger:fan,start:'top 82%',once:true}});
+  c.addEventListener('mouseenter',function(){gsap.to(c,{rotation:0,y:yo[i]-20,scale:1.03,duration:.5,ease:'back.out(2)'})});
+  c.addEventListener('mouseleave',function(){gsap.to(c,{rotation:rot[i],y:yo[i],scale:1,duration:.6,ease:'back.out(2)'})});
+ });
+ /* revelacoes */
+ gsap.utils.toArray('section h2,.cat .hd p,.rw,.inf div,.map').forEach(function(e){gsap.from(e,{opacity:0,y:44,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 98%',once:true}})});
+ gsap.to('.blob',{scale:1.25,duration:5,yoyo:true,repeat:-1,ease:'sine.inOut',stagger:1.2});
+})();
+</script></body></html>

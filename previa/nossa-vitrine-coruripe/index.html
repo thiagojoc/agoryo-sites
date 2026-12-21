@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nossa Vitrine · Moda e enxoval em Coruripe, AL</title>
+<meta name="description" content="Nossa Vitrine: moda feminina, masculina e infantil, enxoval e moda bebê no Centro de Coruripe, AL. Veja o catálogo e fale com a equipe.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f1ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a22'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%23f5f1ea'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+<style>
+:root{--bg:#f5f1ea;--ink:#1b2a22;--g:#87907f;--acc:#2e8b57;--line:rgba(27,42,34,.14);--soft:#ebe5da}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Figtree',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.d{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.d i,.d em{font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;color:var(--acc);letter-spacing:-.03em}
+.k{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.k:before{content:'';width:30px;height:1px;background:var(--acc)}
+/* faixa de prévia */
+.pv{background:var(--ink);color:#c9cfc3;padding:9px 5vw;font-size:12px;letter-spacing:.04em;text-align:center}
+.pv b{color:var(--bg);font-weight:600}
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px 5vw;background:rgba(245,241,234,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Libre Caslon Display',serif;font-size:25px;letter-spacing:-.01em;line-height:1}
+.logo i{font-family:'Libre Caslon Text',serif;color:var(--acc)}
+.nl{display:flex;gap:30px;font-size:13px;letter-spacing:.05em;color:#4a5a50}
+.nl a:hover{color:var(--acc)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--ink);border-radius:999px;padding:12px 22px;font-size:13px;font-weight:600;letter-spacing:.03em;transition:background .3s,color .3s,border-color .3s;white-space:nowrap}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill.s{background:var(--acc);border-color:var(--acc);color:#fff}.pill.s:hover{background:var(--ink);border-color:var(--ink)}
+.pill.l{border-color:rgba(245,241,234,.55);color:var(--bg)}.pill.l:hover{background:var(--bg);color:var(--ink)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:center;padding:min(9vh,81px) 5vw min(8vh,72px);min-height:clamp(600px,84svh,900px)}
+.hero h1{font-size:clamp(54px,9vw,156px);line-height:.88;letter-spacing:-.035em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.hero h1 .ln>span{display:inline-block}
+.hero p{max-width:470px;font-size:17px;color:#4a5a50;margin-top:36px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero .ph{position:relative;aspect-ratio:4/5;max-height:min(72vh,648px);width:100%;overflow:hidden;border-radius:4px}
+.hero .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;filter:saturate(.75) sepia(.12) contrast(.96)}
+.hero .ph .tg{position:absolute;left:16px;bottom:16px;background:var(--bg);border-radius:999px;padding:8px 15px;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+/* faixa de palavras */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--bg)}
+.mq .tr{display:flex;width:max-content;will-change:transform}
+.mq .gr{display:flex;align-items:center;flex:none}
+.mq span{font-family:'Libre Caslon Display',serif;font-size:clamp(40px,6vw,96px);line-height:1;padding:0 .35em;white-space:nowrap}
+.mq span:nth-child(4n+3){font-family:'Libre Caslon Text',serif;font-style:italic;color:var(--acc)}
+.mq b{font-size:clamp(18px,2vw,30px);color:var(--g);font-weight:400}
+/* números */
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.nums>div{padding:min(7vh,63px) 5vw;display:flex;flex-direction:column;gap:12px}
+.nums>div+div{border-left:1px solid var(--line)}
+.nums b{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:clamp(64px,8.4vw,140px);line-height:.85;letter-spacing:-.035em}
+.nums b small{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:.42em;color:var(--acc);margin-left:.1em}
+.nums .tx{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:clamp(40px,4.4vw,72px);line-height:.95;color:var(--acc)}
+.nums span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+section{padding:min(15vh,135px) 5vw}
+h2.d{font-size:clamp(44px,6.4vw,112px);line-height:.92;letter-spacing:-.03em}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end;margin-bottom:min(8vh,72px)}
+.hd p{color:#4a5a50;font-size:17px;max-width:440px;justify-self:end}
+/* categorias */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6vw}
+.cat{position:relative;display:block;text-align:left;width:100%;overflow:hidden;border-radius:4px;aspect-ratio:3/4;background:var(--soft);color:var(--bg)}
+.cat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) sepia(.1) brightness(.9);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.cat:hover img{transform:scale(1.06)}
+.cat:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(27,42,34,.8),rgba(27,42,34,0) 55%)}
+.cat .cp{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.cat small{font-size:11px;letter-spacing:.24em;opacity:.8}
+.cat h3{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:clamp(28px,2.6vw,42px);line-height:1;margin:8px 0 6px}
+.cat p{font-size:14px;opacity:.88}
+/* catálogo */
+.cat-sec{background:var(--soft)}
+.fl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:min(6vh,54px)}
+.fl button{border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-size:14px;font-weight:500;background:var(--bg);transition:background .3s,color .3s,border-color .3s}
+.fl button:hover{border-color:var(--ink)}
+.fl button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl button sup{font-size:10px;margin-left:4px;opacity:.6}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw 1.6vw}
+.pc{background:var(--bg);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e2dccf}
+.pc .im img{width:100%;height:100%;object-fit:cover;filter:saturate(.78) sepia(.08);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .im img{transform:scale(1.05)}
+.pc .tag{position:absolute;left:12px;top:12px;background:var(--bg);border-radius:999px;padding:6px 12px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.pc .sold{position:absolute;right:12px;top:12px;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 12px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.pc.esg .im img{filter:grayscale(1) opacity(.7)}
+.pc .bd{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc h3{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:26px;line-height:1.05;letter-spacing:-.01em}
+.pc p{font-size:14px;color:#4a5a50}
+.pc .tm{font-size:12px;letter-spacing:.08em;color:var(--g)}
+.pc .ft{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pc .pr{font-family:'Libre Caslon Text',serif;font-style:italic;font-size:18px;color:var(--acc)}
+.pc .bt{border:1px solid var(--ink);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;transition:background .3s,color .3s;white-space:nowrap}
+.pc .bt:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.pc .bt[aria-disabled="true"]{opacity:.4;pointer-events:none;border-style:dashed}
+.cnote{margin-top:min(6vh,54px);font-size:13px;color:var(--g);display:flex;align-items:center;gap:10px}
+.cnote:before{content:'';width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--g)}
+/* diferenciais */
+.dif{background:var(--ink);color:var(--bg)}
+.dif .k{color:#a9b2a3}
+.dif h2 i{color:#7fc79c}
+.dl{margin-top:min(9vh,81px);display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}
+.di{border-top:1px solid rgba(245,241,234,.2);padding-top:28px}
+.di .n{font-family:'Libre Caslon Text',serif;font-style:italic;color:#7fc79c;font-size:20px}
+.di h3{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:clamp(30px,2.8vw,46px);line-height:1;margin:18px 0 14px}
+.di p{color:#c3cabe;font-size:16px;max-width:380px}
+/* visite */
+.vis{display:grid;grid-template-columns:.9fr 1.1fr;gap:5vw;align-items:stretch}
+.vis .rows{margin-top:min(6vh,54px);border-top:1px solid var(--line)}
+.vis .rw{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);font-size:16px}
+.vis .rw b{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--g);font-weight:500;padding-top:4px}
+.map{position:relative;min-height:480px;border-radius:4px;overflow:hidden;background:var(--soft)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(.9) brightness(1.05) sepia(.18) hue-rotate(60deg)}
+/* como funciona */
+.how{border-top:1px solid var(--line)}
+.how h2{max-width:900px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2vw;margin-top:min(8vh,72px);counter-reset:s}
+.st{border:1px solid var(--line);border-radius:4px;padding:34px 30px;background:var(--bg);position:relative}
+.st .n{font-family:'Libre Caslon Display',serif;font-size:64px;line-height:.8;color:var(--acc)}
+.st h3{font-family:'Libre Caslon Display',serif;font-weight:400;font-size:28px;line-height:1.05;margin:22px 0 10px}
+.st p{font-size:15px;color:#4a5a50}
+.st code{font-family:inherit;background:var(--soft);border-radius:4px;padding:1px 6px;font-size:14px}
+.how .note{margin-top:min(5vh,45px);font-size:14px;color:var(--g);max-width:620px}
+/* final */
+.end{position:relative;min-height:clamp(600px,92svh,960px);display:grid;place-items:center;text-align:center;overflow:hidden;color:var(--bg);padding:min(12vh,108px) 6vw}
+.end .bgi{position:absolute;inset:-12% 0;background:url(https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=2000&q=80&auto=format&fit=crop) center/cover;filter:saturate(.6) brightness(.38)}
+.end:before{content:'';position:absolute;inset:0;background:rgba(27,42,34,.35);z-index:1}
+.end .in{position:relative;z-index:2}
+.end h2{font-size:clamp(52px,9vw,160px);line-height:.88}
+.end h2 i{color:#8fd4aa}
+.end p{margin:28px auto 38px;max-width:500px;font-size:17px;color:#dfe4da}
+footer{padding:42px 5vw;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--g)}
+footer a{color:var(--ink);border-bottom:1px solid var(--line)}
+/* botão fixo */
+.fx{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;border-radius:999px;padding:12px 18px 12px 14px;font-size:13px;font-weight:600;box-shadow:0 10px 30px -12px rgba(27,42,34,.6);transition:background .3s}
+.fx:hover{background:var(--ink)}
+.fx svg{width:18px;height:18px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.nl{display:none}}
+@media(max-width:860px){
+ .hero{grid-template-columns:1fr;gap:min(6vh,54px);padding-top:min(6vh,54px);min-height:0}
+ .hero .ph{aspect-ratio:4/5;max-height:none}
+ .nums{grid-template-columns:1fr}.nums>div+div{border-left:0;border-top:1px solid var(--line)}
+ .nums>div{flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:8px 18px;padding:min(4vh,36px) 5vw}
+ .hd{grid-template-columns:1fr;gap:20px}.hd p{justify-self:start}
+ .cats{grid-template-columns:1fr 1fr;gap:10px}
+ .cat .cp{left:14px;right:14px;bottom:12px}.cat p{display:none}
+ .grid{grid-template-columns:1fr 1fr;gap:14px 10px}
+ .pc .bd{padding:14px 14px 16px}.pc h3{font-size:21px}.pc p{font-size:13px}
+ .pc .ft{flex-direction:column;align-items:stretch}.pc .bt{text-align:center}
+ .fl{flex-wrap:nowrap;overflow-x:auto;margin-left:-5vw;margin-right:-5vw;padding:0 5vw 6px;scrollbar-width:none}
+ .fl::-webkit-scrollbar{display:none}.fl button{flex:none}
+ .dl,.steps{grid-template-columns:1fr;gap:20px}
+ .vis{grid-template-columns:1fr}.map{min-height:360px}
+ .vis .rw{grid-template-columns:1fr;gap:4px}
+ section{padding:min(11vh,99px) 5vw}
+ footer{flex-direction:column}
+}
+@media(max-width:420px){.logo{font-size:21px}nav .pill{padding:9px 14px;font-size:12px}.hero .cta .pill{flex:1 1 auto}}
+</style></head><body>
+<div class="pv">Prévia de site feita especialmente para a <b>Nossa Vitrine</b>. Ainda não é o site oficial da loja.</div>
+<nav><a class="logo" href="#topo">Nossa <i>Vitrine</i></a><div class="nl"><a href="#catalogo">Catálogo</a><a href="#porque">A loja</a><a href="#visite">Visite</a></div><a class="pill s" data-contato href="https://ig.me/m/nossa_vitrineoficial" target="_blank" rel="noopener">Fale com a equipe</a></nav>
+
+<header class="hero" id="topo">
+ <div>
+  <div class="k" id="hk">Moda e enxoval · Centro de Coruripe, AL</div>
+  <h1 class="d" id="h1"><span class="ln"><span>Sua família</span></span><span class="ln"><span><i>vestindo</i></span></span><span class="ln"><span><i>bem.</i></span></span></h1>
+  <div id="hl"><p>Moda feminina, masculina e infantil, enxoval e moda bebê num lugar só. Veja as peças no catálogo e fale com a equipe pra separar a sua.</p>
+  <div class="cta"><a class="pill s" href="#catalogo">Ver o catálogo</a><a class="pill" data-contato href="https://ig.me/m/nossa_vitrineoficial" target="_blank" rel="noopener">Fale com a equipe</a></div></div>
+ </div>
+ <div class="ph" id="hph"><img id="himg" src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=80&auto=format&fit=crop" alt="Arara com roupas em loja"><span class="tg">Coruripe, AL</span></div>
+</header>
+
+<div class="mq" aria-label="Feminina, masculina, infantil, enxoval, bebê"><div class="tr" id="mqt"><div class="gr"><span>feminina</span><b>·</b><span>masculina</span><b>·</b><span>infantil</span><b>·</b><span>enxoval</span><b>·</b><span>bebê</span><b>·</b></div><div class="gr" aria-hidden="true"><span>feminina</span><b>·</b><span>masculina</span><b>·</b><span>infantil</span><b>·</b><span>enxoval</span><b>·</b><span>bebê</span><b>·</b></div></div></div>
+
+<div class="nums">
+ <div><b class="cnt" data-to="13" data-d="0" data-suf="mil">13<small>mil</small></b><span>seguidores no Instagram</span></div>
+ <div><b class="cnt" data-to="769" data-d="0">769</b><span>posts de novidades no Instagram</span></div>
+ <div><div class="tx">Centro</div><span>de Coruripe, AL</span></div>
+</div>
+
+<section id="linhas">
+ <div class="hd"><div><div class="k">Capítulo 01 · As linhas</div><h2 class="d">Do enxoval<br>ao <i>look de festa.</i></h2></div><p>Quatro linhas pra vestir a família inteira. Toque numa delas pra ver as peças no catálogo.</p></div>
+ <div class="cats">
+  <button class="cat" data-ir="Feminina"><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=1200&q=80&auto=format&fit=crop" alt="Moda feminina"><div class="cp"><small>01</small><h3>Feminina</h3><p>Vestidos e looks pras festividades</p></div></button>
+  <button class="cat" data-ir="Masculina"><img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=1200&q=80&auto=format&fit=crop" alt="Moda masculina"><div class="cp"><small>02</small><h3>Masculina</h3><p>Confortável e com estilo</p></div></button>
+  <button class="cat" data-ir="Infantil"><img src="https://images.unsplash.com/photo-1621452773781-0f992fd1f5cb?w=1200&q=80&auto=format&fit=crop" alt="Moda infantil"><div class="cp"><small>03</small><h3>Infantil</h3><p>Conjuntinhos, bermudas e polos</p></div></button>
+  <button class="cat" data-ir="Enxoval e bebê"><img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=1200&q=80&auto=format&fit=crop" alt="Enxoval de bebê"><div class="cp"><small>04</small><h3>Enxoval e bebê</h3><p>Pra chegada do bebê</p></div></button>
+ </div>
+</section>
+
+<section class="cat-sec" id="catalogo">
+ <div class="hd"><div><div class="k">Capítulo 02 · O catálogo</div><h2 class="d">Gostou?<br><i>É só pedir.</i></h2></div><p>Escolha a peça e toque em “Quero essa”. A equipe responde com tamanhos, cores e valores.</p></div>
+ <div class="fl" id="fl" role="group" aria-label="Filtrar por categoria"></div>
+ <div class="grid" id="grid" aria-live="polite"><noscript><p class="empty">Ative o JavaScript para ver o catálogo, ou fale com a equipe pelo Instagram @nossa_vitrineoficial.</p></noscript></div>
+ <div class="cnote" id="cnote">Catálogo atualizado pela própria loja.</div>
+</section>
+
+<section class="dif" id="porque">
+ <div class="k">Capítulo 03 · A loja</div>
+ <h2 class="d">Uma vitrine<br>pra <i>família toda.</i></h2>
+ <div class="dl">
+  <div class="di"><span class="n">i.</span><h3>A família inteira vestida</h3><p>Moda feminina, masculina e infantil na mesma loja. Dá pra resolver o look de todo mundo numa visita só.</p></div>
+  <div class="di"><span class="n">ii.</span><h3>Enxoval e moda bebê</h3><p>Do enxoval às primeiras roupinhas, tudo pra chegada do bebê.</p></div>
+  <div class="di"><span class="n">iii.</span><h3>Atendimento perto de você</h3><p>Fale com a equipe pelo WhatsApp ou pelo Instagram, ou venha até a loja, no Centro de Coruripe.</p></div>
+ </div>
+</section>
+
+<section id="visite">
+ <div class="vis">
+  <div>
+   <div class="k">Capítulo 04 · Visite</div>
+   <h2 class="d">No Centro<br>de <i>Coruripe.</i></h2>
+   <div class="rows">
+    <div class="rw"><b>Endereço</b><span>Centro, Coruripe, AL</span></div>
+    <div class="rw"><b>Horário</b><span>Fale com a equipe para saber o horário de hoje.</span></div>
+    <div class="rw"><b>Instagram</b><a href="https://www.instagram.com/nossa_vitrineoficial/" target="_blank" rel="noopener">@nossa_vitrineoficial</a></div>
+   </div>
+   <div style="margin-top:34px"><a class="pill s" data-contato href="https://ig.me/m/nossa_vitrineoficial" target="_blank" rel="noopener">Fale com a equipe &rarr;</a></div>
+  </div>
+  <div class="map"><iframe title="Mapa do Centro de Coruripe" src="https://www.google.com/maps?q=Centro%2C%20Coruripe%2C%20AL&amp;output=embed"></iframe></div>
+ </div>
+</section>
+
+<section class="how" id="como">
+ <div class="k">Capítulo 05 · Para a loja</div>
+ <h2 class="d">Seu catálogo, atualizado<br><i>pelo celular.</i></h2>
+ <div class="steps">
+  <div class="st"><div class="n">1</div><h3>Abra a planilha</h3><p>A loja recebe uma planilha (ou um formulário) do Google, que abre no celular. Cada linha é uma peça: nome, categoria, foto, preço e tamanhos.</p></div>
+  <div class="st"><div class="n">2</div><h3>Cadastre a peça nova</h3><p>Chegou novidade? Preencha uma linha com a foto e pronto. Em poucos minutos ela aparece no site, sem precisar de ninguém.</p></div>
+  <div class="st"><div class="n">3</div><h3>Esgotou, marcou, sumiu</h3><p>Escreva <code>esgotado</code> e a peça ganha um selo. Escreva <code>oculto</code> e ela sai do site até voltar ao estoque.</p></div>
+ </div>
+ <p class="note">Sem painel complicado: quem já usa o celular para postar no Instagram consegue manter o site em dia.</p>
+</section>
+
+<section class="end" id="contato"><div class="bgi" id="ebg"></div><div class="in"><div class="k" style="justify-content:center;color:#cfd6c9">O próximo passo</div><h2 class="d" id="eh">Vista a família<br><i>com a gente.</i></h2><p>Mande uma mensagem pra equipe da Nossa Vitrine e veja as novidades da semana.</p><a class="pill l" data-contato href="https://ig.me/m/nossa_vitrineoficial" target="_blank" rel="noopener">Fale com a equipe &rarr;</a></div></section>
+
+<footer><span>Nossa Vitrine · Moda e enxoval · Centro, Coruripe, AL</span><span>Instagram <a href="https://www.instagram.com/nossa_vitrineoficial/" target="_blank" rel="noopener">@nossa_vitrineoficial</a></span><span>Prévia feita pela Agoryo</span></footer>
+
+<a class="fx" data-contato href="https://ig.me/m/nossa_vitrineoficial" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3 21l1.4-5.3A8.5 8.5 0 1 1 21 12z"/></svg>Fale com a equipe</a>
+
+<script>
+/* ================= CONFIGURAÇÃO ================= */
+// Número de WhatsApp da loja, só dígitos com DDI e DDD (ex.: '5582999999999').
+// Vazio: os botões abrem a conversa no Instagram (DM).
+// Preenchido: os botões abrem o WhatsApp com a mensagem "Olá! Quero a peça: {nome}".
+const WHATSAPP = '';
+
+// Fonte do catálogo. Para ligar o site à planilha da loja, basta trocar 'catalogo.csv'
+// pela URL do Google Sheets em Arquivo > Compartilhar > Publicar na web > formato CSV
+// (algo como https://docs.google.com/spreadsheets/d/e/.../pub?output=csv).
+// A planilha precisa ter as colunas: nome,categoria,descricao,preco,tamanhos,foto,status
+// status: disponivel | esgotado (mostra selo) | oculto (some do site).
+const CATALOGO_URL = 'catalogo.csv';
+
+const INSTAGRAM_DM = 'https://ig.me/m/nossa_vitrineoficial';
+const CATEGORIAS = ['Todas','Feminina','Masculina','Infantil','Enxoval e bebê'];
+
+// Cópia dos mesmos dados do catalogo.csv, usada se o fetch falhar (ex.: arquivo aberto via file://).
+const CATALOGO_RESERVA = `nome,categoria,descricao,preco,tamanhos,foto,status
+Vestido de festa,Feminina,"Vestidos para o fim de ano e as festividades, pra chegar bem vestida.",,,https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=900&q=80&auto=format&fit=crop,disponivel
+Conjuntinho infantil menina,Infantil,"Conjuntinho feminino infantil, com charme e conforto.",,,https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=900&q=80&auto=format&fit=crop,disponivel
+Conjuntinho infantil menino,Infantil,Conjuntinho masculino infantil pro dia a dia dos pequenos.,,,https://images.unsplash.com/photo-1596870230751-ebdfce98ec42?w=900&q=80&auto=format&fit=crop,disponivel
+Bermuda infantil masculina,Infantil,Bermudas para meninos em várias cores.,,,https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=900&q=80&auto=format&fit=crop,disponivel
+Polo infantil menino,Infantil,Polos infantis para meninos em várias cores.,,,https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=900&q=80&auto=format&fit=crop,disponivel
+Moda masculina,Masculina,"Looks masculinos confortáveis, estilosos e elegantes. Peça as novidades à equipe.",,,https://images.unsplash.com/photo-1617114919297-3c8ddb01f599?w=900&q=80&auto=format&fit=crop,disponivel
+Enxoval e moda bebê,Enxoval e bebê,"Enxoval e roupinhas para o bebê. Peça as novidades à equipe.",,,https://images.unsplash.com/photo-1522771930-78848d9293e8?w=900&q=80&auto=format&fit=crop,disponivel
+`;
+/* ================================================= */
+
+(function(){
+ // sem animação se o movimento estiver reduzido ou em captura de tela muito alta (print de página inteira)
+ var motion=!!(window.gsap&&window.ScrollTrigger)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&innerHeight<=1600;
+ var hasFlip=motion&&!!window.Flip;
+ if(motion){gsap.registerPlugin(ScrollTrigger);if(hasFlip)gsap.registerPlugin(Flip)}
+
+ function linkPeca(nome){
+  if(WHATSAPP)return 'https://wa.me/'+WHATSAPP.replace(/\D/g,'')+'?text='+encodeURIComponent('Olá! Quero a peça: '+nome);
+  return INSTAGRAM_DM;
+ }
+ // botões gerais
+ if(WHATSAPP){document.querySelectorAll('[data-contato]').forEach(function(a){a.href='https://wa.me/'+WHATSAPP.replace(/\D/g,'')+'?text='+encodeURIComponent('Olá! Vi o site da Nossa Vitrine e quero saber mais.')})}
+
+ // CSV com suporte a aspas, aspas duplas escapadas, vírgulas e quebras de linha dentro de campos
+ function parseCSV(txt){
+  txt=txt.replace(/^﻿/,'');
+  var rows=[],row=[],f='',q=false;
+  for(var i=0;i<txt.length;i++){
+   var c=txt[i];
+   if(q){
+    if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}
+    else f+=c;
+   }else{
+    if(c==='"')q=true;
+    else if(c===','){row.push(f);f=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&txt[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+    else f+=c;
+   }
+  }
+  if(f!==''||row.length){row.push(f);rows.push(row)}
+  rows=rows.filter(function(r){return r.some(function(x){return x.trim()!==''})});
+  if(!rows.length)return [];
+  var h=rows.shift().map(function(x){return norm(x)});
+  return rows.map(function(r){var o={};h.forEach(function(k,j){o[k]=(r[j]||'').trim()});return o});
+ }
+ function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+ function esc(s){return (s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+ var grid=document.getElementById('grid'),fl=document.getElementById('fl'),atual='Todas';
+
+ function render(itens,fonte){
+  grid.dataset.fonte=fonte;if(window.console)console.info('Nossa Vitrine: catálogo carregado de '+(fonte==='planilha'?CATALOGO_URL:'cópia embutida')+' ('+itens.length+' linhas)');
+  document.getElementById('catalogo').dataset.fonte=fonte;
+  itens=itens.filter(function(p){return p.nome&&norm(p.status)!=='oculto'});
+  grid.innerHTML='';
+  itens.forEach(function(p){
+   var esg=norm(p.status)==='esgotado';
+   var cat=CATEGORIAS.find(function(c){return norm(c)===norm(p.categoria)})||p.categoria||'';
+   var el=document.createElement('article');
+   el.className='pc'+(esg?' esg':'');el.dataset.cat=norm(cat);
+   el.innerHTML='<div class="im">'+(p.foto?'<img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nome)+'">':'')+'<span class="tag">'+esc(cat)+'</span>'+(esg?'<span class="sold">Esgotado</span>':'')+'</div>'+
+    '<div class="bd"><h3>'+esc(p.nome)+'</h3>'+(p.descricao?'<p>'+esc(p.descricao)+'</p>':'')+(p.tamanhos?'<div class="tm">Tamanhos: '+esc(p.tamanhos)+'</div>':'')+
+    '<div class="ft"><span class="pr">'+(p.preco?esc(p.preco):'Consulte')+'</span>'+
+    (esg?'<a class="bt" aria-disabled="true" tabindex="-1">Esgotado</a>':'<a class="bt" href="'+esc(linkPeca(p.nome))+'" target="_blank" rel="noopener">Quero essa</a>')+'</div></div>';
+   grid.appendChild(el);
+  });
+  // pílulas com contagem
+  fl.innerHTML='';
+  CATEGORIAS.forEach(function(c){
+   var n=c==='Todas'?itens.length:itens.filter(function(p){return norm(p.categoria)===norm(c)}).length;
+   var b=document.createElement('button');b.type='button';b.dataset.cat=c;b.setAttribute('aria-pressed',c===atual?'true':'false');
+   b.innerHTML=esc(c)+'<sup>'+n+'</sup>';b.onclick=function(){filtrar(c)};fl.appendChild(b);
+  });
+  aplicar(false);
+  if(motion){
+   var cards=gsap.utils.toArray('#grid .pc');
+   gsap.set(cards,{opacity:0,y:50});
+   ScrollTrigger.batch(cards,{start:'top 95%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.9,ease:'power3.out',stagger:.1,overwrite:true})}});
+   ScrollTrigger.refresh();
+  }
+ }
+ function aplicar(){
+  grid.querySelectorAll('.pc').forEach(function(el){el.style.display=(atual==='Todas'||el.dataset.cat===norm(atual))?'':'none'});
+  var vazio=grid.querySelector('.empty');if(vazio)vazio.remove();
+  if(![].some.call(grid.querySelectorAll('.pc'),function(el){return el.style.display!=='none'})){var e=document.createElement('p');e.className='empty';e.textContent='Novidades dessa linha chegando. Fale com a equipe para ver o que tem na loja.';grid.appendChild(e)}
+ }
+ function filtrar(c){
+  atual=c;
+  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.cat===c?'true':'false')});
+  var cards=motion?gsap.utils.toArray('#grid .pc'):[];
+  if(hasFlip){
+   var st=Flip.getState(cards);
+   aplicar();
+   var vis=cards.filter(function(el){return el.style.display!=='none'});
+   gsap.set(vis,{opacity:1,y:0});
+   Flip.from(st,{duration:.7,ease:'power3.inOut',absolute:true,stagger:.04,
+    onEnter:function(els){return gsap.fromTo(els,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:.7,stagger:.08,ease:'power3.out'})},
+    onLeave:function(els){return gsap.to(els,{opacity:0,scale:.92,duration:.4})}});
+   gsap.fromTo(vis,{y:24},{y:0,duration:.8,stagger:.07,ease:'power3.out'});
+  }else{
+   aplicar();
+   if(motion){var v=cards.filter(function(el){return el.style.display!=='none'});gsap.fromTo(v,{opacity:0,y:40},{opacity:1,y:0,duration:.7,stagger:.08,ease:'power3.out'})}
+  }
+ }
+ document.querySelectorAll('[data-ir]').forEach(function(b){b.addEventListener('click',function(){
+  filtrar(b.dataset.ir);document.getElementById('catalogo').scrollIntoView({behavior:motion?'smooth':'auto'});
+ })});
+
+ // carrega a planilha; se não der, usa a cópia embutida
+ fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})
+  .then(function(t){var d=parseCSV(t);if(!d.length)throw new Error('vazio');render(d,'planilha')})
+  .catch(function(){render(parseCSV(CATALOGO_RESERVA),'reserva')});
+
+ if(!motion)return;
+ // hero
+ var tl=gsap.timeline({defaults:{ease:'power4.out'}});
+ tl.from('#h1 .ln>span',{yPercent:115,duration:1.2,stagger:.12})
+   .from('#hk',{opacity:0,y:12,duration:.8},'-=1')
+   .from('#hl',{opacity:0,y:24,duration:.9},'-=.7')
+   .fromTo('#hph',{clipPath:'inset(0% 0% 100% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.4,ease:'expo.inOut'},.15)
+   .from('#himg',{scale:1.2,duration:1.8,ease:'power3.out'},.2);
+ gsap.to('#himg',{yPercent:7,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ // faixa de palavras em loop, acelera com a rolagem
+ var mq=gsap.to('#mqt',{xPercent:-50,duration:26,ease:'none',repeat:-1});
+ ScrollTrigger.create({onUpdate:function(s){var v=Math.min(Math.abs(s.getVelocity())/400,4);gsap.to(mq,{timeScale:1+v,duration:.2,overwrite:true});gsap.to(mq,{timeScale:1,duration:1,delay:.2})}});
+ // contadores
+ document.querySelectorAll('.cnt').forEach(function(c){
+  var to=+c.dataset.to,d=+c.dataset.d,suf=c.dataset.suf,o={v:0};
+  function put(){c.innerHTML=o.v.toFixed(d).replace('.',',')+(suf?'<small>'+suf+'</small>':'')}
+  put();
+  gsap.to(o,{v:to,duration:1.6,ease:'power2.out',onUpdate:put,onComplete:function(){o.v=to;put()},scrollTrigger:{trigger:c,start:'top 95%',once:true}});
+ });
+ // entradas
+ gsap.utils.toArray('section .hd, .dif h2, .vis h2, .how h2').forEach(function(el){gsap.from(el,{opacity:0,y:50,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+ ScrollTrigger.batch('.cat, .di, .st',{start:'top 94%',once:true,onEnter:function(b){gsap.from(b,{opacity:0,y:50,duration:.9,stagger:.12,ease:'power3.out'})}});
+ gsap.fromTo('.map',{clipPath:'inset(0% 0% 0% 100%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'.map',start:'top 90%',once:true}});
+ gsap.fromTo('#ebg',{yPercent:-8,scale:1.1},{yPercent:8,scale:1,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.from('#eh',{opacity:0,y:60,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'#eh',start:'top 92%',once:true}});
+})();
+</script>
+</body></html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benderkora · Decoração e presentes em Porto Alegre</title>
+<meta name="description" content="Benderkora: decoração, arranjos, flores e presentes em Porto Alegre. Duas lojas, na Assis Brasil e na Independência, e envio para todo o Brasil.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf6f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%239e4436'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='36' fill='%23faf6f0'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+:root{--bg:#faf6f0;--ink:#2a2522;--g:#8d857d;--acc:#9e4436;--line:rgba(42,37,34,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.f{font-family:'Fraunces',Georgia,serif;font-weight:300;letter-spacing:-.025em}
+.f i,.f em{font-style:italic;font-weight:300;color:var(--acc)}
+.k{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.k:before{content:'';width:32px;height:1px;background:var(--acc)}
+/* faixa de prévia */
+.pv{border-bottom:1px solid var(--line);padding:9px 5vw;font-size:12px;letter-spacing:.04em;color:var(--g);text-align:center}
+.pv b{font-weight:600;color:var(--ink)}
+/* nav */
+nav{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 5vw;background:rgba(250,246,240,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .4s}
+nav.sc{border-color:var(--line)}
+.logo{font-family:'Fraunces',serif;font-style:italic;font-size:26px;letter-spacing:-.02em;font-weight:400}
+.logo b{color:var(--acc);font-weight:400}
+.nl{display:flex;gap:30px;font-size:13px;letter-spacing:.06em}
+.nl a{position:relative;color:#5b544e}.nl a:after{content:'';position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .4s}.nl a:hover:after{transform:scaleX(1)}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);border-radius:999px;padding:12px 22px;font-size:13px;font-weight:600;letter-spacing:.04em;transition:background .3s,color .3s,border-color .3s;white-space:nowrap}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill.s{background:var(--acc);border-color:var(--acc);color:var(--bg)}.pill.s:hover{background:var(--ink);border-color:var(--ink)}
+.pill.l{border-color:rgba(250,246,240,.6);color:var(--bg)}.pill.l:hover{background:var(--bg);color:var(--ink)}
+/* hero */
+.hero{min-height:clamp(640px,92svh,1000px);display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;align-items:center;padding:min(6vh,54px) 5vw min(8vh,72px)}
+.hero h1{font-size:clamp(50px,8.6vw,150px);line-height:.9;letter-spacing:-.04em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block}
+.rot{display:inline-block;position:relative;overflow:hidden;vertical-align:bottom;padding:0 .06em .1em 0;margin-bottom:-.1em}
+.rot span{display:inline-block;font-style:italic;color:var(--acc)}
+.hero .lead{display:flex;gap:40px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;margin-top:44px}
+.hero p{max-width:440px;font-size:17px;color:#5b544e}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ph{position:relative;height:min(min(78vh,702px),760px);min-height:420px;border-radius:200px 200px 6px 6px;overflow:hidden}
+.hero .ph img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;filter:sepia(.18) saturate(.85) contrast(.96)}
+.hero .ph .tg{position:absolute;left:22px;bottom:22px;background:var(--bg);border-radius:999px;padding:9px 16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.hero .sub{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--acc);margin-bottom:30px}
+/* números */
+.nums{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr)}
+.nums>div{padding:min(6vh,54px) 5vw min(6vh,54px);display:flex;flex-direction:column;gap:10px}
+.nums>div+div{border-left:1px solid var(--line)}
+.nums b{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(64px,8vw,136px);line-height:.88;letter-spacing:-.04em}
+.nums b small{font-size:.42em;font-style:italic;color:var(--acc);margin-left:.08em}
+.nums span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--g)}
+/* mosaico */
+section{padding:min(16vh,144px) 5vw}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end;margin-bottom:min(9vh,81px)}
+.hd h2{font-size:clamp(44px,6.4vw,112px);line-height:.92}
+.hd p{color:#5b544e;font-size:17px;max-width:440px;justify-self:end}
+.mos{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(70px,7.4vw,118px);gap:2vw}
+.t{position:relative;overflow:hidden;border-radius:4px;background:#ebe2d6;display:block;color:var(--bg)}
+.t img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;filter:sepia(.2) saturate(.82) brightness(.92);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.t:hover img{transform:scale(1.05)}
+.t:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(42,37,34,.72),rgba(42,37,34,0) 55%)}
+.t .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.t .cap small{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;opacity:.8;margin-bottom:8px}
+.t .cap h3{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(26px,2.6vw,44px);line-height:1;letter-spacing:-.02em}
+.t .cap p{font-size:14px;opacity:.85;margin-top:6px}
+.t .cap .ar{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(250,246,240,.6);display:grid;place-items:center;font-size:16px;transition:background .3s,color .3s}
+.t:hover .cap .ar{background:var(--bg);color:var(--ink)}
+.t.m:after{display:none}
+.a1{grid-column:1/8;grid-row:1/7}
+.a2{grid-column:8/13;grid-row:1/5}
+.a3{grid-column:8/13;grid-row:5/11}
+.a5{grid-column:5/8;grid-row:7/11}
+.a6{grid-column:1/5;grid-row:10/14}
+.a7{grid-column:5/13;grid-row:11/14}
+.mq{grid-column:1/5;grid-row:7/10;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 8px}
+.mq p{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:clamp(24px,2.2vw,36px);line-height:1.15;color:var(--ink)}
+.mq span{display:block;margin-top:14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g)}
+/* diferenciais */
+.dif{background:var(--ink);color:var(--bg)}
+.dif .k{color:#b3aaa1}
+.dif h2{font-size:clamp(44px,6.4vw,112px);line-height:.92;max-width:1100px}
+.dif h2 i{color:#d48a7c}
+.dl{margin-top:min(10vh,90px);border-top:1px solid rgba(250,246,240,.16)}
+.di{display:grid;grid-template-columns:120px 1fr 1fr;gap:4vw;padding:42px 0;border-bottom:1px solid rgba(250,246,240,.16);align-items:baseline}
+.di .n{font-family:'Fraunces',serif;font-style:italic;font-size:22px;color:#d48a7c}
+.di h3{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(30px,3.4vw,58px);line-height:1;letter-spacing:-.02em}
+.di p{color:#c9c0b6;font-size:17px;max-width:460px}
+/* lojas */
+.lojas{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:stretch}
+.lojas h2{font-size:clamp(44px,6.4vw,112px);line-height:.92;margin-bottom:min(6vh,54px)}
+.lj{border-top:1px solid var(--line);padding:30px 0}
+.lj:last-of-type{border-bottom:1px solid var(--line)}
+.lj small{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc)}
+.lj h3{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(28px,2.6vw,42px);line-height:1.05;margin:10px 0 8px;letter-spacing:-.02em}
+.lj p{color:#5b544e;font-size:16px}
+.env{margin-top:34px;display:flex;align-items:center;gap:16px;font-size:15px;color:#5b544e}
+.env svg{flex:none;width:40px;height:40px}
+.map{position:relative;min-height:520px;border-radius:4px;overflow:hidden;background:#ebe2d6}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.28) contrast(.92) brightness(1.04)}
+.map .tg{position:absolute;left:18px;top:18px;background:var(--bg);border-radius:999px;padding:9px 16px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;pointer-events:none}
+/* final */
+.end{position:relative;min-height:clamp(620px,100svh,1000px);display:grid;place-items:center;text-align:center;overflow:hidden;color:var(--bg);padding:min(12vh,108px) 6vw}
+.end .bgi{position:absolute;inset:-12% 0;background:url(https://images.unsplash.com/photo-1618220179428-22790b461013?w=2000&q=80&auto=format&fit=crop) center/cover;filter:sepia(.25) saturate(.8) brightness(.42)}
+.end .in{position:relative}
+.end h2{font-size:clamp(52px,9vw,164px);line-height:.9}
+.end h2 i{color:#e3a597}
+.end p{margin:28px auto 40px;max-width:520px;font-size:17px;color:#e6ddd2}
+footer{padding:44px 5vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--g);letter-spacing:.03em}
+footer a{color:var(--ink);border-bottom:1px solid var(--line)}
+/* whatsapp fixo */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);border-radius:999px;padding:12px 18px 12px 14px;font-size:13px;font-weight:600;letter-spacing:.02em;box-shadow:0 10px 30px -12px rgba(42,37,34,.55);transition:background .3s}
+.wa:hover{background:var(--acc)}
+.wa svg{width:20px;height:20px;fill:currentColor}
+@media(max-width:1000px){.nl{display:none}}
+@media(max-width:860px){
+ .hero{grid-template-columns:1fr;gap:min(6vh,54px);padding-top:min(5vh,45px)}
+ .hero .ph{height:min(62vh,558px);min-height:380px;max-height:560px;border-radius:160px 160px 6px 6px}
+ .nums{grid-template-columns:1fr}.nums>div+div{border-left:0;border-top:1px solid var(--line)}
+ .nums>div{flex-direction:row;align-items:baseline;gap:18px;padding:min(4vh,36px) 5vw}
+ .nums b{font-size:clamp(56px,17vw,84px)}
+ .hd{grid-template-columns:1fr;gap:22px}.hd p{justify-self:start}
+ .mos{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto;gap:12px}
+ .mos>*{grid-column:auto!important;grid-row:auto!important;margin-top:0!important}
+ .a1,.a2,.a3,.a6,.a7{grid-column:1/-1!important;aspect-ratio:4/3}
+ .a1{aspect-ratio:4/5}
+ .a5{display:none}
+ .mq{grid-column:1/-1!important;padding:14px 0}
+ .t .cap{left:14px;right:14px;bottom:14px}
+ .t .cap .ar{display:none}
+ .t .cap p{font-size:13px}
+ .di{grid-template-columns:1fr;gap:12px;padding:34px 0}
+ .lojas{grid-template-columns:1fr}
+ .map{min-height:380px}
+ section{padding:min(12vh,108px) 5vw}
+ nav .pill{padding:10px 16px}
+ footer{flex-direction:column}
+}
+@media(max-width:420px){.logo{font-size:22px}nav .pill{font-size:12px;padding:9px 14px}.hero .cta .pill{flex:1 1 auto;justify-content:center}}
+</style></head><body>
+<div class="pv">Prévia de site feita especialmente para a <b>Benderkora</b>. Ainda não é o site oficial da loja.</div>
+<nav id="nav"><a class="logo" href="#topo">Bender<b>kora</b></a><div class="nl"><a href="#vitrine">A vitrine</a><a href="#porque">Por que a Benderkora</a><a href="#lojas">As lojas</a></div><a class="pill s" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais.">WhatsApp</a></nav>
+
+<header class="hero" id="topo">
+ <div>
+  <div class="sub" id="hsub">Home decor em Porto Alegre</div>
+  <h1 class="f" id="h1"><span class="ln"><span>Um toque</span></span><span class="ln"><span>especial</span></span><span class="ln"><span>em cada</span></span><span class="ln"><span class="rot"><span id="rw">sala.</span></span></span></h1>
+  <div class="lead" id="hlead"><p>Especialista em transformar ambientes. Decoração, arranjos, flores, presentes e tudo para as datas especiais, em duas lojas em Porto Alegre e com envio para todo o Brasil.</p>
+  <div class="cta"><a class="pill s" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp</a><a class="pill" href="#vitrine">Ver a vitrine</a></div></div>
+ </div>
+ <div class="ph" id="hph"><img id="himg" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop" alt="Sala decorada com tons claros"><span class="tg">Porto Alegre, RS</span></div>
+</header>
+
+<div class="nums" id="numeros">
+ <div><b class="cnt" data-to="65" data-d="0" data-suf="mil">65<small>mil</small></b><span>seguidores no Instagram</span></div>
+ <div><b class="cnt" data-to="4.9" data-d="1">4,9</b><span>nota no Google</span></div>
+ <div><b class="cnt" data-to="796" data-d="0">796</b><span>avaliações no Google</span></div>
+</div>
+
+<section id="vitrine">
+ <div class="hd"><div><div class="k">Capítulo 01 · A vitrine</div><h2 class="f">O que mora<br>na <i>Benderkora</i></h2></div><p>Escolha a categoria e fale direto com a equipe pelo WhatsApp. É só dizer o que você procura.</p></div>
+ <div class="mos">
+  <a class="t a1 rv" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600&q=80&auto=format&fit=crop" alt="Ambiente decorado com plantas e almofadas"><div class="cap"><div><small>01</small><h3>Decoração</h3><p>Tendências pra sua casa</p></div><span class="ar">&rarr;</span></div></a>
+  <a class="t a2 rv" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?w=1600&q=80&auto=format&fit=crop" alt="Flores e arranjos"><div class="cap"><div><small>02</small><h3>Arranjos e flores</h3><p>Vasos e arranjos prontos</p></div><span class="ar">&rarr;</span></div></a>
+  <a class="t a3 rv" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=1600&q=80&auto=format&fit=crop" alt="Mesa posta em sala de jantar"><div class="cap"><div><small>03</small><h3>Datas especiais</h3><p>Natal, Páscoa e muito mais</p></div><span class="ar">&rarr;</span></div></a>
+  <div class="mq rv0"><p>“Especialista em transformar ambientes.”</p><span>Benderkora · Porto Alegre</span></div>
+  <div class="t m a5 rv"><img src="https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?w=1200&q=80&auto=format&fit=crop" alt="Vaso de cerâmica"></div>
+  <a class="t a6 rv" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais."><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1200&q=80&auto=format&fit=crop" alt="Presente embrulhado com laço"><div class="cap"><div><small>04</small><h3>Presentes</h3><p>Pra acertar no mimo</p></div><span class="ar">&rarr;</span></div></a>
+  <div class="t m a7 rv"><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=1600&q=80&auto=format&fit=crop" alt="Sala com sofá e decoração"></div>
+ </div>
+</section>
+
+<section class="dif" id="porque">
+ <div class="k">Capítulo 02 · Por que a Benderkora</div>
+ <h2 class="f">O que os clientes<br>mais <i>elogiam.</i></h2>
+ <div class="dl">
+  <div class="di"><span class="n">i.</span><h3>Variedade enorme</h3><p>São duas lojas e muita opção, como contam os clientes no Google.</p></div>
+  <div class="di"><span class="n">ii.</span><h3>Atendimento elogiado</h3><p>Os vendedores são o ponto mais citado nas avaliações.</p></div>
+  <div class="di"><span class="n">iii.</span><h3>Envio pra todo o Brasil</h3><p>Escolheu pelo WhatsApp, recebe em casa.</p></div>
+ </div>
+</section>
+
+<section id="lojas">
+ <div class="lojas">
+  <div>
+   <div class="k">Capítulo 03 · As lojas</div>
+   <h2 class="f">Duas lojas<br>em <i>Porto Alegre.</i></h2>
+   <div class="lj"><small>Loja Assis Brasil</small><h3>Av. Assis Brasil, 3695</h3><p>Vila Ipiranga, Porto Alegre</p><p style="margin-top:10px">Seg a sex 9h às 18h30 · Sáb 9h às 16h</p></div>
+   <div class="lj"><small>Loja Independência</small><h3>Av. Independência, 694</h3><p>Porto Alegre</p><p style="margin-top:10px">Confirme o horário desta loja pelo WhatsApp.</p></div>
+   <div class="env"><svg viewBox="0 0 40 40" fill="none" stroke="#9e4436" stroke-width="1.2"><circle cx="20" cy="20" r="19"/><path d="M11 16l9-5 9 5v9l-9 5-9-5z"/><path d="M11 16l9 5 9-5M20 21v9"/></svg><span>Não está em Porto Alegre? A Benderkora envia para todo o Brasil.</span></div>
+  </div>
+  <div class="map"><iframe title="Mapa da loja Assis Brasil" src="https://www.google.com/maps?q=Av.%20Assis%20Brasil%2C%203695%2C%20Porto%20Alegre&amp;output=embed"></iframe><span class="tg">Loja Assis Brasil</span></div>
+ </div>
+</section>
+
+<section class="end" id="contato"><div class="bgi" id="ebg"></div><div class="in"><div class="k" style="justify-content:center;color:#d9cfc4">Capítulo 04 · O próximo passo</div><h2 class="f" id="eh">Escolha daqui,<br><i>receba em casa.</i></h2><p>Fale com a equipe, veja as novidades e peça o seu pelo WhatsApp.</p><a class="pill l" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais.">Comprar pelo WhatsApp &rarr;</a></div></section>
+
+<footer><span>Benderkora · Decoração e presentes · Porto Alegre, RS</span><span>Instagram <a href="https://www.instagram.com/benderkora_loja/" target="_blank" rel="noopener">@benderkora_loja</a></span><span>Prévia feita pela Agoryo</span></footer>
+
+<a class="wa" href="https://wa.me/5551993018301?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Benderkora%20e%20quero%20saber%20mais." aria-label="Conversar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg>WhatsApp</a>
+
+<script>
+(function(){
+ var nav=document.getElementById('nav');
+ addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>40)},{passive:true});
+ if(!window.gsap||!window.ScrollTrigger)return;
+ // movimento reduzido ou captura de tela muito alta (print de página inteira): mostra tudo pronto, sem animar
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||innerHeight>1600)return;
+ gsap.registerPlugin(ScrollTrigger);
+
+ // hero: linhas sobem, foto abre por cortina
+ var tl=gsap.timeline({defaults:{ease:'power4.out'}});
+ tl.from('#h1 .ln>span',{yPercent:110,duration:1.2,stagger:.12})
+   .from('#hsub',{opacity:0,y:14,duration:.8},'-=.9')
+   .from('#hlead',{opacity:0,y:24,duration:.9},'-=.7')
+   .fromTo('#hph',{clipPath:'inset(100% 0% 0% 0% round 200px 200px 6px 6px)'},{clipPath:'inset(0% 0% 0% 0% round 200px 200px 6px 6px)',duration:1.5,ease:'expo.inOut'},0.2)
+   .from('#himg',{scale:1.25,duration:1.8,ease:'power3.out'},0.3);
+ gsap.to('#himg',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+ // palavra que troca
+ var words=['sala.','mesa.','presente.','canto.','detalhe.','data.'],wi=0,rw=document.getElementById('rw');
+ function nextWord(){
+  gsap.to(rw,{yPercent:-110,duration:.55,ease:'power3.in',onComplete:function(){
+   wi=(wi+1)%words.length;rw.textContent=words[wi];
+   gsap.fromTo(rw,{yPercent:110},{yPercent:0,duration:.7,ease:'power3.out'});
+  }});
+ }
+ setInterval(nextWord,2400);
+
+ // contadores
+ document.querySelectorAll('.cnt').forEach(function(c){
+  var to=+c.dataset.to,d=+c.dataset.d,suf=c.dataset.suf,o={v:0};
+  function put(){var t=o.v.toFixed(d).replace('.',',');c.innerHTML=t+(suf?'<small>'+suf+'</small>':'')}
+  put();
+  gsap.to(o,{v:to,duration:1.6,ease:'power2.out',onUpdate:put,onComplete:function(){o.v=to;put()},scrollTrigger:{trigger:c,start:'top 92%',once:true}});
+ });
+
+ // mosaico: cortina em sequência + parallax nas fotos
+ var tiles=gsap.utils.toArray('.mos .rv');
+ gsap.set(tiles,{clipPath:'inset(0% 0% 100% 0%)'});
+ ScrollTrigger.batch(tiles,{start:'top 90%',once:true,onEnter:function(b){
+  gsap.to(b,{clipPath:'inset(0% 0% 0% 0%)',duration:1.3,ease:'expo.inOut',stagger:.18});
+  b.forEach(function(el,i){var im=el.querySelector('img');if(im)gsap.from(im,{scale:1.3,duration:1.8,ease:'power3.out',delay:i*.18})});
+ }});
+ gsap.from('.mq',{opacity:0,y:30,duration:1,scrollTrigger:{trigger:'.mq',start:'top 92%',once:true}});
+ gsap.utils.toArray('.mos .t img').forEach(function(im,i){
+  gsap.fromTo(im,{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:im.parentNode,start:'top bottom',end:'bottom top',scrub:true}});
+ });
+
+ // títulos e blocos
+ gsap.utils.toArray('section .hd, .dif h2, .lojas h2').forEach(function(el){gsap.from(el,{opacity:0,y:50,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
+ gsap.utils.toArray('.di, .lj, .env').forEach(function(el){gsap.from(el,{opacity:0,y:36,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%',once:true}})});
+ gsap.fromTo('.map',{clipPath:'inset(0% 0% 0% 100%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.4,ease:'expo.inOut',scrollTrigger:{trigger:'.map',start:'top 88%',once:true}});
+
+ // final: parallax
+ gsap.fromTo('#ebg',{yPercent:-8,scale:1.1},{yPercent:8,scale:1,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}});
+ gsap.from('#eh',{opacity:0,y:60,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'#eh',start:'top 90%',once:true}});
+})();
+</script>
+</body></html>
