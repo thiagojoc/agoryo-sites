@@ -143,7 +143,12 @@ section{padding:clamp(84px,11vw,150px) 0}
 .fotos{grid-column:5 / span 4;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .fotos figure{position:relative;overflow:hidden;background:var(--areia);min-height:340px}
 .fotos .ft{position:absolute;inset:0}
-.fotos img{width:100%;height:100%;object-fit:cover}
+.fotos img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.fotos a{display:block;position:absolute;inset:0}
+.fotos a:hover img{transform:scale(1.04)}
+.fotos .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(245,241,233,.92);color:var(--tinta);display:grid;place-items:center;transition:transform .3s}
+.fotos .play svg{width:22px;height:22px;margin-left:3px}
+.fotos a:hover .play{transform:scale(1.08)}
 .fotos figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;color:var(--marfim);background:linear-gradient(transparent,rgba(10,20,15,.7))}
 .mapa{grid-column:9 / span 4;position:relative;min-height:100%;background:var(--areia);overflow:hidden}
 .mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) contrast(1.05)}
@@ -400,8 +405,8 @@ body.tem .wa{display:none}
     <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Floriano%20Peixoto%2C%2080%2C%20Centro%2C%20Coruripe%2C%20AL" target="_blank" rel="noopener">Como chegar</a></div>
    </div>
    <div class="fotos">
-    <figure><div class="ft"><img loading="lazy" src="img/fachada.jpg" alt="Entrada da loja Nossa Vitrine"></div><figcaption class="mono">A entrada</figcaption></figure>
-    <figure><div class="ft"><img loading="lazy" src="img/equipe.jpg" alt="Atendente com a camisa da Nossa Vitrine dentro da loja"></div><figcaption class="mono">Dentro da loja</figcaption></figure>
+    <figure><a href="https://www.instagram.com/reel/Dg8lih2gyYi/" target="_blank" rel="noopener" aria-label="Ver o vídeo da loja no Instagram"><div class="ft"><img loading="lazy" src="img/fachada.jpg" alt="Cliente na entrada da Nossa Vitrine"></div><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><figcaption class="mono">Ver o vídeo da loja</figcaption></a></figure>
+    <figure><a href="https://www.instagram.com/reel/DhL9sF6A3Ej/" target="_blank" rel="noopener" aria-label="Ver o vídeo da equipe no Instagram"><div class="ft"><img loading="lazy" src="img/equipe.jpg" alt="Atendente com a camisa da Nossa Vitrine dentro da loja"></div><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><figcaption class="mono">Ver o vídeo da equipe</figcaption></a></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Nossa Vitrine, Av. Floriano Peixoto, 80, Coruripe" src="https://www.google.com/maps?q=Av.%20Floriano%20Peixoto%2C%2080%2C%20Centro%2C%20Coruripe%2C%20AL&amp;output=embed"></iframe></div>
   </div>
