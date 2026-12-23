@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armarinho e Papelaria Felícia · Armarinho, papelaria e presentes na 114 Norte, Brasília</title>
+<meta name="description" content="Armarinho e Papelaria Felícia, na SCLN 114 da Asa Norte, Brasília: linhas e fios, papelaria, presentes, decoração de Natal e aula de crochê. Monte seu carrinho e mande pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --papel:#fbf8f6;--branco:#fff;--tinta:#1d1a21;--cinza:#6f6975;--lilas:#7347a8;--lilas2:#5d3790;
+ --rosa:#f7cdee;--lavanda:#d9c9f6;--nevoa:#f3edf8;
+ --linha:rgba(29,26,33,.12);--linhac:rgba(255,255,255,.2);
+ --w:1360px;--pad:clamp(20px,5vw,72px);
+ --serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.tag{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza);display:inline-flex;align-items:center;gap:10px}
+.tag::before{content:"";width:22px;height:1px;background:currentColor}
+.ttl{font-family:var(--serif);font-weight:300;letter-spacing:-.025em;line-height:.92}
+.ttl em{font-style:italic;font-weight:400}
+/* risco de marca-texto, o mesmo gesto da logo */
+.risco{background:linear-gradient(97deg,transparent 1%,var(--rosa) 3%,var(--rosa) 55%,var(--lavanda) 97%,transparent 99%) no-repeat 0 82%/100% .36em;padding:0 .06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1px solid var(--tinta);font-size:14.5px;font-weight:500;letter-spacing:.01em;transition:background .3s,color .3s,border-color .3s;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-ch{background:var(--tinta);color:var(--papel)}.btn-ch:hover{background:var(--lilas2);border-color:var(--lilas2)}
+.btn-cl:hover{background:var(--tinta);color:var(--papel)}
+.btn-li{background:var(--lilas);border-color:var(--lilas);color:#fff}.btn-li:hover{background:var(--lilas2);border-color:var(--lilas2)}
+
+/* topo */
+.nav{position:fixed;inset:0 0 auto;z-index:40;background:#fff;border-bottom:1px solid var(--linha)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo img{height:46px;width:auto}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:14px}
+.nav ul a{color:var(--cinza);transition:color .25s}.nav ul a:hover{color:var(--tinta)}
+.acoes{display:flex;gap:10px;align-items:center}
+.car-bt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);font-size:14px;font-weight:500}
+.car-bt svg{width:18px;height:18px}
+.car-bt .n{min-width:22px;height:22px;border-radius:11px;background:var(--lilas);color:#fff;font-size:12px;display:grid;place-items:center;padding:0 6px}
+.nav .btn{min-height:44px;padding:0 20px}
+@media(max-width:980px){.nav ul{display:none}}
+@media(max-width:600px){.nav .btn{display:none}.logo img{height:40px}.car-bt{padding:0 12px}}
+
+/* hero */
+.hero{padding:118px 0 70px;min-height:min(100vh,980px);display:flex;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,90px);align-items:center;width:100%}
+.hero h1{font-size:clamp(52px,7.4vw,132px);margin:26px 0 30px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.hero h1 .w>span{display:inline-block}
+.hero p.lead{font-size:clamp(17px,1.45vw,20px);color:var(--cinza);max-width:34em}
+.hero .bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero .vid{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;background:var(--nevoa)}
+.hero .vid video{width:100%;height:100%;object-fit:cover}
+.hero .selo{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:center;background:rgba(251,248,246,.92);border-radius:999px;padding:10px 12px 10px 18px;font-size:13px}
+.hero .selo a{font-weight:600;color:var(--lilas2)}
+@media(max-width:860px){.hero{min-height:auto;padding-top:104px}.hero .wrap{grid-template-columns:1fr}.hero .vid{max-width:460px;width:100%;margin:0 auto}}
+@media(max-width:420px){.hero .bts .btn{width:100%}}
+
+/* números */
+.nums{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.num{padding:38px 0 34px;border-left:1px solid var(--linha);padding-left:clamp(16px,3vw,44px)}
+.num:first-child{border-left:0;padding-left:0}
+.num b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(46px,6vw,92px);line-height:.9;letter-spacing:-.03em}
+.num b i{font-style:italic;color:var(--lilas)}
+.num span{display:block;margin-top:12px;font-size:13.5px;color:var(--cinza);max-width:18em}
+@media(max-width:640px){.nums .wrap{grid-template-columns:1fr}.num{border-left:0;border-top:1px solid var(--linha);padding:26px 0}.num:first-child{border-top:0}}
+
+/* linhas */
+.sec{padding:clamp(90px,12vw,160px) 0}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:clamp(40px,5vw,70px);flex-wrap:wrap}
+.cab h2{font-size:clamp(44px,6.6vw,112px);margin-top:20px}
+.cab p{max-width:26em;color:var(--cinza)}
+.linhas{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,22px)}
+.linhas a{display:block}
+.linhas .ft{aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:var(--nevoa)}
+.linhas img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.linhas a:hover img{transform:scale(1.05)}
+.linhas .tx{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:16px 2px 0}
+.linhas h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.1vw,30px);line-height:1.05;letter-spacing:-.015em}
+.linhas small{display:block;color:var(--cinza);font-size:13.5px;margin-top:6px}
+.linhas .seta{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,color .3s}
+.linhas .seta svg{width:15px;height:15px}
+.linhas a:hover .seta{background:var(--tinta);color:var(--papel)}
+@media(max-width:900px){.linhas{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.linhas .seta{display:none}}
+
+/* catálogo */
+#catalogo{background:var(--branco);border-top:1px solid var(--linha)}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.fl button{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--linha);font-size:14px;transition:background .25s,color .25s,border-color .25s}
+.fl button sup{font-size:10px;margin-left:4px;color:var(--cinza)}
+.fl button[aria-pressed=true]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.fl button[aria-pressed=true] sup{color:var(--rosa)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,28px) clamp(12px,1.6vw,22px)}
+.pc{display:flex;flex-direction:column}
+.pc .im{display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:12px;background:var(--nevoa)}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.pc .im:hover img{transform:scale(1.04)}
+.pc .bd{padding:14px 2px 0;display:flex;flex-direction:column;flex:1}
+.pc .ct{font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lilas)}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.6vw,23px);line-height:1.1;margin:6px 0 6px;letter-spacing:-.01em}
+.pc .ds{font-size:13.5px;color:var(--cinza);line-height:1.45;flex:1}
+.pc .rd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--linha)}
+.pc .pr{font-size:13px;color:var(--cinza)}
+.pc .add{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--tinta);font-size:13px;font-weight:500;transition:background .25s,color .25s}
+.pc .add svg{width:13px;height:13px}
+.pc .add:hover,.pc .add.ok{background:var(--tinta);color:var(--papel)}
+.pc[hidden]{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.pc .ds{display:none}.pc h3{flex:1}.pc .rd{flex-direction:column;align-items:stretch}.pc .add{justify-content:center}}
+
+/* crochê */
+.croche{background:var(--nevoa)}
+.croche .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,110px);align-items:center}
+.croche h2{font-size:clamp(46px,7vw,120px);margin:22px 0 28px}
+.croche p{color:var(--cinza);max-width:30em}
+.agenda{margin:34px 0 36px;border-top:1px solid var(--linha)}
+.agenda div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.agenda b{font-weight:500}
+.agenda span{color:var(--cinza);text-align:right}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+.vids figure{position:relative}
+.vids .ft{aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#e7def0}
+.vids video{width:100%;height:100%;object-fit:cover}
+.vids figure:nth-child(2){transform:translateY(-48px)}
+.vids figcaption{margin-top:10px;font-size:12.5px;color:var(--cinza)}
+.vids figcaption a{border-bottom:1px solid var(--linha)}
+@media(max-width:900px){.croche .wrap{grid-template-columns:1fr}.vids figure:nth-child(2){transform:none}}
+
+/* diferenciais */
+.dif .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,110px);align-items:start}
+.dif .vid{position:sticky;top:100px;aspect-ratio:9/14;border-radius:18px;overflow:hidden;background:var(--nevoa)}
+.dif .vid video{width:100%;height:100%;object-fit:cover}
+.dif h2{font-size:clamp(44px,6.4vw,108px);margin:22px 0 50px}
+.ds3{list-style:none;border-top:1px solid var(--linha)}
+.ds3 li{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid var(--linha)}
+.ds3 .i{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--lilas);line-height:1}
+.ds3 h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.6vw,38px);line-height:1.05;letter-spacing:-.015em}
+.ds3 q{display:block;margin-top:12px;color:var(--cinza);font-size:15px;quotes:"\201C" "\201D"}
+.dif .fonte{margin-top:18px;font-size:12.5px;color:var(--cinza)}
+@media(max-width:860px){.dif .wrap{grid-template-columns:1fr}.dif .vid{position:relative;top:0;max-width:420px;aspect-ratio:4/5}.ds3 li{grid-template-columns:44px 1fr}}
+
+/* visite */
+#visite{background:var(--branco);border-top:1px solid var(--linha)}
+.vis{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.vis .fach{aspect-ratio:720/510;border-radius:16px;overflow:hidden;background:var(--nevoa)}
+.vis .fach img{width:100%;height:118%;object-fit:cover}
+.vis h2{font-size:clamp(44px,6vw,100px);margin:22px 0 30px}
+.end{font-family:var(--serif);font-size:clamp(22px,2vw,28px);line-height:1.25;font-weight:300}
+.hor{margin:28px 0 10px;border-top:1px solid var(--linha)}
+.hor div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.hor span{color:var(--cinza)}
+.hor .hj{color:var(--lilas2);font-weight:600}
+.nota{font-size:13.5px;color:var(--cinza);margin-bottom:28px}
+.vis .bts{display:flex;flex-wrap:wrap;gap:12px}
+.mapa{margin-top:clamp(36px,5vw,60px);border-radius:16px;overflow:hidden;border:1px solid var(--linha);height:clamp(300px,38vw,460px);background:var(--nevoa)}
+.mapa iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35)}
+@media(max-width:860px){.vis{grid-template-columns:1fr}}
+@media(max-width:420px){.vis .bts .btn{width:100%}}
+
+/* chamada final */
+.fim{min-height:min(92vh,900px);display:flex;align-items:center;text-align:center;background:var(--tinta);color:var(--papel);position:relative;overflow:hidden}
+.fim .wrap{width:100%}
+.fim .tag{color:rgba(251,248,246,.6)}
+.fim h2{font-size:clamp(56px,10vw,180px);margin:26px auto 34px;max-width:11ch}
+.fim h2 .risco{background-image:linear-gradient(97deg,transparent 1%,rgba(247,205,238,.42) 3%,rgba(217,201,246,.5) 97%,transparent 99%)}
+.fim p{color:rgba(251,248,246,.7);max-width:30em;margin:0 auto 38px}
+.fim .bts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.fim .btn-cl{border-color:rgba(251,248,246,.4);color:var(--papel)}.fim .btn-cl:hover{background:var(--papel);color:var(--tinta)}
+@media(max-width:420px){.fim .bts .btn{width:100%}}
+
+/* rodapé */
+footer{background:#fff;padding:64px 0 120px;border-top:1px solid var(--linha)}
+.rod{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:34px;align-items:start}
+.rod .logo img{height:58px}
+.rod .c{font-size:14px;color:var(--cinza);line-height:1.6}
+.rod .c b{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--tinta);font-weight:600;margin-bottom:10px}
+.redes{display:flex;gap:10px}
+.redes a{width:46px;height:46px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;color:var(--tinta);transition:background .3s,color .3s,border-color .3s}
+.redes a:hover{background:var(--lilas);border-color:var(--lilas);color:#fff}
+.redes svg{width:20px;height:20px}
+.ass{grid-column:1/-1;border-top:1px solid var(--linha);padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--cinza)}
+@media(max-width:860px){.rod{grid-template-columns:1fr 1fr}.rod .logo{grid-column:1/-1}}
+@media(max-width:480px){.rod{grid-template-columns:1fr}footer{padding-bottom:150px}}
+
+/* fixos */
+.wa{position:fixed;right:18px;bottom:18px;z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(29,26,33,.18);transition:transform .3s}
+.wa:hover{transform:scale(1.06)}.wa svg{width:28px;height:28px}
+.carfix{position:fixed;left:50%;bottom:18px;z-index:44;transform:translate(-50%,140%);display:flex;align-items:center;gap:12px;min-height:54px;padding:0 10px 0 22px;border-radius:999px;background:var(--tinta);color:var(--papel);font-size:14.5px;font-weight:500;box-shadow:0 12px 30px rgba(29,26,33,.25);transition:transform .45s cubic-bezier(.2,.7,.2,1);max-width:calc(100% - 110px);white-space:nowrap}
+.carfix .n{background:var(--rosa);color:var(--tinta);border-radius:999px;padding:7px 12px;font-size:13px}
+body.tem .carfix{transform:translate(-50%,0)}
+@media(max-width:480px){.carfix{left:18px;transform:translate(0,140%);max-width:calc(100% - 100px)}body.tem .carfix{transform:none}.carfix .t2{display:none}}
+.pulsa{animation:pul .6s}
+@keyframes pul{50%{transform:scale(1.06)}}
+body.tem .carfix.pulsa{animation:pul2 .6s}
+@keyframes pul2{50%{box-shadow:0 0 0 8px rgba(115,71,168,.25),0 12px 30px rgba(29,26,33,.25)}}
+
+/* modal e carrinho */
+.veu{position:fixed;inset:0;z-index:60;background:rgba(29,26,33,.45);opacity:0;pointer-events:none;transition:opacity .3s}
+.veu.on{opacity:1;pointer-events:auto}
+.esc{position:fixed;z-index:61;left:50%;top:50%;width:min(880px,calc(100% - 32px));max-height:calc(100vh - 40px);overflow:auto;background:var(--papel);border-radius:20px;display:grid;grid-template-columns:1fr 1fr;transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:opacity .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
+.esc.on{opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.esc .fi{aspect-ratio:4/5;background:var(--nevoa)}
+.esc .fi img{width:100%;height:100%;object-fit:cover}
+.esc form{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.esc h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3vw,42px);line-height:1;letter-spacing:-.02em}
+.esc .pr{color:var(--cinza)}
+.esc label{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza);display:block;margin-bottom:10px}
+.cores{display:flex;flex-wrap:wrap;gap:8px}
+.cores button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--linha);font-size:14px}
+.cores button[aria-pressed=true]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.cores .err{display:none;font-size:13px;color:#a23b5b;width:100%}
+.cores.erro .err{display:block}
+.qtd{display:inline-flex;align-items:center;border:1px solid var(--linha);border-radius:999px}
+.qtd button{width:44px;height:44px;font-size:20px;line-height:1}
+.qtd output{min-width:30px;text-align:center;font-weight:500}
+.esc .btn{width:100%;margin-top:auto}
+.fecha{position:absolute;right:14px;top:14px;z-index:2;width:42px;height:42px;border-radius:50%;background:rgba(251,248,246,.92);border:1px solid var(--linha);display:grid;place-items:center}
+.fecha svg{width:15px;height:15px}
+@media(max-width:700px){.esc{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;max-height:92vh;border-radius:20px 20px 0 0;transform:translateY(30px)}.esc.on{transform:none}.esc .fi{aspect-ratio:16/11}}
+.car{position:fixed;z-index:61;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--papel);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.car.on{transform:none}
+.car .cb{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--linha)}
+.car .cb b{font-family:var(--serif);font-weight:400;font-size:28px}
+.car .cb .fecha{position:static}
+.car ul{list-style:none;overflow:auto;flex:1;padding:0 24px}
+.car li{display:grid;grid-template-columns:64px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--linha);align-items:center}
+.car li img{width:64px;height:80px;object-fit:cover;border-radius:8px}
+.car li h4{font-weight:500;font-size:15px;line-height:1.25}
+.car li p{font-size:13px;color:var(--cinza);margin:3px 0 8px}
+.car li .qtd button{width:34px;height:34px;font-size:17px}
+.car .tira{font-size:12.5px;color:var(--cinza);text-decoration:underline;padding:8px 0}
+.car .nada{display:block;padding:40px 0;color:var(--cinza);border:0}
+.car .pe{padding:20px 24px 24px;border-top:1px solid var(--linha);display:flex;flex-direction:column;gap:12px}
+.car .pe .tt{display:flex;justify-content:space-between;font-size:14px;color:var(--cinza)}
+.car .pe small{font-size:12.5px;color:var(--cinza);text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+ <div class="wrap">
+  <a href="#topo" class="logo" aria-label="Armarinho Felícia, início"><img src="img/logo.png" alt="Armarinho Felícia" width="520" height="298"></a>
+  <ul><li><a href="#linhas">Linhas</a></li><li><a href="#catalogo">Catálogo</a></li><li><a href="#croche">Aula de crochê</a></li><li><a href="#visite">Como chegar</a></li></ul>
+  <div class="acoes"><button type="button" class="car-bt" data-abre-car aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="t">Carrinho</span><span class="n" data-n>0</span></button><a class="btn btn-ch" data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a></div>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="tag gs">Armarinho · Papelaria · Presentes</span>
+   <h1 class="ttl" id="h1">Da linha ao <em class="risco">enfeite,</em> tudo na 114 Norte.</h1>
+   <p class="lead gs">Fios de todas as cores, papelaria, presentes e aula de crochê na Asa Norte. Neste fim de ano, as vitrines estão cheias de Papais Noéis, árvores, presépios e enfeites.</p>
+   <div class="bts gs"><a class="btn btn-ch" href="#catalogo">Ver o catálogo <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a><a class="btn btn-cl" data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener">Falar com a loja</a></div>
+  </div>
+  <figure class="vid gs-img">
+   <video src="video/vitrines.mp4" poster="img/poster-vitrines.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vitrines de Natal do Armarinho Felícia"></video>
+   <figcaption class="selo"><span>As vitrines de dezembro</span><a href="https://www.instagram.com/reel/Dgc9TxgIT60/" target="_blank" rel="noopener">Ver o reel</a></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="nums" aria-label="A loja em números">
+ <div class="wrap">
+  <div class="num gs-n"><b>4,5<i>/5</i></b><span>nota média no Google Maps</span></div>
+  <div class="num gs-n"><b data-conta="140">140</b><span>avaliações no Google de quem já passou pela loja</span></div>
+  <div class="num gs-n"><b>5,5 <i>mil</i></b><span>pessoas acompanham as novidades no Instagram</span></div>
+ </div>
+</section>
+
+<section class="sec" id="linhas">
+ <div class="wrap">
+  <div class="cab"><div><span class="tag">As linhas da loja</span><h2 class="ttl gs">Por onde <em>começar</em></h2></div><p class="gs">Escolha uma linha e o catálogo abre só com as peças dela, logo abaixo.</p></div>
+  <div class="linhas">
+   <a href="#catalogo" data-linha="Linhas e fios" class="gs-c"><div class="ft"><img loading="lazy" src="img/tecidos-natal.jpg" alt="Linhas e fios" width="720" height="900"></div><div class="tx"><div><h3>Linhas e fios</h3><small>Fios, kits de amigurumi e tecidos · 3 peças</small></div><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+   <a href="#catalogo" data-linha="Casa e mesa" class="gs-c"><div class="ft"><img loading="lazy" src="img/almofada-feliz-natal.jpg" alt="Casa e mesa" width="720" height="900"></div><div class="tx"><div><h3>Casa e mesa</h3><small>Toalhas, almofadas, tapetes e louças · 5 peças</small></div><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+   <a href="#catalogo" data-linha="Enfeites de Natal" class="gs-c"><div class="ft"><img loading="lazy" src="img/balao-feliz-natal.jpg" alt="Enfeites de Natal" width="720" height="900"></div><div class="tx"><div><h3>Enfeites de Natal</h3><small>Porta, árvore, balão e vaso · 4 peças</small></div><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+   <a href="#catalogo" data-linha="Papais Noéis e cia" class="gs-c"><div class="ft"><img loading="lazy" src="img/anjo.jpg" alt="Papais Noéis e cia" width="720" height="900"></div><div class="tx"><div><h3>Papais Noéis e cia</h3><small>Anjos, bonecos e vilas de Natal · 4 peças</small></div><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></div></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="catalogo">
+ <div class="wrap">
+  <div class="cab"><div><span class="tag">Catálogo</span><h2 class="ttl gs">Separe o que <em class="risco">gostou</em></h2></div><p class="gs">Toque na peça, escolha a cor e a quantidade quando tiver, e mande a lista inteira de uma vez para a loja.</p></div>
+  <div class="fl" id="fl" role="group" aria-label="Filtrar por linha">
+   <button type="button" data-filtro="Todas" aria-pressed="true">Todas<sup>16</sup></button>
+   <button type="button" data-filtro="Linhas e fios" aria-pressed="false">Linhas e fios<sup>3</sup></button>
+   <button type="button" data-filtro="Casa e mesa" aria-pressed="false">Casa e mesa<sup>5</sup></button>
+   <button type="button" data-filtro="Enfeites de Natal" aria-pressed="false">Enfeites de Natal<sup>4</sup></button>
+   <button type="button" data-filtro="Papais Noéis e cia" aria-pressed="false">Papais Noéis e cia<sup>4</sup></button>
+  </div>
+  <div class="grid" id="grid">
+    <article class="pc" data-linha="Linhas e fios" data-id="fio-policromia">
+     <button type="button" class="im" data-add="fio-policromia" aria-label="Ver Fio Policromia 400 m"><img loading="lazy" src="img/fio-policromia.jpg" alt="Fio Policromia 400 m" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Linhas e fios</span><h3>Fio Policromia 400 m</h3><p class="ds">Cordão multicolor com 400 metros, em diversas cores.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="fio-policromia"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Linhas e fios" data-id="kit-amigurumi-natal">
+     <button type="button" class="im" data-add="kit-amigurumi-natal" aria-label="Ver Kit Amigurumi Natal 2026"><img loading="lazy" src="img/kit-amigurumi-natal.jpg" alt="Kit Amigurumi Natal 2026" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Linhas e fios</span><h3>Kit Amigurumi Natal 2026</h3><p class="ds">Kit Círculo para fazer bichinhos de Natal no crochê.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="kit-amigurumi-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Linhas e fios" data-id="tecidos-natal">
+     <button type="button" class="im" data-add="tecidos-natal" aria-label="Ver Tecidos de Natal"><img loading="lazy" src="img/tecidos-natal.jpg" alt="Tecidos de Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Linhas e fios</span><h3>Tecidos de Natal</h3><p class="ds">Estampas natalinas para costura e artesanato.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="tecidos-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Casa e mesa" data-id="toalha-natal">
+     <button type="button" class="im" data-add="toalha-natal" aria-label="Ver Toalha de mesa natalina"><img loading="lazy" src="img/toalha-natal.jpg" alt="Toalha de mesa natalina" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Casa e mesa</span><h3>Toalha de mesa natalina</h3><p class="ds">Vermelha, com árvores bordadas na barra.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="toalha-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Casa e mesa" data-id="lugar-americano">
+     <button type="button" class="im" data-add="lugar-americano" aria-label="Ver Lugar americano dupla face"><img loading="lazy" src="img/lugar-americano.jpg" alt="Lugar americano dupla face" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Casa e mesa</span><h3>Lugar americano dupla face</h3><p class="ds">Estampa floral com clima de Natal.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="lugar-americano"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Casa e mesa" data-id="almofada-feliz-natal">
+     <button type="button" class="im" data-add="almofada-feliz-natal" aria-label="Ver Almofada Feliz Natal"><img loading="lazy" src="img/almofada-feliz-natal.jpg" alt="Almofada Feliz Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Casa e mesa</span><h3>Almofada Feliz Natal</h3><p class="ds">Capa com estampa dourada.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="almofada-feliz-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Casa e mesa" data-id="tapete-natal">
+     <button type="button" class="im" data-add="tapete-natal" aria-label="Ver Tapete natalino"><img loading="lazy" src="img/tapete-natal.jpg" alt="Tapete natalino" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Casa e mesa</span><h3>Tapete natalino</h3><p class="ds">Estampa de renas, bengalas e flocos.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="tapete-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Casa e mesa" data-id="loucas-natal">
+     <button type="button" class="im" data-add="loucas-natal" aria-label="Ver Louças de Natal"><img loading="lazy" src="img/loucas-natal.jpg" alt="Louças de Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Casa e mesa</span><h3>Louças de Natal</h3><p class="ds">Bules, canecas e potes com tema natalino.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="loucas-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Enfeites de Natal" data-id="enfeite-porta">
+     <button type="button" class="im" data-add="enfeite-porta" aria-label="Ver Enfeite de porta"><img loading="lazy" src="img/enfeite-porta.jpg" alt="Enfeite de porta" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Enfeites de Natal</span><h3>Enfeite de porta</h3><p class="ds">Pinhas, frutinhas vermelhas e laço.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="enfeite-porta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Enfeites de Natal" data-id="balao-feliz-natal">
+     <button type="button" class="im" data-add="balao-feliz-natal" aria-label="Ver Balão Feliz Natal"><img loading="lazy" src="img/balao-feliz-natal.jpg" alt="Balão Feliz Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Enfeites de Natal</span><h3>Balão Feliz Natal</h3><p class="ds">Letreiro metalizado vermelho.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="balao-feliz-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Enfeites de Natal" data-id="arvore-natal">
+     <button type="button" class="im" data-add="arvore-natal" aria-label="Ver Árvore de Natal"><img loading="lazy" src="img/arvore-natal.jpg" alt="Árvore de Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Enfeites de Natal</span><h3>Árvore de Natal</h3><p class="ds">Árvores e bolas para montar a sua.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="arvore-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Enfeites de Natal" data-id="vaso-decorativo">
+     <button type="button" class="im" data-add="vaso-decorativo" aria-label="Ver Vaso decorativo"><img loading="lazy" src="img/vaso-decorativo.jpg" alt="Vaso decorativo" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Enfeites de Natal</span><h3>Vaso decorativo</h3><p class="ds">Vaso para plantas com vilarejo esculpido.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="vaso-decorativo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Papais Noéis e cia" data-id="anjo">
+     <button type="button" class="im" data-add="anjo" aria-label="Ver Anjo decorativo"><img loading="lazy" src="img/anjo.jpg" alt="Anjo decorativo" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Papais Noéis e cia</span><h3>Anjo decorativo</h3><p class="ds">Vestido dourado e asas de pluma.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="anjo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Papais Noéis e cia" data-id="noel-prata">
+     <button type="button" class="im" data-add="noel-prata" aria-label="Ver Papai Noel prata"><img loading="lazy" src="img/noel-prata.jpg" alt="Papai Noel prata" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Papais Noéis e cia</span><h3>Papai Noel prata</h3><p class="ds">De pé, com roupa prata e branca.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="noel-prata"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Papais Noéis e cia" data-id="boneco-neve">
+     <button type="button" class="im" data-add="boneco-neve" aria-label="Ver Boneco de neve"><img loading="lazy" src="img/boneco-neve.jpg" alt="Boneco de neve" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Papais Noéis e cia</span><h3>Boneco de neve</h3><p class="ds">De gorro e cachecol vermelho.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="boneco-neve"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+    <article class="pc" data-linha="Papais Noéis e cia" data-id="vila-natal">
+     <button type="button" class="im" data-add="vila-natal" aria-label="Ver Vila de Natal"><img loading="lazy" src="img/vila-natal.jpg" alt="Vila de Natal" width="720" height="900"></button>
+     <div class="bd"><span class="ct">Papais Noéis e cia</span><h3>Vila de Natal</h3><p class="ds">Casinhas e cenários para montar em casa.</p>
+      <div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-add="vila-natal"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span>Adicionar</span></button></div></div>
+    </article>
+  </div>
+ </div>
+</section>
+
+<section class="sec croche" id="croche">
+ <div class="wrap">
+  <div>
+   <span class="tag">Aula de crochê</span>
+   <h2 class="ttl gs">Aprenda o <em class="risco">primeiro ponto</em> aqui</h2>
+   <p class="gs">Do primeiro crochê a um ponto mais elaborado para uma peça criativa: é só chegar. A professora orienta sobre os materiais da sua peça, e quem precisar trazer as crianças pode trazer, elas se misturam.</p>
+   <div class="agenda gs">
+    <div><b>Segunda a sexta</b><span>14h às 17h</span></div>
+    <div><b>Sábado</b><span>9h às 12h</span></div>
+   </div>
+   <a class="btn btn-li gs" data-curso href="https://wa.me/5561986296006" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Perguntar sobre a aula</a>
+  </div>
+  <div class="vids">
+   <figure class="gs-img"><div class="ft"><video src="video/croche-sabado.mp4" poster="img/poster-croche-sabado.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Turma de crochê de sábado no Armarinho Felícia"></video></div><figcaption><a href="https://www.instagram.com/reel/De4SJNOo9Ot/" target="_blank" rel="noopener">Sábado de turma cheia</a></figcaption></figure>
+   <figure class="gs-img"><div class="ft"><video src="video/pecas-croche.mp4" poster="img/poster-pecas-croche.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Bolsas e peças de crochê no Armarinho Felícia"></video></div><figcaption><a href="https://www.instagram.com/reel/DgSLSmCINnl/" target="_blank" rel="noopener">O que sai das agulhas</a></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec dif">
+ <div class="wrap">
+  <div class="vid gs-img"><video src="video/natal-114.mp4" poster="img/poster-natal-114.jpg" autoplay muted loop playsinline preload="metadata" aria-label="O Natal chegou no Armarinho Felícia"></video></div>
+  <div>
+   <span class="tag">Quem compra conta</span>
+   <h2 class="ttl gs">Por que a 114 <em>volta sempre</em></h2>
+   <ol class="ds3">
+    <li class="gs-c"><span class="i">i.</span><div><h3>Todo tipo de linha</h3><q>Adorei o lugar, tem todos os tipos de linha.</q></div></li>
+    <li class="gs-c"><span class="i">ii.</span><div><h3>Preço bom e muita variedade</h3><q>Preço muito bom, boa variedade de produtos e ótimo atendimento!</q></div></li>
+    <li class="gs-c"><span class="i">iii.</span><div><h3>Gente querida no balcão</h3><q>Os donos e os funcionários são uns fofos!</q></div></li>
+   </ol>
+   <p class="fonte">Trechos de avaliações no Google.</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="visite">
+ <div class="wrap">
+  <div class="vis">
+   <div class="fach gs-img"><img loading="lazy" src="img/fachada.jpg" alt="Fachada do Armarinho e Papelaria Felícia na SCLN 114" width="720" height="510" id="fach"></div>
+   <div>
+    <span class="tag">Visite a loja</span>
+    <h2 class="ttl gs">Na <em>Asa Norte</em></h2>
+    <p class="end">SCLN 114, Bloco D, loja 16<br>Asa Norte, Brasília, DF<br>70764-540</p>
+    <div class="hor" id="hor">
+     <div data-d="1,2,3,4,5"><b>Segunda a sexta</b><span>8h30 às 19h</span></div>
+     <div data-d="6"><b>Sábado</b><span>8h30 às 16h</span></div>
+     <div data-d="0"><b>Domingo</b><span>Fechado</span></div>
+    </div>
+    <p class="nota">Em feriado o horário muda; a loja avisa no Instagram.</p>
+    <div class="bts"><a class="btn btn-ch" href="https://www.google.com/maps/dir/?api=1&amp;destination=Armarinho+e+Papelaria+Fel%C3%ADcia+SCLN+114+Bloco+D+16+Asa+Norte+Bras%C3%ADlia+DF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Como chegar</a><a class="btn btn-cl" data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener">Falar com a loja</a></div>
+   </div>
+  </div>
+  <div class="mapa"><iframe src="https://www.google.com/maps?q=SCLN+114+Bloco+D+16+Asa+Norte+Bras%C3%ADlia+DF+70764-540&amp;output=embed" loading="lazy" title="Mapa do Armarinho Felícia na SCLN 114" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+ </div>
+</section>
+
+<section class="fim">
+ <div class="wrap">
+  <span class="tag">114 Norte, Bloco D</span>
+  <h2 class="ttl gs">Escolha a cor e <em class="risco">fique pra aula</em></h2>
+  <p class="gs">Separe as peças no carrinho ou mande sua dúvida: a resposta vem direto do balcão da Felícia.</p>
+  <div class="bts gs"><a class="btn btn-li" data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</a><a class="btn btn-cl" href="https://www.instagram.com/armarinhofelicia114n/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>Ver o Instagram</a></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap rod">
+  <a href="#topo" class="logo" aria-label="Armarinho Felícia, voltar ao início"><img src="img/logo.png" alt="Armarinho Felícia" width="520" height="298"></a>
+  <div class="c"><b>Endereço</b>SCLN 114, Bloco D, loja 16<br>Asa Norte, Brasília, DF</div>
+  <div class="c"><b>Horário</b>Seg a sex, 8h30 às 19h<br>Sábado, 8h30 às 16h</div>
+  <div class="c"><b>Fale com a gente</b><div class="redes"><a data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener" aria-label="WhatsApp do Armarinho Felícia"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.instagram.com/armarinhofelicia114n/" target="_blank" rel="noopener" aria-label="Instagram do Armarinho Felícia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div></div>
+  <div class="ass"><span>© Armarinho e Papelaria Felícia</span><span>Fios, papelaria e presentes na Asa Norte</span></div>
+ </div>
+</footer>
+
+<a class="wa" data-contato href="https://wa.me/5561986296006" target="_blank" rel="noopener" aria-label="Chamar o Armarinho Felícia no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<button type="button" class="carfix" data-abre-car><span>Ver carrinho<span class="t2"> e enviar</span></span><span class="n" data-n-txt>0 itens</span></button>
+
+<div class="veu" id="veu"></div>
+
+<div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
+ <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+ <div class="fi"><img id="esc-img" src="img/fio-policromia.jpg" alt="Foto da peça" width="720" height="900"></div>
+ <form id="esc-form">
+  <span class="tag" id="esc-cat"></span>
+  <h3 id="esc-nome"></h3>
+  <p class="pr">Consulte o preço</p>
+  <div id="esc-cor"></div>
+  <div><label for="esc-q">Quantidade</label><div class="qtd"><button type="button" data-q="-1" aria-label="Diminuir">-</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Aumentar">+</button></div></div>
+  <button type="submit" class="btn btn-ch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg>Adicionar ao carrinho</button>
+ </form>
+</div>
+
+<aside class="car" id="car" aria-label="Carrinho" aria-hidden="true">
+ <div class="cb"><b>Seu carrinho</b><button type="button" class="fecha" data-fecha aria-label="Fechar carrinho"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+ <ul id="car-lista"></ul>
+ <div class="pe">
+  <div class="tt"><span id="car-qt">0 itens</span><span>Valores pelo WhatsApp</span></div>
+  <a class="btn btn-li" id="car-env" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Mandar a lista no WhatsApp</a>
+  <small>Do outro lado, a Felícia olha a prateleira e responde com os valores.</small>
+ </div>
+</aside>
+
+<script>
+(function(){
+ var WA='5561986296006',CHAVE='armarinho-felicia-carrinho',PECAS={"fio-policromia":{"nome":"Fio Policromia 400 m","linha":"Linhas e fios","foto":"img/fio-policromia.jpg","cores":["Marrom","Azul","Verde","Cinza","Outra cor"]},"kit-amigurumi-natal":{"nome":"Kit Amigurumi Natal 2026","linha":"Linhas e fios","foto":"img/kit-amigurumi-natal.jpg","cores":[]},"tecidos-natal":{"nome":"Tecidos de Natal","linha":"Linhas e fios","foto":"img/tecidos-natal.jpg","cores":[]},"toalha-natal":{"nome":"Toalha de mesa natalina","linha":"Casa e mesa","foto":"img/toalha-natal.jpg","cores":[]},"lugar-americano":{"nome":"Lugar americano dupla face","linha":"Casa e mesa","foto":"img/lugar-americano.jpg","cores":[]},"almofada-feliz-natal":{"nome":"Almofada Feliz Natal","linha":"Casa e mesa","foto":"img/almofada-feliz-natal.jpg","cores":["Vermelha","Verde"]},"tapete-natal":{"nome":"Tapete natalino","linha":"Casa e mesa","foto":"img/tapete-natal.jpg","cores":[]},"loucas-natal":{"nome":"Louças de Natal","linha":"Casa e mesa","foto":"img/loucas-natal.jpg","cores":[]},"enfeite-porta":{"nome":"Enfeite de porta","linha":"Enfeites de Natal","foto":"img/enfeite-porta.jpg","cores":[]},"balao-feliz-natal":{"nome":"Balão Feliz Natal","linha":"Enfeites de Natal","foto":"img/balao-feliz-natal.jpg","cores":[]},"arvore-natal":{"nome":"Árvore de Natal","linha":"Enfeites de Natal","foto":"img/arvore-natal.jpg","cores":[]},"vaso-decorativo":{"nome":"Vaso decorativo","linha":"Enfeites de Natal","foto":"img/vaso-decorativo.jpg","cores":[]},"anjo":{"nome":"Anjo decorativo","linha":"Papais Noéis e cia","foto":"img/anjo.jpg","cores":[]},"noel-prata":{"nome":"Papai Noel prata","linha":"Papais Noéis e cia","foto":"img/noel-prata.jpg","cores":[]},"boneco-neve":{"nome":"Boneco de neve","linha":"Papais Noéis e cia","foto":"img/boneco-neve.jpg","cores":[]},"vila-natal":{"nome":"Vila de Natal","linha":"Papais Noéis e cia","foto":"img/vila-natal.jpg","cores":[]}};
+ function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+ document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Oi, Felícia! Estava olhando o site da loja e queria tirar uma dúvida.')});
+ document.querySelectorAll('[data-curso]').forEach(function(a){a.href=wa('Oi! Quero saber como funciona a aula de crochê do Armarinho Felícia.')});
+ var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+ // horário: destaca o dia de hoje
+ var hoje=new Date().getDay();
+ document.querySelectorAll('#hor [data-d]').forEach(function(r){if(r.dataset.d.split(',').indexOf(String(hoje))>-1){r.querySelector('span').classList.add('hj');r.querySelector('b').insertAdjacentHTML('beforeend',' <span class="hj">· hoje</span>')}});
+
+ // filtro por linha
+ var grid=document.getElementById('grid'),fl=document.getElementById('fl');
+ function filtrar(l){
+  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filtro===l?'true':'false')});
+  var i=0;grid.querySelectorAll('.pc').forEach(function(el){var ok=l==='Todas'||el.dataset.linha===l;el.hidden=!ok;
+   if(ok&&!reduz&&el.animate)el.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],{duration:550,delay:(i++)*35,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
+ }
+ fl.addEventListener('click',function(e){var b=e.target.closest('[data-filtro]');if(b)filtrar(b.dataset.filtro)});
+ document.querySelectorAll('a[data-linha]').forEach(function(a){a.addEventListener('click',function(ev){
+  ev.preventDefault();filtrar(a.dataset.linha);
+  var y=document.getElementById('catalogo').getBoundingClientRect().top+scrollY-72;
+  scrollTo({top:y,behavior:reduz?'auto':'smooth'});history.replaceState(null,'','#catalogo');
+ })});
+
+ // carrinho guardado no aparelho
+ var car=[];try{car=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){car=[]}
+ var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),carEl=document.getElementById('car'),escQ=document.getElementById('esc-q'),escCor=document.getElementById('esc-cor'),atual=null,corEsc='',ultimo=null;
+ function abre(el){ultimo=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}
+ function fecha(){[escEl,carEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimo&&ultimo.focus)ultimo.focus()}
+ veu.onclick=fecha;document.querySelectorAll('[data-fecha]').forEach(function(b){b.onclick=fecha});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+
+ function escolher(id){
+  var p=PECAS[id];if(!p)return;atual=id;corEsc='';
+  var im=document.getElementById('esc-img');im.src=p.foto;im.alt=p.nome;
+  document.getElementById('esc-cat').textContent=p.linha;
+  document.getElementById('esc-nome').textContent=p.nome;
+  escCor.innerHTML=p.cores.length?'<label>Cor</label><div class="cores" id="cores">'+p.cores.map(function(c){return '<button type="button" data-opt data-cor="'+esc(c)+'" aria-pressed="false">'+esc(c)+'</button>'}).join('')+'<span class="err">Escolha uma cor para continuar.</span></div>':'';
+  escQ.textContent='1';abre(escEl);
+ }
+ escCor.addEventListener('click',function(e){var b=e.target.closest('[data-cor]');if(!b)return;corEsc=b.dataset.cor;escCor.querySelectorAll('[data-cor]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});document.getElementById('cores').classList.remove('erro')});
+ escEl.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){escQ.textContent=Math.max(1,Math.min(50,parseInt(escQ.textContent,10)+parseInt(b.dataset.q,10)))}});
+ document.getElementById('esc-form').onsubmit=function(e){
+  e.preventDefault();var p=PECAS[atual];
+  if(p.cores.length&&!corEsc){document.getElementById('cores').classList.add('erro');return}
+  var q=parseInt(escQ.textContent,10)||1;
+  var ja=car.filter(function(i){return i.id===atual&&i.cor===corEsc})[0];
+  if(ja)ja.qtd=Math.min(50,ja.qtd+q);else car.push({id:atual,nome:p.nome,cor:corEsc,qtd:q,foto:p.foto});
+  salvar();fecha();
+  grid.querySelectorAll('.add[data-add="'+atual+'"]').forEach(function(b){b.classList.add('ok');b.lastChild.textContent='No carrinho';setTimeout(function(){b.classList.remove('ok');b.lastChild.textContent='Adicionar'},1800)});
+  document.querySelectorAll('.carfix,.car-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
+ };
+ grid.addEventListener('click',function(e){var b=e.target.closest('[data-add]');if(b)escolher(b.dataset.add)});
+ document.querySelectorAll('[data-abre-car]').forEach(function(b){b.onclick=function(){abre(carEl)}});
+
+ function total(){return car.reduce(function(s,i){return s+i.qtd},0)}
+ function mensagem(){
+  var l=['Oi, Felícia! Separei estes itens pelo site e queria saber se tem na loja:',''];
+  car.forEach(function(i,k){l.push((k+1)+'. '+i.nome+(i.cor?' (cor: '+i.cor+')':'')+', quantidade: '+i.qtd)});
+  l.push('','Me passa os valores? Se tiver tudo, eu passo aí na 114 Norte para buscar.');
+  return l.join('\n');
+ }
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(car))}catch(e){}desenha()}
+ function desenha(){
+  var n=total(),txt=n+(n===1?' item':' itens');
+  document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
+  document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
+  document.body.classList.toggle('tem',n>0);
+  var ul=document.getElementById('car-lista');
+  ul.innerHTML=car.length?car.map(function(i,k){return '<li><img src="'+esc(i.foto)+'" alt="'+esc(i.nome)+'"><div><h4>'+esc(i.nome)+'</h4><p>'+(i.cor?'Cor '+esc(i.cor)+' · ':'')+'Consulte o preço</p><div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Diminuir">-</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Aumentar">+</button></div></div><button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>'}).join(''):'<li class="nada">O carrinho ainda está vazio. Toque em Adicionar nas peças do catálogo.</li>';
+  document.getElementById('car-qt').textContent=txt;
+  var env=document.getElementById('car-env');env.href=car.length?wa(mensagem()):'#';env.style.opacity=car.length?'':'.45';env.style.pointerEvents=car.length?'':'none';
+ }
+ document.getElementById('car-lista').addEventListener('click',function(e){
+  var m=e.target.closest('[data-mexe]'),t=e.target.closest('[data-tira]');
+  if(m){var i=car[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)car.splice(+m.dataset.mexe,1);else i.qtd=Math.min(50,i.qtd);salvar()}
+  if(t){car.splice(+t.dataset.tira,1);salvar()}
+ });
+ desenha();
+
+ // vídeos dos reels: mudos, em loop, tocando quando aparecem
+ var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));
+ function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}
+ vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.15});vs.forEach(function(v){io.observe(v)})}
+ document.addEventListener('touchstart',function(){vs.forEach(function(v){if(v.getBoundingClientRect().top<innerHeight)toca(v)})},{once:true,passive:true});
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+ if(!window.gsap||!window.ScrollTrigger||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ gsap.registerPlugin(ScrollTrigger);
+ // título do topo entra palavra por palavra
+ var h=document.getElementById('h1');
+ (function quebra(no){[].slice.call(no.childNodes).forEach(function(n){
+  if(n.nodeType===3){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}var w=document.createElement('span');w.className='w';var i=document.createElement('span');i.textContent=p;w.appendChild(i);f.appendChild(w)});n.parentNode.replaceChild(f,n)}
+  else if(n.nodeType===1)quebra(n)})})(h);
+ gsap.from('#h1 .w>span',{yPercent:110,duration:1.1,ease:'power4.out',stagger:.07,delay:.1});
+ gsap.from('.hero .gs',{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.12,delay:.45});
+ gsap.from('.hero .gs-img',{scale:.94,opacity:0,duration:1.4,ease:'power3.out',delay:.2});
+ gsap.utils.toArray('.sec .gs,.fim .gs').forEach(function(el){gsap.from(el,{y:40,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}})});
+ gsap.utils.toArray('.linhas,.ds3').forEach(function(box){gsap.from(box.querySelectorAll('.gs-c'),{y:50,opacity:0,duration:1,ease:'power3.out',stagger:.1,scrollTrigger:{trigger:box,start:'top 85%',once:true}})});
+ gsap.utils.toArray('.sec .gs-img').forEach(function(el){gsap.from(el,{y:60,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
+ gsap.from('.gs-n',{y:30,opacity:0,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.nums',start:'top 90%',once:true}});
+ var c=document.querySelector('[data-conta]');if(c){var o={v:0};gsap.to(o,{v:140,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 92%',once:true},onUpdate:function(){c.textContent=Math.round(o.v)}})}
+ gsap.fromTo('#fach',{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.fach',start:'top bottom',end:'bottom top',scrub:true}});
+})();
+</script>
+</body></html>
