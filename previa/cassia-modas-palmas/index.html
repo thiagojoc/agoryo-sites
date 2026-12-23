@@ -293,6 +293,11 @@ body.tem .wa{display:none}
  .carfix{left:14px;right:14px;bottom:14px;justify-content:space-between}
 }
 </style>
+<style>/* celular: gaveta do carrinho nunca fica estacionada fora da tela */
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+.car,.sac{transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s linear .5s!important}
+.car.on,.sac.on{clip-path:inset(0);visibility:visible;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s!important}
+</style>
 </head>
 <body>
 
