@@ -123,6 +123,11 @@ section{padding:clamp(84px,11vw,150px) 0}
 .pc .tm{font-size:13px;color:#4b514b}
 .pc .rd{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linha);font-size:14px}
 .pc .rd .pr{color:#4b514b}
+.pc .im,.pc h3{cursor:pointer}
+.pc .rd a.cp{color:var(--tinta)}
+.esc .ds{font-size:14px;color:#4b514b;font-weight:300;line-height:1.5}
+.esc .ig{display:inline-block;font-size:12px;color:var(--cinza);border-bottom:1px solid currentColor;width:max-content}
+.esc .cp{border-bottom:1px solid currentColor}
 .pc .rd a{font-weight:500;display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid currentColor;padding-bottom:1px}
 .pc.esg .rd a{opacity:.4;pointer-events:none;border:0}
 .vazio{grid-column:1 / -1;padding:40px 0;color:#4b514b}
@@ -508,6 +513,8 @@ body{font-weight:300;letter-spacing:.005em}
   <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
   <p class="pr" id="esc-pr"></p>
+  <p class="ds" id="esc-ds"></p>
+  <a class="mono ig" id="esc-ig" href="#" target="_blank" rel="noopener">Ver a peça no Instagram da loja</a>
   <div class="campo" id="esc-tam"></div>
   <div class="campo"><label class="mono" for="esc-q">Quantidade</label>
    <div class="qtd"><button type="button" data-q="-1" aria-label="Menos uma">−</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Mais uma">+</button></div>
@@ -545,6 +552,7 @@ Bermudas infantis,Bermudas,Infantil,Jeans e sarja em quatro cores.,,,img/bermuda
 Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com short branco ou bege.",,,img/conjunto-polo-short.jpg,https://www.instagram.com/p/DhIldyZP_VC/,disponivel`;
 
  var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
+ var waPreco = function(n){return wa('Olá! Vi a peça '+n+' no site da Nossa Vitrine. Qual o preço e quais tamanhos vocês têm?')};
  document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá! Vi o site da Nossa Vitrine e quero saber mais.')});
 
  function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
@@ -582,12 +590,12 @@ Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com sho
    var id=norm(p.nome).replace(/[^a-z0-9]+/g,'-');PECAS[id]=p;p.id=id;
    var esg=norm(p.status)==='esgotado';
    var el=document.createElement('article');
-   el.className='pc'+(esg?' esg':'');el.dataset.linhas=linhasDe(p).join('|');
-   el.innerHTML='<div class="im">'+(p.foto?'<img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nome)+'">':'')+
+   el.className='pc'+(esg?' esg':'');el.dataset.id=id;el.dataset.linhas=linhasDe(p).join('|');
+   el.innerHTML='<div class="im" role="button" tabindex="0" aria-label="Ver '+esc(p.nome)+'">'+(p.foto?'<img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nome)+'">':'')+
     (esg?'<span class="sold mono">Esgotado</span>':'<button type="button" class="qr" data-add="'+id+'">Adicionar ao carrinho '+icoMais+'</button>')+'</div>'+
     '<div class="bd"><span class="ct mono">'+esc(p.categoria)+'</span><h3>'+esc(p.nome)+'</h3>'+
     (p.descricao?'<p class="ds">'+esc(p.descricao)+'</p>':'')+(p.tamanhos?'<p class="tm">Tamanhos: '+esc(p.tamanhos)+'</p>':'')+
-    '<div class="rd"><span class="pr">'+(p.preco?esc(p.preco):'Consulte o preço')+'</span><button type="button" class="add" data-add="'+id+'">'+(esg?'Esgotado':icoMais+'Adicionar')+'</button></div></div>';
+    '<div class="rd">'+(p.preco?'<span class="pr">'+esc(p.preco)+'</span>':'<a class="pr cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço</a>')+'<button type="button" class="add" data-add="'+id+'">'+(esg?'Esgotado':icoMais+'Adicionar')+'</button></div></div>';
    grid.appendChild(el);
   });
   fl.innerHTML='';
@@ -644,7 +652,9 @@ Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com sho
   document.getElementById('esc-img').src=p.foto;document.getElementById('esc-img').alt=p.nome;
   document.getElementById('esc-cat').textContent=p.categoria;
   document.getElementById('esc-nome').textContent=p.nome;
-  document.getElementById('esc-pr').textContent=p.preco||'Consulte o preço';
+  document.getElementById('esc-pr').innerHTML=p.preco?esc(p.preco):'<a class="cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço no WhatsApp</a>';
+  document.getElementById('esc-ds').textContent=p.descricao||'';
+  var ig=document.getElementById('esc-ig');if(p.fonte){ig.href=p.fonte;ig.style.display=''}else ig.style.display='none';
   var t=(p.tamanhos||'').split(/[,;\/]/).map(function(s){return s.trim()}).filter(Boolean);
   if(t.length>1){
    escTam.innerHTML='<label class="mono" for="esc-t">Tamanho</label><select id="esc-t" required><option value="">Escolha o tamanho</option>'+t.map(function(s){return '<option>'+esc(s)+'</option>'}).join('')+'</select>';
@@ -665,7 +675,8 @@ Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com sho
   grid.querySelectorAll('[data-add="'+p.id+'"].add').forEach(function(b){b.classList.add('ok');b.innerHTML='No carrinho ✓';setTimeout(function(){b.classList.remove('ok');b.innerHTML=icoMais+'Adicionar'},1800)});
   document.querySelectorAll('.sacfix,.sac-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
  };
- grid.addEventListener('click',function(e){var b=e.target.closest('[data-add]');if(b)escolher(b.dataset.add)});
+ grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b)return escolher(b.dataset.add);var v=e.target.closest('.im,h3');var c=v&&v.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)});
+ grid.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('im')){e.preventDefault();var c=e.target.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)}});
  document.querySelectorAll('[data-abre-sacola]').forEach(function(b){b.onclick=function(){abre(sacEl)}});
 
  function mensagem(){
