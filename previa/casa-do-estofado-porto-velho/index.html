@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa do Estofado · Estofados sob medida em Porto Velho, RO</title>
+<meta name="description" content="Casa do Estofado: sofás, poltronas e recamiers de fabricação própria, estofados sob medida e reforma de estofados no Centro de Porto Velho, RO. Monte seu carrinho e peça o orçamento.">
+<meta name="robots" content="noindex"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<meta name="theme-color" content="#0e4540">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --parede:#0e4540;--parede2:#0a3531;--parede3:#14554f;
+ --linho:#f1ece3;--linho2:#e7e0d3;--tinta:#16211f;--cinza:#6b7471;
+ --madeira:#c48a4f;--madeira2:#d79d60;
+ --linha:rgba(22,33,31,.14);--linhac:rgba(241,236,227,.2);
+ --w:1340px;--pad:clamp(20px,5vw,72px);
+ --serif:'Spectral',Georgia,'Times New Roman',serif;--sans:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{background:var(--linho);color:var(--tinta);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.tag{font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+.serif{font-family:var(--serif)}
+
+/* topo */
+header{position:sticky;top:0;z-index:50;background:var(--parede);border-bottom:1px solid var(--linhac)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo{display:inline-flex;align-items:center;line-height:0}
+.logo img{height:46px;width:auto}
+.top nav{display:flex;gap:34px}
+.top nav a{font-size:14px;color:#c9d8d4;transition:color .2s}
+.top nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-size:14.5px;font-weight:500;letter-spacing:.005em;transition:background .25s,color .25s,border-color .25s,transform .25s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-md{background:var(--madeira);color:#1b1410}
+.btn-md:hover{background:var(--madeira2)}
+.btn-cl{border:1px solid rgba(241,236,227,.38);color:var(--linho)}
+.btn-cl:hover{border-color:var(--linho)}
+.btn-es{background:var(--tinta);color:var(--linho)}
+.btn-es:hover{background:var(--parede)}
+.btn-ln{border:1px solid rgba(22,33,31,.3)}
+.btn-ln:hover{border-color:var(--tinta)}
+.car-bt{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 8px 0 18px;border-radius:999px;border:1px solid rgba(241,236,227,.35);color:var(--linho);font-size:14px;transition:border-color .25s}
+.car-bt:hover{border-color:var(--linho)}
+.car-bt svg{width:18px;height:18px}
+.car-bt .n{min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--madeira);color:#1b1410;font-size:12.5px;font-weight:600;display:grid;place-items:center}
+
+/* hero */
+.hero{background:var(--parede);color:var(--linho);position:relative;overflow:hidden;padding:clamp(40px,6vw,84px) 0 0}
+.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(120% 80% at 15% 10%,rgba(255,255,255,.06),transparent 60%);pointer-events:none}
+.hero-g{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px;align-items:end;position:relative}
+.hero-tx{grid-column:1 / span 7;padding-bottom:clamp(40px,6vw,90px)}
+.hero .tag{color:var(--madeira2);display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.hero .tag:before{content:'';width:34px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(50px,8.6vw,150px);line-height:.9;letter-spacing:-.035em}
+.hero h1 em{font-style:italic;font-weight:300;color:var(--madeira2)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:block}
+.hero-tx p{margin-top:34px;max-width:40ch;font-size:clamp(16px,1.3vw,18.5px);font-weight:300;color:#cfdcd8}
+.hero-tx .bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero-vd{grid-column:8 / span 5;position:relative;align-self:stretch;display:flex;align-items:flex-end}
+.hero-vd .moldura{width:100%;aspect-ratio:4/5;overflow:hidden;position:relative;border-radius:220px 220px 0 0;background:var(--parede2)}
+.hero-vd video,.hero-vd img{width:100%;height:118%;object-fit:cover;position:absolute;left:0;top:-9%}
+.hero-vd .selo{position:absolute;left:-28px;bottom:42px;background:var(--linho);color:var(--tinta);padding:16px 20px;display:grid;gap:2px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-vd .selo b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.1}
+.hero-vd .selo span{font-size:12.5px;color:var(--cinza)}
+.numeros{position:relative;border-top:1px solid var(--linhac);display:grid;grid-template-columns:repeat(4,1fr)}
+.numeros div{padding:28px 0 32px;display:grid;gap:4px}
+.numeros div+div{border-left:1px solid var(--linhac);padding-left:28px}
+.numeros b{font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.6vw,54px);line-height:1;letter-spacing:-.02em}
+.numeros .lb{font-size:13px;color:#a9c0bb}
+
+/* seções */
+section{padding:clamp(86px,11vw,160px) 0}
+.cab{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.cab .tag{grid-column:1 / -1;color:var(--cinza);display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.cab .tag:before{content:'';width:34px;height:1px;background:var(--madeira)}
+.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.4vw,88px);line-height:.94;letter-spacing:-.03em}
+.cab h2 em{font-style:italic;color:var(--parede3)}
+.cab .lado{grid-column:9 / span 4;color:#4d5653;font-weight:300;font-size:16.5px}
+
+/* linhas */
+.linhas{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.linhas a{display:flex;flex-direction:column;gap:16px}
+.linhas .ft{aspect-ratio:4/5;overflow:hidden;background:var(--linho2);position:relative}
+.linhas img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.linhas a:hover img{transform:scale(1.05)}
+.linhas .ft:after{content:attr(data-qt);position:absolute;right:12px;top:12px;min-width:34px;height:34px;padding:0 10px;border-radius:999px;background:rgba(241,236,227,.92);font-size:12.5px;font-weight:600;display:grid;place-items:center}
+.linhas .nm{min-height:80px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--linha)}
+.linhas .nm b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.01em}
+.linhas .nm i{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .35s}
+.linhas .nm i svg{width:15px;height:15px}
+.linhas a:hover .nm i{background:var(--madeira);border-color:var(--madeira);transform:rotate(-45deg)}
+.linhas .ds{font-size:14px;color:var(--cinza);margin-top:-6px}
+
+/* catálogo */
+#catalogo{background:var(--linho2);border-top:1px solid var(--linha)}
+.filtros{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;padding-top:24px;border-top:1px solid var(--linha)}
+.filtros button{height:40px;padding:0 17px;border-radius:999px;border:1px solid rgba(22,33,31,.22);font-size:13.5px;color:#39423f;transition:all .25s}
+.filtros button sup{font-size:10.5px;margin-left:6px;color:var(--cinza);vertical-align:super}
+.filtros button:hover{border-color:var(--tinta);color:var(--tinta)}
+.filtros button[aria-pressed=true]{background:var(--parede);border-color:var(--parede);color:var(--linho)}
+.filtros button[aria-pressed=true] sup{color:var(--madeira2)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 24px}
+.pc{display:flex;flex-direction:column}
+.pc[hidden]{display:none}
+.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#d9d1c2;cursor:pointer;width:100%}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .im img{transform:scale(1.045)}
+.pc .im .ver{position:absolute;left:14px;bottom:14px;height:40px;padding:0 16px;border-radius:999px;background:rgba(241,236,227,.94);display:flex;align-items:center;font-size:13px;font-weight:500;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .35s}
+.pc:hover .im .ver{opacity:1;transform:none}
+.pc .bd{padding-top:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc .ct{color:var(--cinza);font-size:11px}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;letter-spacing:-.015em}
+.pc .ds{font-size:14.5px;color:#4d5653;font-weight:300}
+.pc .rd{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--linha);font-size:14px}
+.pc .rd .pr{color:#4d5653}
+.add{display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 17px;border-radius:999px;background:var(--parede);color:var(--linho);font-size:13.5px;font-weight:500;transition:background .25s}
+.add:hover{background:var(--tinta)}
+.add svg{width:14px;height:14px}
+.add.ok{background:var(--madeira);color:#1b1410}
+
+/* showroom em vídeo */
+#showroom{background:var(--parede2);color:var(--linho)}
+#showroom .cab .tag{color:#a9c0bb}
+#showroom .cab h2 em{color:var(--madeira2)}
+#showroom .cab .lado{color:#c0d1cd}
+.videos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.videos figure{display:flex;flex-direction:column;gap:12px}
+.videos .ft{aspect-ratio:9/16;overflow:hidden;background:var(--parede);position:relative}
+.videos video{width:100%;height:100%;object-fit:cover}
+.videos figcaption{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#c0d1cd}
+.videos figcaption b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--linho);line-height:1.15}
+.videos figcaption a{font-size:12.5px;border-bottom:1px solid currentColor;white-space:nowrap;align-self:flex-start;margin-top:5px}
+.videos figcaption a:hover{color:var(--madeira2)}
+
+/* reforma */
+.reforma{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:center}
+.reforma .tx{grid-column:1 / span 6}
+.reforma .tx .tag{color:var(--cinza);display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.reforma .tx .tag:before{content:'';width:34px;height:1px;background:var(--madeira)}
+.reforma h2{font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.2vw,84px);line-height:.94;letter-spacing:-.03em}
+.reforma h2 em{font-style:italic;color:var(--parede3)}
+.reforma .tx p{margin:28px 0 34px;max-width:44ch;color:#4d5653;font-weight:300;font-size:17px}
+.reforma blockquote{grid-column:8 / span 5;border-left:1px solid var(--madeira);padding:8px 0 8px clamp(24px,3vw,44px)}
+.reforma blockquote p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(26px,2.6vw,40px);line-height:1.2;letter-spacing:-.01em}
+.reforma blockquote footer{margin-top:20px;font-size:13px;color:var(--cinza);background:none;padding:0}
+
+/* diferenciais */
+#diferenciais{border-top:1px solid var(--linha);padding-top:clamp(70px,8vw,120px)}
+.difs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--tinta)}
+.difs article{padding:34px 34px 10px 0;display:flex;flex-direction:column;gap:16px}
+.difs article+article{border-left:1px solid var(--linha);padding-left:34px}
+.difs .tag{color:var(--madeira);font-size:10.5px}
+.difs h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1.05;letter-spacing:-.02em}
+.difs p{color:#4d5653;font-weight:300;font-size:15.5px}
+.difs q{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--parede3);quotes:'"' '"'}
+
+/* visita */
+#visita{background:var(--linho2);border-top:1px solid var(--linha)}
+.visita-g{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:stretch}
+.info{grid-column:1 / span 5;background:var(--parede);color:var(--linho);padding:40px 36px;display:flex;flex-direction:column}
+.info .rw{padding:20px 0;border-bottom:1px solid var(--linhac)}
+.info .rw:first-child{padding-top:0}
+.info .rw .tag{color:#a9c0bb;display:block;margin-bottom:10px;font-size:10.5px}
+.info .rw p{font-size:16.5px;line-height:1.5}
+.info .hr{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;font-size:16px}
+.info .hr dd{text-align:right;color:#dfe8e5}
+.info .aviso{margin-top:12px;font-size:13.5px;color:#a9c0bb}
+.info .bts{margin-top:auto;padding-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+.info .bts .btn{flex:1}
+.mapa{grid-column:6 / span 7;position:relative;min-height:540px;background:var(--linho);overflow:hidden}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+
+/* chamada final */
+.final{position:relative;color:var(--linho);text-align:center;padding:0;min-height:92vh;display:grid;place-items:center;overflow:hidden;background:var(--parede2)}
+.final .fundo{position:absolute;inset:-8% 0;background:radial-gradient(70% 60% at 50% 40%,#17605a,transparent 70%),radial-gradient(40% 40% at 85% 90%,rgba(196,138,79,.18),transparent 70%)}
+
+.final .wrap{position:relative;padding-top:120px;padding-bottom:120px}
+.final .tag{color:var(--madeira2);display:block;margin-bottom:30px}
+.final h2{font-family:var(--serif);font-weight:300;font-size:clamp(46px,7.4vw,124px);line-height:.92;letter-spacing:-.035em;max-width:13ch;margin:0 auto 44px}
+.final h2 em{font-style:italic;color:var(--madeira2)}
+.final .bts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+
+footer.rodape{background:var(--parede);color:#e3ece9;padding:64px 0 40px;font-size:14.5px}
+.rod{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:start}
+.rod .logo{grid-column:1 / span 4}.rod .logo img{height:62px}
+.rod .c{grid-column:span 3}.rod .c2{grid-column:span 2}
+.rod .c .tag{display:block;color:var(--madeira2);margin-bottom:12px;font-size:10.5px}
+.redes{display:flex;gap:10px}
+.redes a{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(241,236,227,.5);color:var(--linho);display:grid;place-items:center;transition:background .25s,border-color .25s,color .25s}
+.redes a svg{width:20px;height:20px}
+.redes a:hover{background:var(--madeira);border-color:var(--madeira);color:#1b1410}
+.rod .ass{grid-column:1 / -1;border-top:1px solid var(--linhac);padding-top:22px;margin-top:16px;display:flex;justify-content:space-between;gap:16px;color:#bcd0cb;font-size:12.5px}
+
+/* WhatsApp fixo */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 14px;border-radius:999px;background:var(--tinta);color:var(--linho);font-size:14px;font-weight:500;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .3s}
+.wa:hover{transform:translateY(-2px)}
+.wa .bola{width:28px;height:28px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.wa .bola svg{width:16px;height:16px;fill:#fff}
+
+/* modal e carrinho */
+.veu{position:fixed;inset:0;z-index:80;background:rgba(8,22,20,.55);opacity:0;pointer-events:none;transition:opacity .35s}
+.veu.on{opacity:1;pointer-events:auto}
+.esc{position:fixed;z-index:90;left:50%;top:50%;width:min(800px,calc(100% - 40px));transform:translate(-50%,-46%);opacity:0;pointer-events:none;visibility:hidden;background:var(--linho);display:grid;grid-template-columns:330px 1fr;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;max-height:calc(100vh - 40px);overflow:auto}
+.esc.on{opacity:1;pointer-events:auto;visibility:visible;transform:translate(-50%,-50%);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.esc .fi{background:var(--linho2)}
+.esc .fi img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.esc .cx{padding:38px 34px 32px;display:flex;flex-direction:column;gap:18px}
+.esc .ct{color:var(--cinza);font-size:11px}
+.esc h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.02;letter-spacing:-.02em}
+.esc .ds{color:#4d5653;font-weight:300;font-size:15.5px}
+.esc .pr{font-size:15px;padding:12px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.esc .obs{font-size:13px;color:var(--cinza)}
+.qtd{display:inline-grid;grid-template-columns:48px 56px 48px;border:1px solid rgba(22,33,31,.25);background:#fff;width:max-content}
+.qtd button{height:46px;font-size:20px;line-height:1}
+.qtd button:hover{background:var(--linho2)}
+.qtd output{display:grid;place-items:center;font-size:15px;font-weight:500;border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
+.campo{display:grid;gap:8px}.campo label{color:var(--cinza);font-size:11px}
+.esc .acs{margin-top:auto;display:flex;gap:10px}
+.esc .acs .btn{flex:1}
+.fecha{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;background:var(--linho);display:grid;place-items:center;z-index:2;border:1px solid var(--linha)}
+.fecha svg{width:16px;height:16px}
+
+.car{position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(450px,100%);background:var(--linho);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s .5s}
+.car.on{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.car .cab-c{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--linha)}
+.car .cab-c b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.015em}
+.car .cab-c .fecha{position:static}
+.car ul{list-style:none;flex:1;overflow:auto;padding:6px 24px}
+.car li{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha);align-items:start}
+.car li img{width:76px;aspect-ratio:4/5;object-fit:cover;background:var(--linho2)}
+.car li h4{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.1}
+.car li p{font-size:13px;color:#4d5653;margin-top:4px}
+.car li .qtd{grid-template-columns:34px 38px 34px;margin-top:10px}
+.car li .qtd button{height:34px;font-size:16px}
+.car li .tira{font-size:12.5px;color:var(--cinza);border-bottom:1px solid currentColor}
+.car li .tira:hover{color:var(--tinta)}
+.car .nada{padding:40px 0;color:#4d5653;display:block;border:0}
+.car .pe{padding:20px 24px 24px;border-top:1px solid var(--linha);display:grid;gap:12px;background:var(--linho2)}
+.car .pe .tt{display:flex;justify-content:space-between;font-size:14px;color:#4d5653}
+.car .pe .btn{width:100%;height:54px}
+.car .pe small{font-size:12.5px;color:var(--cinza);text-align:center}
+
+.carfix{position:fixed;right:20px;bottom:20px;z-index:61;display:none;align-items:center;gap:14px;height:58px;padding:0 10px 0 22px;border-radius:999px;background:var(--madeira);color:#1b1410;font-size:14.5px;font-weight:500;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.carfix .n{height:40px;padding:0 16px;border-radius:999px;background:var(--tinta);color:var(--linho);display:grid;place-items:center;font-size:13px}
+body.tem .carfix{display:flex}
+body.tem .wa{display:none}
+.pulsa{animation:pulsa .5s ease}
+@keyframes pulsa{50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* tablet */
+@media (max-width:1080px){
+ .top nav{display:none}
+ .hero-tx{grid-column:1 / -1}
+ .hero-vd{grid-column:1 / -1;max-width:520px;margin:0 auto 0 0;width:100%}
+ .hero-vd .selo{left:auto;right:-10px}
+ .cab h2{grid-column:1 / -1}.cab .lado{grid-column:1 / span 9;margin-top:22px}
+ .linhas{grid-template-columns:repeat(2,1fr)}
+ .grade{grid-template-columns:repeat(2,1fr)}
+ .videos{grid-template-columns:repeat(2,1fr)}
+ .reforma .tx,.reforma blockquote{grid-column:1 / -1}
+ .difs{grid-template-columns:1fr}
+ .difs article+article{border-left:0;padding-left:0;border-top:1px solid var(--linha)}
+ .difs article{padding:30px 0}
+ .info,.mapa{grid-column:1 / -1}.mapa{min-height:400px}
+ .rod .logo{grid-column:1 / -1}.rod .c{grid-column:span 4}
+}
+/* celular */
+@media (max-width:640px){
+ .top{height:66px}
+ .logo img{height:36px}
+ .car-bt{height:42px;padding:0 6px 0 14px;font-size:13px}
+ .car-bt .tx{display:none}
+ .car-bt .n{min-width:28px;height:28px}
+ .hero{padding-top:34px}
+ .hero .tag{margin-bottom:24px;font-size:10px;letter-spacing:.12em}.hero .tag:before{width:22px}
+ .hero h1{font-size:clamp(44px,13.4vw,60px)}
+ .hero-tx{padding-bottom:44px}
+ .hero-tx p{margin-top:24px;font-size:16px}
+ .hero-tx .bts{flex-direction:column}.hero-tx .btn{width:100%}
+ .hero-vd{max-width:none}
+ .hero-vd .moldura{border-radius:160px 160px 0 0}
+ .hero-vd .selo{right:12px;bottom:22px;padding:12px 16px}
+ .hero-vd .selo b{font-size:18px}
+ .numeros{grid-template-columns:1fr 1fr}
+ .numeros div{padding:22px 0 24px}
+ .numeros div+div{padding-left:18px}
+ .numeros div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--linhac)}
+ .numeros div:nth-child(4){border-top:1px solid var(--linhac)}
+ .cab .lado{grid-column:1 / -1;font-size:15.5px}
+ .linhas{gap:26px 12px}
+ .linhas .nm{min-height:0}.linhas .nm b{font-size:20px}
+ .linhas .nm i{width:34px;height:34px}
+ .linhas .ds{font-size:13px}
+ .grade{grid-template-columns:1fr 1fr;gap:36px 12px}
+ .pc h3{font-size:20px}
+ .pc .ds{display:none}
+ .pc .rd{flex-direction:column;align-items:stretch;gap:10px;font-size:13px}
+ .pc .rd .add{justify-content:center}
+ .pc .im .ver{display:none}
+ .filtros{gap:6px}.filtros button{height:38px;padding:0 13px;font-size:13px}
+ .videos{gap:12px}
+ .videos figcaption{flex-direction:column;gap:4px}
+ .videos figcaption b{font-size:17px}
+ .videos figcaption a{margin-top:0}
+ .reforma .btn{width:100%}
+ .info{padding:32px 22px}
+ .info .bts{flex-direction:column}
+ .mapa{min-height:320px}
+ .final{min-height:0}
+ .final .wrap{padding-top:96px;padding-bottom:96px}
+ .final .bts{flex-direction:column;align-items:stretch}
+ .rod .c,.rod .c2{grid-column:1 / -1}
+ .rod .ass{flex-direction:column}footer.rodape{padding-bottom:110px}
+ .wa{right:14px;bottom:14px;height:54px;width:54px;padding:0;justify-content:center}
+ .wa .txt{display:none}
+ .esc{left:0;right:0;top:auto;bottom:0;width:100%;transform:translateY(100%);grid-template-columns:1fr;max-height:92vh}
+ .esc.on{transform:none}
+ .esc .fi img{aspect-ratio:16/11}
+ .esc .cx{padding:24px 20px 22px;gap:14px}
+ .esc h3{font-size:30px}
+ .carfix{left:14px;right:14px;bottom:14px;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header>
+ <div class="wrap top">
+  <a href="#" class="logo" aria-label="Casa do Estofado, início"><img src="img/logo.png" alt="Casa do Estofado, fabricação própria" width="620" height="233"></a>
+  <nav aria-label="Seções"><a href="#linhas">Linhas</a><a href="#catalogo">Modelos</a><a href="#showroom">Showroom</a><a href="#reforma">Reforma</a><a href="#visita">Visite</a></nav>
+  <button type="button" class="car-bt" data-abre-carrinho aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="tx">Carrinho</span><span class="n" data-n>0</span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Casa do Estofado">
+ <div class="wrap">
+  <div class="hero-g">
+   <div class="hero-tx">
+    <span class="tag">Estofados sob medida · Porto Velho, RO</span>
+    <h1><span class="ln"><span>Design e conforto</span></span><span class="ln"><span><em>feitos sob medida.</em></span></span></h1>
+    <p>Sofás, poltronas e recamiers de fabricação própria, com showroom aberto no Centro de Porto Velho, na Av. Carlos Gomes.</p>
+    <div class="bts">
+     <a class="btn btn-md" href="#catalogo">Ver os modelos</a>
+     <a class="btn btn-cl" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Pedir um orçamento</a>
+    </div>
+   </div>
+   <div class="hero-vd">
+    <div class="moldura"><video src="video/sofa-off-white-showroom.mp4" poster="video/sofa-off-white-showroom-capa.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sofá off-white no showroom da Casa do Estofado"></video></div>
+    <div class="selo"><b>Fabricação própria</b><span>Showroom na Av. Carlos Gomes, 1450</span></div>
+   </div>
+  </div>
+  <div class="numeros">
+   <div><b data-conta="4.6" data-dec="1">4,6</b><span class="lb">nota no Google</span></div>
+   <div><b data-conta="63">63</b><span class="lb">avaliações no Google</span></div>
+   <div><b><span data-conta="13">13</span> mil</b><span class="lb">seguidores no Instagram</span></div>
+   <div><b>Seg a sáb</b><span class="lb">showroom aberto</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="linhas">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="tag">As linhas da casa</span>
+   <h2>Do sofá da sala ao <em>cantinho de leitura.</em></h2>
+   <p class="lado">Toque numa linha para ver os modelos dela aqui embaixo, com foto real do showroom.</p>
+  </div>
+  <div class="linhas">
+   <a class="rv" data-linha="Sofás" href="#catalogo"><div class="ft" data-qt="4"><img loading="lazy" src="img/sofa-terracota.jpg" alt="Sofá terracota em veludo no showroom da Casa do Estofado" width="960" height="1200"></div><div class="nm"><b>Sofás</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Veludo, linho e tons neutros</span></a>
+   <a class="rv" data-linha="Poltronas e cadeiras" href="#catalogo"><div class="ft" data-qt="4"><img loading="lazy" src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas" width="960" height="1200"></div><div class="nm"><b>Poltronas e cadeiras</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Para receber e descansar</span></a>
+   <a class="rv" data-linha="Recamier e balanço" href="#catalogo"><div class="ft" data-qt="2"><img loading="lazy" src="img/balanco-corda.jpg" alt="Balanço de corda tramada com almofada" width="960" height="1200"></div><div class="nm"><b>Recamier e balanço</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Quarto, closet e varanda</span></a>
+   <a class="rv" data-linha="Mesinhas" href="#catalogo"><div class="ft" data-qt="1"><img loading="lazy" src="img/mesinhas-madeira.jpg" alt="Conjunto de mesinhas amadeiradas de alturas diferentes" width="960" height="1200"></div><div class="nm"><b>Mesinhas</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">O detalhe que completa a sala</span></a>
+  </div>
+ </div>
+</section>
+
+<section id="catalogo">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="tag">Modelos no showroom</span>
+   <h2>Escolha o modelo, <em>a loja faz o orçamento.</em></h2>
+   <p class="lado">Adicione ao carrinho os modelos que chamaram sua atenção e mande tudo de uma vez pelo WhatsApp.</p>
+   <div class="filtros" id="fl" role="group" aria-label="Filtrar modelos">
+    <button type="button" data-filtro="Todas" aria-pressed="true">Todos<sup>11</sup></button>
+    <button type="button" data-filtro="Sofás" aria-pressed="false">Sofás<sup>4</sup></button>
+    <button type="button" data-filtro="Poltronas e cadeiras" aria-pressed="false">Poltronas e cadeiras<sup>4</sup></button>
+    <button type="button" data-filtro="Recamier e balanço" aria-pressed="false">Recamier e balanço<sup>2</sup></button>
+    <button type="button" data-filtro="Mesinhas" aria-pressed="false">Mesinhas<sup>1</sup></button>
+   </div>
+  </div>
+  <div class="grade" id="grid" aria-live="polite">
+   <article class="pc" data-id="sofa-terracota" data-linha="Sofás" data-nome="Sofá terracota em veludo" data-ds="Tom terracota marcante, tecido Veludo Lucenna e design moderno." data-foto="img/sofa-terracota.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá terracota em veludo"><img loading="lazy" src="img/sofa-terracota.jpg" alt="Sofá terracota em veludo com almofadas" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá terracota em veludo</h3><p class="ds">Tom terracota marcante, tecido Veludo Lucenna e design moderno.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="sofa-cinza" data-linha="Sofás" data-nome="Sofá cinza claro com pés de madeira" data-ds="Design contemporâneo, tecido cinza claro e pés de madeira." data-foto="img/sofa-cinza.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá cinza claro com pés de madeira"><img loading="lazy" src="img/sofa-cinza.jpg" alt="Sofá cinza claro com almofadas estampadas e pés de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá cinza claro com pés de madeira</h3><p class="ds">Design contemporâneo, tecido cinza claro e pés de madeira.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="sofa-off-white" data-linha="Sofás" data-nome="Sofá off-white" data-ds="Design moderno e estofamento em tom off-white." data-foto="img/sofa-off-white.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá off-white"><img loading="lazy" src="img/sofa-off-white.jpg" alt="Sofá off-white com encosto capitonê e almofadas rosa" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá off-white</h3><p class="ds">Design moderno e estofamento em tom off-white.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="sofas-fixos-marrom" data-linha="Sofás" data-nome="Sofás fixos marrom" data-ds="Conjunto de sofás fixos na cor marrom." data-foto="img/sofa-marrom.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofás fixos marrom"><img loading="lazy" src="img/sofa-marrom.jpg" alt="Sofá fixo marrom diante da parede verde do showroom" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofás fixos marrom</h3><p class="ds">Conjunto de sofás fixos na cor marrom.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="poltronas-azul-petroleo" data-linha="Poltronas e cadeiras" data-nome="Poltronas azul-petróleo" data-ds="Par de poltronas de design orgânico e formato arredondado." data-foto="img/poltronas-azul-petroleo.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltronas azul-petróleo"><img loading="lazy" src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas sobre tapete" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltronas azul-petróleo</h3><p class="ds">Par de poltronas de design orgânico e formato arredondado.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="poltronas-off-white" data-linha="Poltronas e cadeiras" data-nome="Poltronas off-white" data-ds="Conforto e acabamento elegante para relaxar ou receber visitas." data-foto="img/poltronas-off-white.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltronas off-white"><img loading="lazy" src="img/poltronas-off-white.jpg" alt="Duas poltronas off-white com pés de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltronas off-white</h3><p class="ds">Conforto e acabamento elegante para relaxar ou receber visitas.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="poltrona-reclinavel" data-linha="Poltronas e cadeiras" data-nome="Poltrona reclinável cinza" data-ds="Para montar um cantinho de descanso, em tecido cinza claro." data-foto="img/poltrona-reclinavel.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltrona reclinável cinza"><img loading="lazy" src="img/poltrona-reclinavel.jpg" alt="Poltrona reclinável cinza ao lado de mesinha redonda" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltrona reclinável cinza</h3><p class="ds">Para montar um cantinho de descanso, em tecido cinza claro.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="cadeiras-verde-oliva" data-linha="Poltronas e cadeiras" data-nome="Cadeiras estofadas verde-oliva" data-ds="Par de cadeiras com estofado confortável e acabamento em madeira." data-foto="img/cadeiras-verdes.jpg"><button type="button" class="im" data-abre aria-label="Ver Cadeiras estofadas verde-oliva"><img loading="lazy" src="img/cadeiras-verdes.jpg" alt="Par de cadeiras estofadas verde-oliva com estrutura de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Cadeiras estofadas verde-oliva</h3><p class="ds">Par de cadeiras com estofado confortável e acabamento em madeira.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="recamier-bege" data-linha="Recamier e balanço" data-nome="Recamier bege" data-ds="Linhas retas, tecido bege e almofada cilíndrica. Para quarto, closet, sala ou leitura." data-foto="img/recamier-bege.jpg"><button type="button" class="im" data-abre aria-label="Ver Recamier bege"><img loading="lazy" src="img/recamier-bege.jpg" alt="Recamier bege com almofada cilíndrica e base de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Recamier e balanço</span><h3>Recamier bege</h3><p class="ds">Linhas retas, tecido bege e almofada cilíndrica.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="balanco-corda" data-linha="Recamier e balanço" data-nome="Balanço de corda tramada" data-ds="Estrutura resistente, acabamento em corda tramada e design leve." data-foto="img/balanco-corda.jpg"><button type="button" class="im" data-abre aria-label="Ver Balanço de corda tramada"><img loading="lazy" src="img/balanco-corda.jpg" alt="Balanço suspenso de corda tramada com almofada clara" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Recamier e balanço</span><h3>Balanço de corda tramada</h3><p class="ds">Estrutura resistente, acabamento em corda tramada e design leve.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+   <article class="pc" data-id="mesinhas-madeira" data-linha="Mesinhas" data-nome="Conjunto de mesinhas" data-ds="Acabamento amadeirado, formas arredondadas e alturas diferentes." data-foto="img/mesinhas-madeira.jpg"><button type="button" class="im" data-abre aria-label="Ver Conjunto de mesinhas"><img loading="lazy" src="img/mesinhas-madeira.jpg" alt="Três mesinhas redondas amadeiradas de alturas diferentes" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Mesinhas</span><h3>Conjunto de mesinhas</h3><p class="ds">Acabamento amadeirado, formas arredondadas e alturas diferentes.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="showroom">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="tag">O showroom em movimento</span>
+   <h2>Veja de perto <em>antes de escolher.</em></h2>
+   <p class="lado">Cada modelo filmado no showroom da Av. Carlos Gomes, do jeito que você encontra quando chega lá.</p>
+  </div>
+  <div class="videos">
+   <figure class="rv"><div class="ft"><video src="video/sofa-terracota.mp4" poster="video/sofa-terracota-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá terracota em veludo"></video></div><figcaption><b>Sofá terracota</b><a href="https://www.instagram.com/reel/DhF6w_8yMv7/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
+   <figure class="rv"><div class="ft"><video src="video/poltrona-reclinavel.mp4" poster="video/poltrona-reclinavel-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da poltrona reclinável cinza"></video></div><figcaption><b>Poltrona reclinável</b><a href="https://www.instagram.com/reel/DfscJDVFIMX/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
+   <figure class="rv"><div class="ft"><video src="video/recamier-bege.mp4" poster="video/recamier-bege-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do recamier bege"></video></div><figcaption><b>Recamier bege</b><a href="https://www.instagram.com/reel/DhQN8yfqZZh/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
+   <figure class="rv"><div class="ft"><video src="video/poltronas-off-white.mp4" poster="video/poltronas-off-white-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo das poltronas off-white"></video></div><figcaption><b>Poltronas off-white</b><a href="https://www.instagram.com/reel/DhAxMjxOZVm/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="reforma">
+ <div class="wrap reforma">
+  <div class="tx rv">
+   <span class="tag">Reforma de estofados</span>
+   <h2>O sofá de sempre, <em>de cara nova.</em></h2>
+   <p>Além de fabricar, a Casa do Estofado reforma o estofado que você já tem em casa. Mande uma foto dele pelo WhatsApp e receba o orçamento da reforma.</p>
+   <a class="btn btn-es" data-reforma href="https://wa.me/5569984661450" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Orçar a reforma do meu sofá</a>
+  </div>
+  <blockquote class="rv">
+   <p>"Meu sofá reformado ficou perfeito e a entrega foi antes do prazo previsto."</p>
+   <footer class="tag">Avaliação no Google</footer>
+  </blockquote>
+ </div>
+</section>
+
+<section id="diferenciais">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="tag">Quem já comprou conta</span>
+   <h2>O que os clientes <em>mais elogiam.</em></h2>
+   <p class="lado">Três coisas que aparecem nas avaliações da loja no Google, nota 4,6 em 63 avaliações.</p>
+  </div>
+  <div class="difs">
+   <article class="rv"><span class="tag">Prazo</span><h3>Entrega antes do combinado</h3><q>a entrega foi antes do prazo previsto</q><p>Quem avaliou conta que o estofado chegou antes da data combinada.</p></article>
+   <article class="rv"><span class="tag">Mão de obra</span><h3>Capricho nas reformas</h3><q>excelente mão de obra em reformas</q><p>Fabricação própria também na hora de reformar o que você já tem.</p></article>
+   <article class="rv"><span class="tag">Preço</span><h3>Preço bom, peça boa</h3><q>Ótimos preços e ótima mercadoria</q><p>Valor justo por peças bem acabadas, do jeito que aparecem no showroom.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="visita">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="tag">Showroom</span>
+   <h2>Sente, teste e <em>escolha com calma.</em></h2>
+   <p class="lado">O showroom fica na Av. Carlos Gomes, no Centro. Venha conhecer os modelos ao vivo.</p>
+  </div>
+  <div class="visita-g rv">
+   <div class="info">
+    <div class="rw"><span class="tag">Endereço</span><p>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO<br>76801-109</p></div>
+    <div class="rw"><span class="tag">Horário</span>
+     <dl class="hr"><dt>Segunda a sexta</dt><dd>8h às 18h</dd><dt>Sábado</dt><dd>8h às 15h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
+     <p class="aviso">No domingo o showroom descansa. Pelo WhatsApp dá para adiantar o orçamento a qualquer hora.</p>
+    </div>
+    <div class="bts">
+     <a class="btn btn-md" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20do%20Estofado%2C%20Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO" target="_blank" rel="noopener">Como chegar</a>
+     <a class="btn btn-cl" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Falar com a loja</a>
+    </div>
+   </div>
+   <div class="mapa"><iframe loading="lazy" title="Mapa da Casa do Estofado, Av. Carlos Gomes, 1450, Porto Velho" src="https://www.google.com/maps?q=Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO%2C%2076801-109&amp;output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="fundo" aria-hidden="true"></div>
+ <div class="wrap">
+  <span class="tag">Casa do Estofado · Porto Velho</span>
+  <h2>A sala que você imagina, <em>na medida certa.</em></h2>
+  <div class="bts">
+   <a class="btn btn-md" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento no WhatsApp</a>
+   <a class="btn btn-cl" href="https://www.instagram.com/casadoestofadopvh/" target="_blank" rel="noopener">Ver o Instagram</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="rodape">
+ <div class="wrap rod">
+  <a href="#" class="logo" aria-label="Casa do Estofado, voltar ao início"><img src="img/logo.png" alt="Casa do Estofado, fabricação própria" width="620" height="233"></a>
+  <div class="c"><span class="tag">Showroom</span>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO</div>
+  <div class="c"><span class="tag">Horário</span>Seg a sex, 8h às 18h<br>Sábado, 8h às 15h</div>
+  <div class="c c2"><span class="tag">Contato</span><div class="redes"><a data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="WhatsApp da Casa do Estofado"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.instagram.com/casadoestofadopvh/" target="_blank" rel="noopener" aria-label="Instagram da Casa do Estofado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div></div>
+  <div class="ass"><span>© Casa do Estofado · Estofados sob medida e reforma</span><span>Fabricação própria em Porto Velho, RO</span></div>
+ </div>
+</footer>
+
+<a class="wa" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="Chamar a Casa do Estofado no WhatsApp"><span class="bola"><svg viewBox="0 0 24 24" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span class="txt">Orçamento</span></a>
+
+<button type="button" class="carfix" data-abre-carrinho><span>Ver carrinho e pedir orçamento</span><span class="n" data-n-txt>0 modelos</span></button>
+
+<div class="veu" id="veu"></div>
+
+<div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
+ <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+ <div class="fi"><img id="esc-img" src="img/sofa-terracota.jpg" alt="" width="960" height="1200"></div>
+ <form class="cx" id="esc-form">
+  <span class="ct tag" id="esc-cat"></span>
+  <h3 id="esc-nome"></h3>
+  <p class="ds" id="esc-ds"></p>
+  <p class="pr">Consulte o preço</p>
+  <div class="campo"><label class="tag" for="esc-q">Quantidade</label>
+   <div class="qtd"><button type="button" data-q="-1" aria-label="Diminuir">−</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Aumentar">+</button></div>
+  </div>
+  <p class="obs">Medidas, tecido e cor você combina com a loja no orçamento.</p>
+  <div class="acs"><button type="submit" class="btn btn-es">Adicionar ao carrinho</button></div>
+ </form>
+</div>
+
+<aside class="car" id="car" aria-label="Carrinho" aria-hidden="true">
+ <div class="cab-c"><b>Seu carrinho</b><button type="button" class="fecha" data-fecha aria-label="Fechar carrinho"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+ <ul id="car-lista"></ul>
+ <div class="pe">
+  <div class="tt"><span id="car-qt">0 modelos</span><span>Valores no orçamento</span></div>
+  <a class="btn btn-md" id="car-env" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento destes modelos</a>
+  <small>A lista inteira vai numa mensagem só para o WhatsApp da loja.</small>
+ </div>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+ var WHATSAPP='5569984661450';
+ var wa=function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
+ document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá, Casa do Estofado! Estava olhando os modelos do showroom no site e queria conversar sobre um estofado.')});
+ document.querySelectorAll('[data-reforma]').forEach(function(a){a.href=wa('Olá, Casa do Estofado! Quero orçar a reforma de um estofado. Posso mandar as fotos dele por aqui?')});
+ var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function esc(s){return (s||'').toString().replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+ // filtros: a linha abre a coleção no próprio catálogo
+ var grid=document.getElementById('grid'),fl=document.getElementById('fl');
+ function filtrar(l){
+  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filtro===l?'true':'false')});
+  var vis=[];
+  grid.querySelectorAll('.pc').forEach(function(el){var ok=l==='Todas'||el.dataset.linha===l;el.hidden=!ok;if(ok)vis.push(el)});
+  if(!reduz&&vis[0].animate)vis.forEach(function(el,i){el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*50,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
+  if(window.ScrollTrigger)ScrollTrigger.refresh();
+ }
+ fl.addEventListener('click',function(e){var b=e.target.closest('[data-filtro]');if(b)filtrar(b.dataset.filtro)});
+ document.querySelectorAll('a[data-linha]').forEach(function(a){
+  a.addEventListener('click',function(ev){
+   ev.preventDefault();filtrar(a.dataset.linha);
+   var y=document.getElementById('catalogo').getBoundingClientRect().top+scrollY-70;
+   scrollTo({top:y,behavior:reduz?'auto':'smooth'});
+   history.replaceState(null,'','#catalogo');
+  });
+ });
+
+ // carrinho guardado no aparelho
+ var CHAVE='casa-do-estofado-carrinho',carrinho=[];
+ try{carrinho=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){carrinho=[]}
+ var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),carEl=document.getElementById('car'),escQ=document.getElementById('esc-q'),atual=null,ultimo=null;
+ function abre(el){ultimo=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('.fecha');if(f)setTimeout(function(){f.focus()},60)}
+ function fecha(){[escEl,carEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimo&&ultimo.focus)ultimo.focus()}
+ veu.onclick=fecha;
+ document.querySelectorAll('[data-fecha]').forEach(function(b){b.onclick=fecha});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+ function total(){return carrinho.reduce(function(s,i){return s+i.qtd},0)}
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenha()}
+
+ grid.addEventListener('click',function(e){
+  var b=e.target.closest('[data-abre]');if(!b)return;
+  var p=b.closest('.pc');atual=p.dataset;
+  var im=document.getElementById('esc-img');im.src=atual.foto;im.alt=atual.nome;
+  document.getElementById('esc-cat').textContent=atual.linha;
+  document.getElementById('esc-nome').textContent=atual.nome;
+  document.getElementById('esc-ds').textContent=atual.ds;
+  escQ.textContent='1';
+  abre(escEl);
+ });
+ escEl.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){escQ.textContent=Math.max(1,Math.min(20,parseInt(escQ.textContent,10)+parseInt(b.dataset.q,10)))}});
+ document.getElementById('esc-form').onsubmit=function(e){
+  e.preventDefault();
+  var q=parseInt(escQ.textContent,10)||1,p=atual;
+  var ja=carrinho.filter(function(i){return i.id===p.id})[0];
+  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,qtd:q,foto:p.foto});
+  salvar();fecha();
+  var bt=grid.querySelector('.pc[data-id="'+p.id+'"] .add');
+  if(bt){var h=bt.innerHTML;bt.classList.add('ok');bt.textContent='No carrinho';setTimeout(function(){bt.classList.remove('ok');bt.innerHTML=h},1800)}
+  document.querySelectorAll('.carfix,.car-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
+ };
+ document.querySelectorAll('[data-abre-carrinho]').forEach(function(b){b.onclick=function(){abre(carEl)}});
+
+ function mensagem(){
+  var l=['Olá, Casa do Estofado! Separei estes modelos no site e gostaria de um orçamento:',''];
+  carrinho.forEach(function(i,k){l.push((k+1)+'. '+i.nome+' (quantidade: '+i.qtd+')')});
+  l.push('','Podem me passar valores, opções de tecido e prazo de entrega?');
+  return l.join('\n');
+ }
+ function desenha(){
+  var n=total(),txt=n+(n===1?' modelo':' modelos');
+  document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
+  document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
+  document.body.classList.toggle('tem',n>0);
+  var ul=document.getElementById('car-lista');
+  if(!carrinho.length)ul.innerHTML='<li class="nada">Nenhum modelo separado por enquanto. Toque em Adicionar nos estofados que combinam com a sua casa.</li>';
+  else ul.innerHTML=carrinho.map(function(i,k){
+   return '<li><img src="'+esc(i.foto)+'" alt="'+esc(i.nome)+'"><div><h4>'+esc(i.nome)+'</h4><p>Consulte o preço</p><div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Diminuir">−</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Aumentar">+</button></div></div><button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>';
+  }).join('');
+  document.getElementById('car-qt').textContent=txt;
+  var env=document.getElementById('car-env');
+  env.href=carrinho.length?wa(mensagem()):'#';
+  env.style.opacity=carrinho.length?'':'.45';env.style.pointerEvents=carrinho.length?'':'none';
+ }
+ document.getElementById('car-lista').addEventListener('click',function(e){
+  var m=e.target.closest('[data-mexe]'),t=e.target.closest('[data-tira]');
+  if(m){var i=carrinho[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)carrinho.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
+  if(t){carrinho.splice(+t.dataset.tira,1);salvar()}
+ });
+ desenha();
+
+ // vídeos: tocam só quando aparecem na tela
+ var vids=document.querySelectorAll('video');
+ if(reduz)vids.forEach(function(v){v.removeAttribute('autoplay');v.pause()});
+ else if('IntersectionObserver' in window){
+  var vo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){})}})},{threshold:.15});
+  vids.forEach(function(v){vo.observe(v)});
+ }
+
+ // movimento: GSAP só acrescenta, o conteúdo já está visível sem ele
+ if(reduz||!window.gsap)return;
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from('.hero h1 .ln>span',{yPercent:105,duration:1.15,ease:'power4.out',stagger:.12});
+ gsap.from('.hero .tag,.hero-tx p,.hero-tx .bts',{opacity:0,y:18,duration:.9,ease:'power2.out',delay:.4,stagger:.1});
+ gsap.from('.hero-vd .moldura',{clipPath:'inset(100% 0 0 0)',duration:1.4,ease:'expo.inOut',delay:.2});
+ gsap.from('.hero-vd .selo',{opacity:0,x:-20,duration:.9,delay:1.1,ease:'power2.out'});
+ gsap.to('.hero-vd video',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.utils.toArray('.rv').forEach(function(el){
+  gsap.from(el,{opacity:0,y:34,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+ });
+ gsap.to('.final .fundo',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.final',start:'top bottom',end:'bottom top',scrub:true}});
+ document.querySelectorAll('[data-conta]').forEach(function(el){
+  var alvo=parseFloat(el.dataset.conta),dec=+(el.dataset.dec||0),o={v:0};
+  gsap.to(o,{v:alvo,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 95%',once:true},onUpdate:function(){el.textContent=o.v.toFixed(dec).replace('.',',')}});
+ });
+})();
+</script>
+</body></html>
