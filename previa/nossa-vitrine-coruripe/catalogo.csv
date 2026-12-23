@@ -1,10 +1,10 @@
 nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
-Vestido Marina,Vestidos,Moda feminina|Moda infantil,Vestido vermelho com laço e detalhes vazados.,,4 ao 14,img/vestido-marina.jpg,https://www.instagram.com/p/DhRLeM5AHdd/,disponivel
-Vestido natalino,Vestidos,Moda feminina|Moda infantil,Vestido vermelho para as festas de fim de ano.,,,img/vestido-natal.jpg,https://www.instagram.com/p/DhSzQqkPvCv/,disponivel
-Vestidos com babado,Vestidos,Moda feminina|Moda infantil,Off-white ou vermelho com babados.,,,img/vestidos-fim-de-ano.jpg,https://www.instagram.com/p/DhLDip7PWOk/,disponivel
-Conjuntinho menina,Conjuntos,Moda feminina|Moda infantil,Blusa estampada com short de linho.,,,img/conjunto-menina.jpg,https://www.instagram.com/p/DhJVe0gv2Dj/,disponivel
-Bermuda de sarja adulto,Bermudas,Moda masculina,"Bordô, bege ou preta.",,,img/bermuda-sarja.jpg,https://www.instagram.com/p/Dg_N4fgAJ8Y/,disponivel
-Conjuntinhos menino,Conjuntos,Moda masculina|Moda infantil,Camisa polo com bermuda em várias cores.,,,img/conjuntos-menino.jpg,https://www.instagram.com/p/DhOtRbbgXE5/,disponivel
-Polos infantis,Polos,Moda masculina|Moda infantil,"Branca, vermelha ou verde.",,,img/polos-tres-cores.jpg,https://www.instagram.com/p/DhBvLGxAI_w/,disponivel
-Bermudas infantis,Bermudas,Moda masculina|Moda infantil,Jeans e sarja em quatro cores.,,,img/bermudas-infantis.jpg,https://www.instagram.com/p/DhDf2NTHhq-/,disponivel
-Polo e short infantil,Conjuntos,Moda masculina|Moda infantil,"Polo verde, vermelha ou branca com short branco ou bege.",,,img/conjunto-polo-short.jpg,https://www.instagram.com/p/DhIldyZP_VC/,disponivel
+Vestido Marina,Vestidos,Infantil,Vestido vermelho com laço e detalhes vazados.,,4 ao 14,img/vestido-marina.jpg,https://www.instagram.com/p/DhRLeM5AHdd/,disponivel
+Vestido natalino,Vestidos,Infantil,Vestido vermelho para as festas de fim de ano.,,,img/vestido-natal.jpg,https://www.instagram.com/p/DhSzQqkPvCv/,disponivel
+Vestidos com babado,Vestidos,Infantil,Off-white ou vermelho com babados.,,,img/vestidos-fim-de-ano.jpg,https://www.instagram.com/p/DhLDip7PWOk/,disponivel
+Conjuntinho menina,Conjuntos,Infantil,Blusa estampada com short de linho.,,,img/conjunto-menina.jpg,https://www.instagram.com/p/DhJVe0gv2Dj/,disponivel
+Bermuda de sarja adulto,Bermudas,Masculino,"Bordô, bege ou preta.",,,img/bermuda-sarja.jpg,https://www.instagram.com/p/Dg_N4fgAJ8Y/,disponivel
+Conjuntinhos menino,Conjuntos,Infantil,Camisa polo com bermuda em várias cores.,,,img/conjuntos-menino.jpg,https://www.instagram.com/p/DhOtRbbgXE5/,disponivel
+Polos infantis,Polos,Infantil,"Branca, vermelha ou verde.",,,img/polos-tres-cores.jpg,https://www.instagram.com/p/DhBvLGxAI_w/,disponivel
+Bermudas infantis,Bermudas,Infantil,Jeans e sarja em quatro cores.,,,img/bermudas-infantis.jpg,https://www.instagram.com/p/DhDf2NTHhq-/,disponivel
+Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com short branco ou bege.",,,img/conjunto-polo-short.jpg,https://www.instagram.com/p/DhIldyZP_VC/,disponivel
