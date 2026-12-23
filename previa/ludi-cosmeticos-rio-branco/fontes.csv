@@ -1,0 +1,18 @@
+dado,valor,fonte,observacao
+logo,img/logo-cor.png e img/logo-branca.png,https://www.instagram.com/p/DeYOPKuz2tP/,recorte da logo do post de horário especial (12/10/2026); fundo magenta retirado; versão de cor com letras no magenta da foto de perfil; comparação em ref-sites/shots/ludi-cosmeticos-rio-branco-logo-lado.png
+favicon,img/favicon.png,https://www.instagram.com/p/DeYOPKuz2tP/,mesma logo sobre o magenta original
+paleta,magenta #BC1451 + creme + tinta,logo e fachada rosa (reels DePCfHkx0cu e DggREQhTW9E),dourado só dentro da logo
+bio,"Produtos de beleza em geral, da cliente à profissional; Desde 2014 indicando o que funciona; Entregamos em todo o Acre",https://www.instagram.com/ludicosmeticosac/,
+seguidores,29 mil,https://www.instagram.com/ludicosmeticosac/,lido em 21/12/2026
+nota e avaliações,4,4 e 61,Ficha do Google Maps (place_id ChIJa-c3OcGNf5ER7v4J9emqg6I),
+endereço,"Av. Nações Unidas, 2817 - Estação Experimental, Rio Branco - AC, 69918-172",Ficha do Google Maps,confirmado nos posts De0RoQEzmqE e DggREQhTW9E
+horário,"Segunda a sábado 8h às 18h, domingo fechado",Ficha do Google Maps,post De0RoQEzmqE também diz 8h às 18h
+whatsapp,5568999011112,Ficha do Google Maps (telefone),posts Df-4xwNTR0V e Demo1IuzGQC dizem 'Pede pelo WhatsApp (68) 99901-1112'
+elogio 1,Preço acessível e diversidade em produtos.,Avaliação no Google Maps,
+elogio 2,Loja onde você encontra tudo para sua beleza,Avaliação no Google Maps,
+fotos do catálogo,img/*.jpg (11),quadros dos reels listados no catalogo.csv,recortes sem a tarja de preço da Pink Friday
+video/fachada.mp4,fachada e Truss,https://www.instagram.com/reel/DePCfHkx0cu/,12 s sem som
+video/presente.mp4,amigo secreto,https://www.instagram.com/reel/DggREQhTW9E/,20 s sem som
+video/corredor.mp4,corredor da loja,https://www.instagram.com/reel/Dg_OEiDzyIm/,13 s sem som
+video/beauty-fair.mp4,Vizzela na Beauty Fair,https://www.instagram.com/reel/DeNhN95zb4q/,16 s sem som
+preços,nenhum,posts Df-4xwNTR0V e Demo1IuzGQC,os preços publicados eram de promoções já encerradas (Pink Friday 20 a 30/11 e Fran em outubro); por isso Consulte o preço
