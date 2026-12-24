@@ -7,13 +7,13 @@
 <meta name="theme-color" content="#1c3529">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 <style>
 :root{
  --verde:#1c3529;--verde2:#284a3a;--salvia:#5b7a69;--marfim:#f5f1e9;--areia:#ebe4d7;--tinta:#121412;--cinza:#6d726c;--amarelo:#f1cf1a;
  --linha:rgba(18,20,18,.14);--linhac:rgba(245,241,233,.22);
  --w:1320px;--pad:clamp(20px,4vw,56px);
- --serif:'Instrument Serif',Georgia,'Times New Roman',serif;--sans:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Geist Mono',ui-monospace,Consolas,monospace;
+ --serif:'DM Serif Display',Georgia,'Times New Roman',serif;--sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -23,8 +23,8 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
-.mono{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
-.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.015em}
+.mono{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
 .serif em{font-style:italic}
 
 
@@ -54,12 +54,12 @@ header{position:sticky;top:0;z-index:50;background:#34513f;border-bottom:1px sol
 .hero-meta{display:flex;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--linhac);color:#b9c6bd}
 .hero-meta .am{color:var(--amarelo)}
 .hero-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding:56px 0 60px;align-items:end}
-.hero h1{grid-column:1 / span 8;font-family:var(--serif);font-weight:400;font-size:clamp(54px,9vw,148px);line-height:.88;letter-spacing:-.03em}
+.hero h1{grid-column:1 / span 8;font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.8vw,128px);line-height:.96;letter-spacing:-.02em}
 .hero h1 em{font-style:italic;color:#e9e2cf}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln span{display:block}
 .hero-lado{grid-column:9 / span 4;padding-bottom:12px}
-.hero-lado p{font-size:17px;line-height:1.6;color:#d3dbd5;max-width:34ch;margin-bottom:28px;font-weight:300}
+.hero-lado p{font-size:17px;line-height:1.6;color:#d3dbd5;max-width:34ch;margin-bottom:28px;font-weight:400}
 .hero-lado .bts{display:flex;flex-wrap:wrap;gap:10px}
 
 .janela{border:1px solid var(--linhac);border-bottom:0;padding:14px 14px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
@@ -83,16 +83,16 @@ section{padding:clamp(84px,11vw,150px) 0}
 .cab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;align-items:end;margin-bottom:56px}
 .cab .rot{grid-column:1 / -1;display:flex;align-items:center;gap:14px;color:var(--cinza);margin-bottom:22px}
 .cab .rot:before{content:'';width:28px;height:1px;background:currentColor}
-.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.6vw,84px);line-height:.95;letter-spacing:-.025em}
+.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.2vw,78px);line-height:1;letter-spacing:-.015em}
 .cab h2 em{font-style:italic;color:var(--verde2)}
-.cab .lado{grid-column:9 / span 4;color:#4b514b;font-size:16px;font-weight:300}
+.cab .lado{grid-column:9 / span 4;color:#3a3f3a;font-size:17px;font-weight:400}
 
 /* departamentos: índice */
 .indice{border-top:1px solid var(--tinta)}
 .indice a{display:grid;grid-template-columns:80px 1fr auto 44px;align-items:center;gap:24px;padding:28px 0;border-bottom:1px solid var(--linha);transition:padding .35s cubic-bezier(.2,.7,.2,1),color .3s}
 .indice .num{color:var(--cinza)}
-.indice .nm{font-family:var(--serif);font-size:clamp(34px,4.6vw,66px);line-height:1;letter-spacing:-.02em}
-.indice .ds{color:#4b514b;font-size:15px;font-weight:300;text-align:right}
+.indice .nm{font-family:var(--serif);font-size:clamp(32px,4.2vw,60px);line-height:1.05;letter-spacing:-.01em}
+.indice .ds{color:#3a3f3a;font-size:16px;font-weight:400;text-align:right}
 .indice .seta{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .35s}
 .indice .seta svg{width:16px;height:16px}
 .indice a:hover{padding-left:14px;color:var(--verde)}
@@ -101,8 +101,8 @@ section{padding:clamp(84px,11vw,150px) 0}
 /* catálogo */
 #catalogo{background:var(--areia);border-top:1px solid var(--linha)}
 .filtros{grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:36px;padding-top:24px;border-top:1px solid var(--linha)}
-.filtros button{height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(18,20,18,.2);font-size:13.5px;color:#3b403b;transition:all .25s}
-.filtros button sup{font-family:var(--mono);font-size:10px;margin-left:6px;color:var(--cinza);vertical-align:super}
+.filtros button{height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(18,20,18,.24);font-size:14.5px;font-weight:500;color:#2a2e2a;transition:all .25s}
+.filtros button sup{font-family:var(--mono);font-size:11px;font-weight:600;margin-left:6px;color:var(--cinza);vertical-align:super}
 .filtros button:hover{border-color:var(--tinta);color:var(--tinta)}
 .filtros button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--marfim)}
 .filtros button[aria-pressed=true] sup{color:var(--amarelo)}
@@ -118,15 +118,15 @@ section{padding:clamp(84px,11vw,150px) 0}
 .pc:hover .qr{opacity:1;transform:none}
 .pc .bd{padding-top:16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .pc .ct{color:var(--cinza)}
-.pc h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.1;letter-spacing:-.01em}
-.pc .ds{font-size:14px;color:#4b514b;font-weight:300}
-.pc .tm{font-size:13px;color:#4b514b}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.12;letter-spacing:0}
+.pc .ds{font-size:15px;color:#3a3f3a;font-weight:400}
+.pc .tm{font-size:14px;color:#3a3f3a}
 .pc .rd{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linha);font-size:14px}
 .pc .rd .pr{color:#4b514b}
 .pc .im,.pc h3{cursor:pointer}
 .pc .rd a.cp{color:var(--tinta)}
-.esc .ds{font-size:14px;color:#4b514b;font-weight:300;line-height:1.5}
-.esc .ig{display:inline-block;font-size:12px;color:var(--cinza);border-bottom:1px solid currentColor;width:max-content}
+.esc .ds{font-size:15px;color:#3a3f3a;font-weight:400;line-height:1.55}
+.esc .ig{display:inline-block;font-size:13px;color:var(--cinza);border-bottom:1px solid currentColor;width:max-content}
 .esc .cp{border-bottom:1px solid currentColor}
 .pc .rd a{font-weight:500;display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid currentColor;padding-bottom:1px}
 .pc.esg .rd a{opacity:.4;pointer-events:none;border:0}
@@ -137,7 +137,7 @@ section{padding:clamp(84px,11vw,150px) 0}
 .info{grid-column:1 / span 4;background:var(--verde);color:var(--marfim);padding:36px 32px;display:flex;flex-direction:column}
 .info .rw{padding:18px 0;border-bottom:1px solid var(--linhac)}
 .info .rw:first-child{padding-top:0}
-.info .rw .mono{color:#a9bbb0;display:block;margin-bottom:8px;font-size:10.5px}
+.info .rw .mono{color:#c4d2c9;display:block;margin-bottom:8px;font-size:12px}
 .info .rw p,.info .rw a{font-size:16px;line-height:1.45}
 .info .rw a:hover{color:var(--amarelo)}
 .info .btn{margin-top:auto}
@@ -160,7 +160,7 @@ section{padding:clamp(84px,11vw,150px) 0}
 /* chamada final */
 .final{background:var(--verde);color:var(--marfim);text-align:center;padding:clamp(100px,14vw,190px) 0;position:relative;overflow:hidden}
 .final .mono{color:#a9bbb0;margin-bottom:30px;display:block}
-.final h2{font-family:var(--serif);font-weight:400;font-size:clamp(50px,8vw,124px);line-height:.92;letter-spacing:-.03em;max-width:12ch;margin:0 auto 44px}
+.final h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,108px);line-height:1;letter-spacing:-.02em;max-width:12ch;margin:0 auto 44px}
 .final h2 em{font-style:italic;color:var(--amarelo)}
 .final .bts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 .final .tel{margin-top:22px;color:#a9bbb0;font-size:14px}
@@ -169,7 +169,7 @@ footer{background:#34513f;color:#d6e0d9;padding:56px 0 40px;font-size:14px}
 .rod{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
 .rod .logo{grid-column:1 / span 3;align-self:start}.rod .logo img{height:68px}
 .rod .c{grid-column:span 3}
-.rod .c .mono{display:block;color:#eef3ef;margin-bottom:12px;font-size:11.5px;letter-spacing:.14em}
+.rod .c .mono{display:block;color:#eef3ef;margin-bottom:12px;font-size:12.5px;letter-spacing:.08em}
 .rod .c a:hover{color:var(--marfim)}
 .redes{display:flex;gap:10px}.redes a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s}.redes a:hover{background:var(--marfim);color:#34513f;border-color:var(--marfim)}.redes svg{width:21px;height:21px}.redes a{color:#fff}
 .rod .ass{grid-column:1 / -1;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;margin-top:22px;display:flex;justify-content:space-between;gap:16px;color:#a9bbb0;font-size:12.5px}
@@ -201,7 +201,7 @@ footer{background:#34513f;color:#d6e0d9;padding:56px 0 40px;font-size:14px}
 .esc .fi{background:var(--areia);min-height:100%}
 .esc .fi img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
 .esc .cx{padding:34px 32px 30px;display:flex;flex-direction:column;gap:20px}
-.esc h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1;letter-spacing:-.015em}
+.esc h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;letter-spacing:-.01em}
 .esc .pr{color:#4b514b;font-size:15px}
 .campo{display:grid;gap:8px}
 .campo label{color:var(--cinza)}
@@ -290,7 +290,7 @@ footer{padding-bottom:110px}body.tem footer{padding-bottom:120px}
  .hero{padding-top:28px}
  .hero-meta{flex-direction:column;gap:6px;padding-bottom:18px}
  .hero-top{padding:36px 0 40px}
- .hero h1{font-size:clamp(50px,15vw,64px)}
+ .hero h1{font-size:clamp(42px,12.4vw,56px)}
  .hero-lado{grid-column:1 / -1;padding-top:24px}
  .hero-lado p{font-size:16px}
  .hero-lado .bts{flex-direction:column}.hero-lado .btn{width:100%}
@@ -305,7 +305,7 @@ footer{padding-bottom:110px}body.tem footer{padding-bottom:120px}
  .indice .ds{display:none}
  .indice .seta{width:40px;height:40px}
  .grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 12px}
- .pc h3{font-size:19px}
+ .pc h3{font-size:20px}
  .pc .rd{flex-direction:column;align-items:flex-start;gap:8px;font-size:13px}
  .pc .qr{display:none}
  .filtros{gap:6px}.filtros button{height:36px;padding:0 13px;font-size:13px}
@@ -369,8 +369,8 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
   </div>
   <div class="janela">
    <figure><div class="ft"><img src="img/vestidos-fim-de-ano.jpg" alt="Vestidos com babado, off-white e vermelho, em cabides na Nossa Vitrine" fetchpriority="high"></div><figcaption><b>Vestidos com babado</b><span class="mono">01</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/polos-tres-cores.jpg" alt="Polos infantis branca, vermelha e verde"></div><figcaption><b>Polos infantis</b><span class="mono">02</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/conjunto-menina.jpg" alt="Conjuntinho de menina com blusa estampada e short de linho"></div><figcaption><b>Conjuntinho menina</b><span class="mono">03</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/vestido-vermelho-alca.jpg" alt="Vestido midi vermelho de alcinha no cabide, na Nossa Vitrine"></div><figcaption><b>Vestido vermelho</b><span class="mono">02</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/camisa-bermuda-linho.jpg" alt="Homem com camisa coral e bermuda de linho off-white"></div><figcaption><b>Camisa e linho</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
  <div class="peitoril"></div>
@@ -389,8 +389,8 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
    <p class="lado">Tudo o que a família veste, do pequeno ao adulto. Toque numa coleção para ver as peças dela.</p>
   </div>
   <div class="indice rv">
-   <a data-linha="Feminino" href="#catalogo"><span class="num mono">01</span><span class="nm">Feminino</span><span class="ds">Moda para mulher adulta</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
-   <a data-linha="Masculino" href="#catalogo"><span class="num mono">02</span><span class="nm">Masculino</span><span class="ds">Bermudas de sarja adulto</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+   <a data-linha="Feminino" href="#catalogo"><span class="num mono">01</span><span class="nm">Feminino</span><span class="ds">Vestidos para o Natal e o réveillon</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
+   <a data-linha="Masculino" href="#catalogo"><span class="num mono">02</span><span class="nm">Masculino</span><span class="ds">Camisa, bermudas de linho e sarja</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
    <a data-linha="Infantil" href="#catalogo"><span class="num mono">03</span><span class="nm">Infantil</span><span class="ds">Vestidos, conjuntinhos, polos e bermudas</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
    <a data-linha="Acessórios" href="#catalogo"><span class="num mono">04</span><span class="nm">Acessórios</span><span class="ds">Para completar o look</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
   </div>
@@ -496,6 +496,9 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
  // Departamentos: cada peça entra em um só (coluna linha)
  var LINHAS = ['Todas','Feminino','Masculino','Infantil','Acessórios'];
  var CATALOGO_RESERVA = `nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Vestido vermelho de alça,Vestidos,Feminino,"Vestido midi vermelho de alcinha, escolhido para o Natal.",,,img/vestido-vermelho-alca.jpg,https://www.instagram.com/p/DgnLrFrvEBY/,disponivel
+Vestido longo em laise,Vestidos,Feminino,"Branco, com alças de amarrar. Para confraternização e réveillon.",,,img/vestido-branco-laise.jpg,https://www.instagram.com/p/DgnLrFrvEBY/,disponivel
+Camisa e bermuda de linho,Conjuntos,Masculino,Camisa com bermuda em linho para o calor.,,,img/camisa-bermuda-linho.jpg,https://www.instagram.com/p/DhTEQaaPZqr/,disponivel
 Vestido Marina,Vestidos,Infantil,Vestido vermelho com laço e detalhes vazados.,,4 ao 14,img/vestido-marina.jpg,https://www.instagram.com/p/DhRLeM5AHdd/,disponivel
 Vestido natalino,Vestidos,Infantil,Vestido vermelho para as festas de fim de ano.,,,img/vestido-natal.jpg,https://www.instagram.com/p/DhSzQqkPvCv/,disponivel
 Vestidos com babado,Vestidos,Infantil,Off-white ou vermelho com babados.,,,img/vestidos-fim-de-ano.jpg,https://www.instagram.com/p/DhLDip7PWOk/,disponivel
@@ -504,7 +507,8 @@ Bermuda de sarja adulto,Bermudas,Masculino,"Bordô, bege ou preta.",,,img/bermud
 Conjuntinhos menino,Conjuntos,Infantil,Camisa polo com bermuda em várias cores.,,,img/conjuntos-menino.jpg,https://www.instagram.com/p/DhOtRbbgXE5/,disponivel
 Polos infantis,Polos,Infantil,"Branca, vermelha ou verde.",,,img/polos-tres-cores.jpg,https://www.instagram.com/p/DhBvLGxAI_w/,disponivel
 Bermudas infantis,Bermudas,Infantil,Jeans e sarja em quatro cores.,,,img/bermudas-infantis.jpg,https://www.instagram.com/p/DhDf2NTHhq-/,disponivel
-Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com short branco ou bege.",,,img/conjunto-polo-short.jpg,https://www.instagram.com/p/DhIldyZP_VC/,disponivel`;
+Polo e short infantil,Conjuntos,Infantil,"Polo verde, vermelha ou branca com short branco ou bege.",,,img/conjunto-polo-short.jpg,https://www.instagram.com/p/DhIldyZP_VC/,disponivel
+Conjuntinhos de bebê,Conjuntos,Infantil,Canelados com cordão em várias cores.,,,img/conjuntos-bebe.jpg,https://www.instagram.com/p/DhTvjskgK6r/,disponivel`;
 
  var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
  var waPreco = function(n){return wa('Olá! Vi a peça '+n+' no site da Nossa Vitrine. Qual o preço e quais tamanhos vocês têm?')};
