@@ -1,21 +1,21 @@
-nome,linha,preco,foto,fonte,ref,descricao
-Anel de corações cravejado,Anéis,,img/anel-coracoes.jpg,https://www.instagram.com/reel/DhS6U5zKdYr/,2.1ESP,"Corações cravejados de zircônias, com aro trabalhado."
-Anel com moissanite,Anéis,,img/anel-moissanite.jpg,https://www.instagram.com/reel/DhDKlESP3bW/,,"Moissanite de brilho intenso em ouro 18k."
-Anel solitário de moissanite,Anéis,,img/solitario-moissanite.jpg,https://www.instagram.com/p/DhGAl0bESRb/,1.6ESP,Um ponto de brilho só para o dedo.
-Anel com pedra azul,Anéis,,img/anel-pedra-azul.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,1.7ESP,Pedra azul retangular entre zircônias.
-Anel com inicial,Anéis,,img/anel-letra.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,1.5C,A letra em destaque no ouro.
-Anéis com zircônias coloridas,Anéis,,img/aneis-coloridos.jpg,https://www.instagram.com/p/DgxN3e5lopD/,,Um ponto de cor para o look do dia.
-Corrente cadeado,Correntes,,img/corrente-cadeado.jpg,https://www.instagram.com/p/Dg2Lhx8FgxT/,,Elos geométricos que valorizam o desenho da corrente.
-Corrente elo português,Correntes,,img/elo-portugues.jpg,https://www.instagram.com/p/Dg-A3aVEdL8/,,Argolas redondas alternadas na vertical e na horizontal.
-Corrente veneziana,Correntes,,img/corrente-veneziana.jpg,https://www.instagram.com/p/DhNrPQvHH8j/,,Elos quadradinhos e compactos; recebe pingentes.
-Mix de correntes,Correntes,,img/mix-correntes.jpg,https://www.instagram.com/p/DgxN3e5lopD/,,Correntes finas para usar juntas.
-Ponto de luz de moissanite,Correntes|Brincos e pingentes,,img/ponto-de-luz.jpg,https://www.instagram.com/p/DhGAl0bESRb/,3.2ESP,Uma moissanite sozinha no colo.
-Pingente coração com moissanite,Brincos e pingentes,,img/pingente-coracao.jpg,https://www.instagram.com/p/DhGAl0bESRb/,1.6ESP,Coração vazado com moissanite no centro.
-Brinco de moissanite,Brincos e pingentes,,img/brinco-moissanite.jpg,https://www.instagram.com/p/DhGAl0bESRb/,3.1ESP,Moissanite oval com aro de ouro.
-Argola maior,Brincos e pingentes,,img/argola-maior.jpg,https://www.instagram.com/p/DgxN3e5lopD/,,Argola grande e fina.
-Brinco de bolinha,Brincos e pingentes|Primeira joia,,img/brinco-bolinha.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,,O clássico das primeiras joias.
-Pulseira de corações,Pulseiras,,img/pulseira-coracoes.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,1.8ESP,Elos ovais com corações vazados.
-Pulseira com plaquinha,Pulseiras|Primeira joia,,img/pulseira-plaquinha.jpg,https://www.instagram.com/p/DhINJWNIJwJ/,,Pulseirinha delicada para o bebê.
-Pulseira delicada,Pulseiras,,img/pulseira-elos.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,5.7ESP,Fina para usar todo dia.
-Pulseira de bolinhas,Pulseiras,,img/pulseira-bolinhas.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,3.7PC,Bolinhas de ouro ao longo da corrente.
-Pulseira de elos ovais,Pulseiras,,img/pulseira-elos-ovais.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,3.4ESP,Elos ovais encorpados para o pulso.
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status,ref
+Anel de corações cravejado,Anel · ref. 2.1ESP,Anéis,"Corações cravejados de zircônias, com aro trabalhado.",,,img/anel-coracoes.jpg,https://www.instagram.com/reel/DhS6U5zKdYr/,disponivel,2.1ESP
+Anel com moissanite,Anel,Anéis,Moissanite de brilho intenso em ouro 18k.,,,img/anel-moissanite.jpg,https://www.instagram.com/reel/DhDKlESP3bW/,disponivel,
+Anel solitário de moissanite,Anel · ref. 1.6ESP,Anéis,Um ponto de brilho só para o dedo.,,,img/solitario-moissanite.jpg,https://www.instagram.com/p/DhGAl0bESRb/,disponivel,1.6ESP
+Anel com pedra azul,Anel · ref. 1.7ESP,Anéis,Pedra azul retangular entre zircônias.,,,img/anel-pedra-azul.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,disponivel,1.7ESP
+Anel com inicial,Anel · ref. 1.5C,Anéis,A letra em destaque no ouro.,,,img/anel-letra.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,disponivel,1.5C
+Anéis com zircônias coloridas,Anéis,Anéis,Um ponto de cor para o look do dia.,,,img/aneis-coloridos.jpg,https://www.instagram.com/p/DgxN3e5lopD/,disponivel,
+Corrente cadeado,Corrente,Correntes,Elos geométricos que valorizam o desenho da corrente.,,,img/corrente-cadeado.jpg,https://www.instagram.com/p/Dg2Lhx8FgxT/,disponivel,
+Corrente elo português,Corrente,Correntes,Argolas redondas alternadas na vertical e na horizontal.,,,img/elo-portugues.jpg,https://www.instagram.com/p/Dg-A3aVEdL8/,disponivel,
+Corrente veneziana,Corrente,Correntes,Elos quadradinhos e compactos; recebe pingentes.,,,img/corrente-veneziana.jpg,https://www.instagram.com/p/DhNrPQvHH8j/,disponivel,
+Mix de correntes,Correntes,Correntes,Correntes finas para usar juntas.,,,img/mix-correntes.jpg,https://www.instagram.com/p/DgxN3e5lopD/,disponivel,
+Ponto de luz de moissanite,Corrente com pingente · ref. 3.2ESP,Correntes|Brincos e pingentes,Uma moissanite sozinha no colo.,,,img/ponto-de-luz.jpg,https://www.instagram.com/p/DhGAl0bESRb/,disponivel,3.2ESP
+Pingente coração com moissanite,Pingente · ref. 1.6ESP,Brincos e pingentes,Coração vazado com moissanite no centro.,,,img/pingente-coracao.jpg,https://www.instagram.com/p/DhGAl0bESRb/,disponivel,1.6ESP
+Brinco de moissanite,Brinco · ref. 3.1ESP,Brincos e pingentes,Moissanite oval com aro de ouro.,,,img/brinco-moissanite.jpg,https://www.instagram.com/p/DhGAl0bESRb/,disponivel,3.1ESP
+Argola maior,Brinco,Brincos e pingentes,Argola grande e fina.,,,img/argola-maior.jpg,https://www.instagram.com/p/DgxN3e5lopD/,disponivel,
+Brinco de bolinha,Brinco,Brincos e pingentes|Primeira joia,O clássico das primeiras joias.,,,img/brinco-bolinha.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,disponivel,
+Pulseira de corações,Pulseira · ref. 1.8ESP,Pulseiras,Elos ovais com corações vazados.,,,img/pulseira-coracoes.jpg,https://www.instagram.com/p/Dg7mb3vEVvt/,disponivel,1.8ESP
+Pulseira com plaquinha,Pulseira,Pulseiras|Primeira joia,Pulseirinha delicada para o bebê.,,,img/pulseira-plaquinha.jpg,https://www.instagram.com/p/DhINJWNIJwJ/,disponivel,
+Pulseira delicada,Pulseira · ref. 5.7ESP,Pulseiras,Fina para usar todo dia.,,,img/pulseira-elos.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,disponivel,5.7ESP
+Pulseira de bolinhas,Pulseira · ref. 3.7PC,Pulseiras,Bolinhas de ouro ao longo da corrente.,,,img/pulseira-bolinhas.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,disponivel,3.7PC
+Pulseira de elos ovais,Pulseira · ref. 3.4ESP,Pulseiras,Elos ovais encorpados para o pulso.,,,img/pulseira-elos-ovais.jpg,https://www.instagram.com/p/DhAlt_rEaPi/,disponivel,3.4ESP
