@@ -805,7 +805,7 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
  var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),sacEl=document.getElementById('sac');
  var escForm=document.getElementById('esc-form'),escQ=document.getElementById('esc-q'),escTam=document.getElementById('esc-tam'),pecaAtual=null,ultimoFoco=null;
 
- function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenhaSacola()}
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenhaCarrinho()}
  function totalPecas(){return carrinho.reduce(function(s,i){return s+i.qtd},0)}
  function abre(el){ultimoFoco=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('select,input,button');if(f)setTimeout(function(){f.focus()},60)}
  function fecha(){[escEl,sacEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimoFoco)ultimoFoco.focus()}
@@ -859,7 +859,7 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
   return l.join('\n');
  }
  function totalValor(){var s=0;for(var k=0;k<carrinho.length;k++){var v=valor(carrinho[k].preco);if(v===null)return null;s+=v*carrinho[k].qtd}return carrinho.length?s:null}
- function desenhaSacola(){
+ function desenhaCarrinho(){
   var n=totalPecas(),txt=n+(n===1?' item':' itens');
   document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
   document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
@@ -882,7 +882,7 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
   if(m){var i=carrinho[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)carrinho.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
   if(t){carrinho.splice(+t.dataset.tira,1);salvar()}
  });
- desenhaSacola();
+ desenhaCarrinho();
 
  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
