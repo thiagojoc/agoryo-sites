@@ -1,334 +1,334 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Casa do Estofado · Estofados sob medida em Porto Velho, RO</title>
-<meta name="description" content="Casa do Estofado: sofás, poltronas e recamiers de fabricação própria, estofados sob medida e reforma de estofados no Centro de Porto Velho, RO. Monte seu carrinho e peça o orçamento.">
+<title>Casa do Estofado · Sofás e estofados sob medida em Porto Velho, RO</title>
+<meta name="description" content="Casa do Estofado: sofás, poltronas e recamiers de fabricação própria, sob medida, com showroom na Av. Carlos Gomes, em Porto Velho. Veja os modelos e peça o orçamento no WhatsApp.">
 <meta name="robots" content="noindex"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<meta name="theme-color" content="#0e4540">
+<meta name="theme-color" content="#0a3531">
 <link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
- --parede:#0e4540;--parede2:#0a3531;--parede3:#14554f;
- --linho:#f1ece3;--linho2:#e7e0d3;--tinta:#16211f;--cinza:#6b7471;
- --madeira:#c48a4f;--madeira2:#d79d60;
- --linha:rgba(22,33,31,.14);--linhac:rgba(241,236,227,.2);
- --w:1340px;--pad:clamp(20px,5vw,72px);
- --serif:'Spectral',Georgia,'Times New Roman',serif;--sans:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif;
+ --verde:#0e4540;--verde2:#14554f;--salvia:#4f7a73;--marfim:#f4efe6;--areia:#e9e2d5;--tinta:#16211f;--cinza:#5a6562;--amarelo:#c48a4f;
+ --linha:rgba(22,33,31,.14);--linhac:rgba(244,239,230,.22);
+ --w:1320px;--pad:clamp(20px,4vw,56px);
+ --serif:'Libre Caslon Text',Georgia,'Times New Roman',serif;--sans:'Karla',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Karla',system-ui,sans-serif;--rot:'Karla',system-ui,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-html,body{max-width:100%;overflow-x:hidden}
-body{background:var(--linho);color:var(--tinta);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+body{background:var(--marfim);color:var(--tinta);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration:none}
-img,video{display:block;max-width:100%}
+img{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
-.tag{font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
-.serif{font-family:var(--serif)}
+.mono{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+.serif em{font-style:italic}
+
+
+/* logo: recorte do convite da reinauguração (post DMxUvmkO5km), sem redesenho */
+.logo{display:inline-flex;align-items:center;line-height:0}
+.logo img{height:54px;width:auto}
 
 /* topo */
-header{position:sticky;top:0;z-index:50;background:var(--parede);border-bottom:1px solid var(--linhac)}
-.top{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
-.logo{display:inline-flex;align-items:center;line-height:0}
-.logo img{height:46px;width:auto}
-.top nav{display:flex;gap:34px}
-.top nav a{font-size:14px;color:#c9d8d4;transition:color .2s}
+header{position:sticky;top:0;z-index:50;background:#0a3531;border-bottom:1px solid rgba(255,255,255,.12)}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+.top nav{display:flex;gap:30px}
+.top nav a{font-size:14px;color:#d8e4e0;transition:color .2s}
 .top nav a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-size:14.5px;font-weight:500;letter-spacing:.005em;transition:background .25s,color .25s,border-color .25s,transform .25s;white-space:nowrap}
+.top .acoes{display:flex;justify-content:flex-end}
+.btn{max-width:100%;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.01em;transition:transform .25s ease,background .25s,color .25s,border-color .25s;white-space:nowrap}
 .btn:active{transform:scale(.98)}
+.btn-esc{background:var(--tinta);color:var(--marfim)}
+.btn-esc:hover{background:var(--verde)}
+.btn-am{background:var(--amarelo);color:var(--tinta)}
+.btn-am:hover{background:#d79d60}
+.btn-cl{border:1px solid var(--linhac);color:var(--marfim)}
+.btn-cl:hover{border-color:var(--marfim)}
 .btn svg{width:17px;height:17px;flex:none}
-.btn-md{background:var(--madeira);color:#1b1410}
-.btn-md:hover{background:var(--madeira2)}
-.btn-cl{border:1px solid rgba(241,236,227,.38);color:var(--linho)}
-.btn-cl:hover{border-color:var(--linho)}
-.btn-es{background:var(--tinta);color:var(--linho)}
-.btn-es:hover{background:var(--parede)}
-.btn-ln{border:1px solid rgba(22,33,31,.3)}
-.btn-ln:hover{border-color:var(--tinta)}
-.car-bt{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 8px 0 18px;border-radius:999px;border:1px solid rgba(241,236,227,.35);color:var(--linho);font-size:14px;transition:border-color .25s}
-.car-bt:hover{border-color:var(--linho)}
-.car-bt svg{width:18px;height:18px}
-.car-bt .n{min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--madeira);color:#1b1410;font-size:12.5px;font-weight:600;display:grid;place-items:center}
 
-/* hero */
-.hero{background:var(--parede);color:var(--linho);position:relative;overflow:hidden;padding:clamp(40px,6vw,84px) 0 0}
-.hero:before{content:'';position:absolute;inset:0;background:radial-gradient(120% 80% at 15% 10%,rgba(255,255,255,.06),transparent 60%);pointer-events:none}
-.hero-g{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px;align-items:end;position:relative}
-.hero-tx{grid-column:1 / span 7;padding-bottom:clamp(40px,6vw,90px)}
-.hero .tag{color:var(--madeira2);display:flex;align-items:center;gap:14px;margin-bottom:34px}
-.hero .tag:before{content:'';width:34px;height:1px;background:currentColor}
-.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(50px,8.6vw,150px);line-height:.9;letter-spacing:-.035em}
-.hero h1 em{font-style:italic;font-weight:300;color:var(--madeira2)}
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
-.hero h1 .ln>span{display:block}
-.hero-tx p{margin-top:34px;max-width:40ch;font-size:clamp(16px,1.3vw,18.5px);font-weight:300;color:#cfdcd8}
-.hero-tx .bts{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.hero-vd{grid-column:8 / span 5;position:relative;align-self:stretch;display:flex;align-items:flex-end}
-.hero-vd .moldura{width:100%;aspect-ratio:4/5;overflow:hidden;position:relative;border-radius:220px 220px 0 0;background:var(--parede2)}
-.hero-vd video,.hero-vd img{width:100%;height:118%;object-fit:cover;position:absolute;left:0;top:-9%}
-.hero-vd .selo{position:absolute;left:-28px;bottom:42px;background:var(--linho);color:var(--tinta);padding:16px 20px;display:grid;gap:2px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
-.hero-vd .selo b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.1}
-.hero-vd .selo span{font-size:12.5px;color:var(--cinza)}
-.numeros{position:relative;border-top:1px solid var(--linhac);display:grid;grid-template-columns:repeat(4,1fr)}
-.numeros div{padding:28px 0 32px;display:grid;gap:4px}
-.numeros div+div{border-left:1px solid var(--linhac);padding-left:28px}
-.numeros b{font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.6vw,54px);line-height:1;letter-spacing:-.02em}
-.numeros .lb{font-size:13px;color:#a9c0bb}
+/* hero: a vitrine */
+.hero{background:var(--verde);color:var(--marfim);padding:56px 0 0;position:relative;overflow:hidden}
+.hero-meta{display:flex;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--linhac);color:#b5c9c4}
+.hero-meta .am{color:var(--amarelo)}
+.hero-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding:56px 0 60px;align-items:end}
+.hero h1{grid-column:1 / span 8;font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.8vw,128px);line-height:.96;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:#e6b98a}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block}
+.hero-lado{grid-column:9 / span 4;padding-bottom:12px}
+.hero-lado p{font-size:17px;line-height:1.6;color:#d8e4e0;max-width:34ch;margin-bottom:28px;font-weight:400}
+.hero-lado .bts{display:flex;flex-wrap:wrap;gap:10px}
+
+.janela{border:1px solid var(--linhac);border-bottom:0;padding:14px 14px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.janela figure{position:relative}
+.janela .ft{aspect-ratio:4/5;overflow:hidden;background:var(--areia)}
+.janela img{width:100%;height:100%;object-fit:cover;transform:scale(1.001);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.janela figure:hover img{transform:scale(1.04)}
+.janela figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:14px 2px 16px;color:#c2d3cf}
+.janela figcaption b{font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:0;text-transform:none;color:var(--marfim)}
+.peitoril{height:12px;background:var(--verde2);border-top:1px solid var(--linhac)}
+
+/* faixa corrida */
+.faixa{background:var(--tinta);color:var(--marfim);overflow:hidden;white-space:nowrap;padding:15px 0}
+.faixa .trilho{display:inline-flex;animation:corre 38s linear infinite}
+.faixa span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+.faixa i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--amarelo)}
+@keyframes corre{to{transform:translateX(-50%)}}
 
 /* seções */
-section{padding:clamp(86px,11vw,160px) 0}
-.cab{display:grid;grid-template-columns:repeat(12,1fr);gap:0 28px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
-.cab .tag{grid-column:1 / -1;color:var(--cinza);display:flex;align-items:center;gap:14px;margin-bottom:24px}
-.cab .tag:before{content:'';width:34px;height:1px;background:var(--madeira)}
-.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.4vw,88px);line-height:.94;letter-spacing:-.03em}
-.cab h2 em{font-style:italic;color:var(--parede3)}
-.cab .lado{grid-column:9 / span 4;color:#4d5653;font-weight:300;font-size:16.5px}
+section{padding:clamp(84px,11vw,150px) 0}
+.cab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;align-items:end;margin-bottom:56px}
+.cab .rot{grid-column:1 / -1;display:flex;align-items:center;gap:14px;color:var(--cinza);margin-bottom:22px}
+.cab .rot:before{content:'';width:28px;height:1px;background:currentColor}
+.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.2vw,78px);line-height:1;letter-spacing:-.015em}
+.cab h2 em{font-style:italic;color:var(--verde2)}
+.cab .lado{grid-column:9 / span 4;color:#3a3f3a;font-size:17px;font-weight:400}
 
-/* linhas */
-.linhas{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.linhas a{display:flex;flex-direction:column;gap:16px}
-.linhas .ft{aspect-ratio:4/5;overflow:hidden;background:var(--linho2);position:relative}
-.linhas img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.linhas a:hover img{transform:scale(1.05)}
-.linhas .ft:after{content:attr(data-qt);position:absolute;right:12px;top:12px;min-width:34px;height:34px;padding:0 10px;border-radius:999px;background:rgba(241,236,227,.92);font-size:12.5px;font-weight:600;display:grid;place-items:center}
-.linhas .nm{min-height:80px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--linha)}
-.linhas .nm b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.1;letter-spacing:-.01em}
-.linhas .nm i{width:40px;height:40px;flex:none;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .35s}
-.linhas .nm i svg{width:15px;height:15px}
-.linhas a:hover .nm i{background:var(--madeira);border-color:var(--madeira);transform:rotate(-45deg)}
-.linhas .ds{font-size:14px;color:var(--cinza);margin-top:-6px}
+/* departamentos: índice */
+.indice{border-top:1px solid var(--tinta)}
+.indice a{display:grid;grid-template-columns:80px 1fr auto 44px;align-items:center;gap:24px;padding:28px 0;border-bottom:1px solid var(--linha);transition:padding .35s cubic-bezier(.2,.7,.2,1),color .3s}
+.indice .num{color:var(--cinza)}
+.indice .nm{font-family:var(--serif);font-size:clamp(32px,4.2vw,60px);line-height:1.05;letter-spacing:-.01em}
+.indice .ds{color:#3a3f3a;font-size:16px;font-weight:400;text-align:right}
+.indice .seta{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .35s}
+.indice .seta svg{width:16px;height:16px}
+.indice a:hover{padding-left:14px;color:var(--verde)}
+.indice a:hover .seta{background:var(--amarelo);border-color:var(--amarelo);transform:rotate(-45deg)}
 
 /* catálogo */
-#catalogo{background:var(--linho2);border-top:1px solid var(--linha)}
-.filtros{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;padding-top:24px;border-top:1px solid var(--linha)}
-.filtros button{height:40px;padding:0 17px;border-radius:999px;border:1px solid rgba(22,33,31,.22);font-size:13.5px;color:#39423f;transition:all .25s}
-.filtros button sup{font-size:10.5px;margin-left:6px;color:var(--cinza);vertical-align:super}
+#catalogo{background:var(--areia);border-top:1px solid var(--linha)}
+.filtros{grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:36px;padding-top:24px;border-top:1px solid var(--linha)}
+.filtros button{height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(18,20,18,.24);font-size:14.5px;font-weight:500;color:#2a2e2a;transition:all .25s}
+.filtros button sup{font-family:var(--mono);font-size:12px;font-weight:600;margin-left:6px;color:var(--cinza);vertical-align:super}
 .filtros button:hover{border-color:var(--tinta);color:var(--tinta)}
-.filtros button[aria-pressed=true]{background:var(--parede);border-color:var(--parede);color:var(--linho)}
-.filtros button[aria-pressed=true] sup{color:var(--madeira2)}
-.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 24px}
+.filtros button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--marfim)}
+.filtros button[aria-pressed=true] sup{color:var(--amarelo)}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 20px}
 .pc{display:flex;flex-direction:column}
-.pc[hidden]{display:none}
-.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#d9d1c2;cursor:pointer;width:100%}
+.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#ddd3c2}
 .pc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .pc:hover .im img{transform:scale(1.045)}
-.pc .im .ver{position:absolute;left:14px;bottom:14px;height:40px;padding:0 16px;border-radius:999px;background:rgba(241,236,227,.94);display:flex;align-items:center;font-size:13px;font-weight:500;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .35s}
-.pc:hover .im .ver{opacity:1;transform:none}
-.pc .bd{padding-top:18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.pc .ct{color:var(--cinza);font-size:11px}
-.pc h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;letter-spacing:-.015em}
-.pc .ds{font-size:14.5px;color:#4d5653;font-weight:300}
-.pc .rd{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--linha);font-size:14px}
-.pc .rd .pr{color:#4d5653}
-.add{display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 17px;border-radius:999px;background:var(--parede);color:var(--linho);font-size:13.5px;font-weight:500;transition:background .25s}
-.add:hover{background:var(--tinta)}
-.add svg{width:14px;height:14px}
-.add.ok{background:var(--madeira);color:#1b1410}
-
-/* showroom em vídeo */
-#showroom{background:var(--parede2);color:var(--linho)}
-#showroom .cab .tag{color:#a9c0bb}
-#showroom .cab h2 em{color:var(--madeira2)}
-#showroom .cab .lado{color:#c0d1cd}
-.videos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.videos figure{display:flex;flex-direction:column;gap:12px}
-.videos .ft{aspect-ratio:9/16;overflow:hidden;background:var(--parede);position:relative}
-.videos video{width:100%;height:100%;object-fit:cover}
-.videos figcaption{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#c0d1cd}
-.videos figcaption b{font-family:var(--serif);font-weight:400;font-size:20px;color:var(--linho);line-height:1.15}
-.videos figcaption a{font-size:12.5px;border-bottom:1px solid currentColor;white-space:nowrap;align-self:flex-start;margin-top:5px}
-.videos figcaption a:hover{color:var(--madeira2)}
-
-/* reforma */
-.reforma{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:center}
-.reforma .tx{grid-column:1 / span 6}
-.reforma .tx .tag{color:var(--cinza);display:flex;align-items:center;gap:14px;margin-bottom:24px}
-.reforma .tx .tag:before{content:'';width:34px;height:1px;background:var(--madeira)}
-.reforma h2{font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.2vw,84px);line-height:.94;letter-spacing:-.03em}
-.reforma h2 em{font-style:italic;color:var(--parede3)}
-.reforma .tx p{margin:28px 0 34px;max-width:44ch;color:#4d5653;font-weight:300;font-size:17px}
-.reforma blockquote{grid-column:8 / span 5;border-left:1px solid var(--madeira);padding:8px 0 8px clamp(24px,3vw,44px)}
-.reforma blockquote p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(26px,2.6vw,40px);line-height:1.2;letter-spacing:-.01em}
-.reforma blockquote footer{margin-top:20px;font-size:13px;color:var(--cinza);background:none;padding:0}
-
-/* diferenciais */
-#diferenciais{border-top:1px solid var(--linha);padding-top:clamp(70px,8vw,120px)}
-.difs{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--tinta)}
-.difs article{padding:34px 34px 10px 0;display:flex;flex-direction:column;gap:16px}
-.difs article+article{border-left:1px solid var(--linha);padding-left:34px}
-.difs .tag{color:var(--madeira);font-size:10.5px}
-.difs h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1.05;letter-spacing:-.02em}
-.difs p{color:#4d5653;font-weight:300;font-size:15.5px}
-.difs q{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--parede3);quotes:'"' '"'}
+.pc .sold{position:absolute;left:12px;top:12px;background:var(--tinta);color:var(--marfim);padding:6px 10px}
+.pc.esg .im img{opacity:.55}
+.pc .qr{position:absolute;left:12px;right:12px;bottom:12px;height:44px;border-radius:999px;background:var(--marfim);display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:500;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.pc .qr svg{width:15px;height:15px}
+.pc:hover .qr{opacity:1;transform:none}
+.pc .bd{padding-top:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc .ct{color:var(--cinza)}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.12;letter-spacing:0}
+.pc .ds{font-size:15px;color:#3a3f3a;font-weight:400}
+.pc .tm{font-size:14px;color:#3a3f3a}
+.pc .rd{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linha);font-size:14px}
+.pc .rd .pr{color:#4b514b}
+.pc .im,.pc h3{cursor:pointer}
+.pc .rd a.cp{color:var(--tinta)}
+.esc .ds{font-size:15px;color:#3a3f3a;font-weight:400;line-height:1.55}
+.esc .ig{display:inline-block;font-size:13px;color:var(--cinza);border-bottom:1px solid currentColor;width:max-content}
+.esc .cp{border-bottom:1px solid currentColor}
+.pc .rd a{font-weight:500;display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid currentColor;padding-bottom:1px}
+.pc.esg .rd a{opacity:.4;pointer-events:none;border:0}
+.vazio{grid-column:1 / -1;padding:40px 0;color:#4b514b}
 
 /* visita */
-#visita{background:var(--linho2);border-top:1px solid var(--linha)}
-.visita-g{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:stretch}
-.info{grid-column:1 / span 5;background:var(--parede);color:var(--linho);padding:40px 36px;display:flex;flex-direction:column}
-.info .rw{padding:20px 0;border-bottom:1px solid var(--linhac)}
+.visita-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;align-items:stretch}
+.info{grid-column:1 / span 4;background:var(--verde);color:var(--marfim);padding:36px 32px;display:flex;flex-direction:column}
+.info .rw{padding:18px 0;border-bottom:1px solid var(--linhac)}
 .info .rw:first-child{padding-top:0}
-.info .rw .tag{color:#a9c0bb;display:block;margin-bottom:10px;font-size:10.5px}
-.info .rw p{font-size:16.5px;line-height:1.5}
-.info .hr{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;font-size:16px}
-.info .hr dd{text-align:right;color:#dfe8e5}
-.info .aviso{margin-top:12px;font-size:13.5px;color:#a9c0bb}
-.info .bts{margin-top:auto;padding-top:30px;display:flex;flex-wrap:wrap;gap:10px}
-.info .bts .btn{flex:1}
-.mapa{grid-column:6 / span 7;position:relative;min-height:540px;background:var(--linho);overflow:hidden}
-.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) contrast(1.05)}
+.info .rw .mono{color:#c2d3cf;display:block;margin-bottom:8px;font-size:12px}
+.info .rw p,.info .rw a{font-size:16px;line-height:1.45}
+.info .rw a:hover{color:var(--amarelo)}
+.info .btn{margin-top:auto}
+.info .bx{padding-top:28px;margin-top:auto}
+.fotos{grid-column:5 / span 4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.fotos figure{position:relative;overflow:hidden;background:var(--areia);min-height:340px}
+.fotos .ft{position:absolute;inset:0}
+.fotos img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.fotos a{display:block;position:absolute;inset:0}
+.fotos video{width:100%;height:100%;object-fit:cover;display:block}
+.fotos figcaption a{position:static;display:inline;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fotos a:hover img{transform:scale(1.04)}
+.fotos .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(245,241,233,.92);color:var(--tinta);display:grid;place-items:center;transition:transform .3s}
+.fotos .play svg{width:22px;height:22px;margin-left:3px}
+.fotos a:hover .play{transform:scale(1.08)}
+.fotos figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;color:var(--marfim);background:linear-gradient(transparent,rgba(6,26,24,.7))}
+.mapa{grid-column:9 / span 4;position:relative;min-height:100%;background:var(--areia);overflow:hidden}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 /* chamada final */
-.final{position:relative;color:var(--linho);text-align:center;padding:0;min-height:92vh;display:grid;place-items:center;overflow:hidden;background:var(--parede2)}
-.final .fundo{position:absolute;inset:-8% 0;background:radial-gradient(70% 60% at 50% 40%,#17605a,transparent 70%),radial-gradient(40% 40% at 85% 90%,rgba(196,138,79,.18),transparent 70%)}
-
-.final .wrap{position:relative;padding-top:120px;padding-bottom:120px}
-.final .tag{color:var(--madeira2);display:block;margin-bottom:30px}
-.final h2{font-family:var(--serif);font-weight:300;font-size:clamp(46px,7.4vw,124px);line-height:.92;letter-spacing:-.035em;max-width:13ch;margin:0 auto 44px}
-.final h2 em{font-style:italic;color:var(--madeira2)}
+.final{background:var(--verde);color:var(--marfim);text-align:center;padding:clamp(100px,14vw,190px) 0;position:relative;overflow:hidden}
+.final .mono{color:#a7bdb8;margin-bottom:30px;display:block}
+.final h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,108px);line-height:1;letter-spacing:-.02em;max-width:12ch;margin:0 auto 44px}
+.final h2 em{font-style:italic;color:var(--amarelo)}
 .final .bts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.final .tel{margin-top:22px;color:#a7bdb8;font-size:14px}
 
-footer.rodape{background:var(--parede);color:#e3ece9;padding:64px 0 40px;font-size:14.5px}
-.rod{display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:start}
-.rod .logo{grid-column:1 / span 4}.rod .logo img{height:62px}
-.rod .c{grid-column:span 3}.rod .c2{grid-column:span 2}
-.rod .c .tag{display:block;color:var(--madeira2);margin-bottom:12px;font-size:10.5px}
-.redes{display:flex;gap:10px}
-.redes a{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(241,236,227,.5);color:var(--linho);display:grid;place-items:center;transition:background .25s,border-color .25s,color .25s}
-.redes a svg{width:20px;height:20px}
-.redes a:hover{background:var(--madeira);border-color:var(--madeira);color:#1b1410}
-.rod .ass{grid-column:1 / -1;border-top:1px solid var(--linhac);padding-top:22px;margin-top:16px;display:flex;justify-content:space-between;gap:16px;color:#bcd0cb;font-size:12.5px}
+footer{background:#0a3531;color:#d8e4e0;padding:56px 0 40px;font-size:14px}
+.rod{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.rod .logo{grid-column:1 / span 3;align-self:start}.rod .logo img{height:68px}
+.rod .c{grid-column:span 3}
+.rod .c .mono{display:block;color:#f4efe6;margin-bottom:12px;font-size:12.5px;letter-spacing:.08em}
+.rod .c a:hover{color:var(--marfim)}
+.redes{display:flex;gap:10px}.redes a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s}.redes a:hover{background:var(--marfim);color:#0a3531;border-color:var(--marfim)}.redes svg{width:21px;height:21px}.redes a{color:#fff}
+.rod .ass{grid-column:1 / -1;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;margin-top:22px;display:flex;justify-content:space-between;gap:16px;color:#a7bdb8;font-size:12.5px}
 
 /* WhatsApp fixo */
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 14px;border-radius:999px;background:var(--tinta);color:var(--linho);font-size:14px;font-weight:500;box-shadow:0 12px 30px rgba(0,0,0,.22);transition:transform .3s}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 16px;border-radius:999px;background:var(--tinta);color:var(--marfim);font-size:14px;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.22);transition:transform .3s}
 .wa:hover{transform:translateY(-2px)}
-.wa .bola{width:28px;height:28px;border-radius:50%;background:#25d366;display:grid;place-items:center}
-.wa .bola svg{width:16px;height:16px;fill:#fff}
+.wa .bola{width:26px;height:26px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.wa .bola svg{width:15px;height:15px;fill:#fff}
 
-/* modal e carrinho */
-.veu{position:fixed;inset:0;z-index:80;background:rgba(8,22,20,.55);opacity:0;pointer-events:none;transition:opacity .35s}
+/* carrinho */
+.top .acoes{gap:10px;align-items:center}
+.sac-bt{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#f5f1e9;font-size:14px;transition:border-color .25s,color .25s}
+.sac-bt:hover{border-color:#fff;color:#fff}
+.sac-bt svg{width:17px;height:17px}
+.sac-bt .n{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--amarelo);color:var(--tinta);font-family:var(--mono);font-size:12px;display:grid;place-items:center}
+.pc .add{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px;border-radius:999px;background:var(--tinta);color:var(--marfim);font-size:13px;font-weight:500;transition:background .25s}
+.pc .add:hover{background:var(--verde)}
+.pc .add svg{width:14px;height:14px}
+.pc .add.ok{background:var(--verde)}
+.pc.esg .add{opacity:.4;pointer-events:none}
+.vazio{display:grid;gap:18px;justify-items:start;max-width:52ch}
+.vazio b{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;color:var(--tinta)}
+
+.veu{position:fixed;inset:0;z-index:80;background:rgba(6,20,18,.55);opacity:0;pointer-events:none;transition:opacity .35s}
 .veu.on{opacity:1;pointer-events:auto}
-.esc{position:fixed;z-index:90;left:50%;top:50%;width:min(800px,calc(100% - 40px));transform:translate(-50%,-46%);opacity:0;pointer-events:none;visibility:hidden;background:var(--linho);display:grid;grid-template-columns:330px 1fr;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s;max-height:calc(100vh - 40px);overflow:auto}
-.esc.on{opacity:1;pointer-events:auto;visibility:visible;transform:translate(-50%,-50%);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
-.esc .fi{background:var(--linho2)}
+.esc{visibility:hidden;position:fixed;z-index:90;left:50%;top:50%;width:min(760px,calc(100% - 40px));transform:translate(-50%,-46%);opacity:0;pointer-events:none;background:var(--marfim);display:grid;grid-template-columns:300px 1fr;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s linear .45s;max-height:calc(100vh - 40px);overflow:auto}
+.esc.on{transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s;visibility:visible;opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.esc .fi{background:var(--areia);min-height:100%}
 .esc .fi img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
-.esc .cx{padding:38px 34px 32px;display:flex;flex-direction:column;gap:18px}
-.esc .ct{color:var(--cinza);font-size:11px}
-.esc h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.02;letter-spacing:-.02em}
-.esc .ds{color:#4d5653;font-weight:300;font-size:15.5px}
-.esc .pr{font-size:15px;padding:12px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
-.esc .obs{font-size:13px;color:var(--cinza)}
-.qtd{display:inline-grid;grid-template-columns:48px 56px 48px;border:1px solid rgba(22,33,31,.25);background:#fff;width:max-content}
-.qtd button{height:46px;font-size:20px;line-height:1}
-.qtd button:hover{background:var(--linho2)}
-.qtd output{display:grid;place-items:center;font-size:15px;font-weight:500;border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
-.campo{display:grid;gap:8px}.campo label{color:var(--cinza);font-size:11px}
-.esc .acs{margin-top:auto;display:flex;gap:10px}
+.esc .cx{padding:34px 32px 30px;display:flex;flex-direction:column;gap:20px}
+.esc h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;letter-spacing:-.01em}
+.esc .pr{color:#4b514b;font-size:15px}
+.campo{display:grid;gap:8px}
+.campo label{color:var(--cinza)}
+.campo input,.campo select{height:46px;border:1px solid rgba(18,20,18,.25);background:#fff;padding:0 14px;font:inherit;font-size:15px;color:var(--tinta);border-radius:0}
+.campo input:focus,.campo select:focus{outline:2px solid var(--verde);outline-offset:-1px}
+.campo .dica{font-size:12.5px;color:var(--cinza)}
+.tams{display:flex;flex-wrap:wrap;gap:8px}
+.tams button{min-width:48px;height:44px;padding:0 14px;border:1px solid rgba(18,20,18,.25);background:#fff;font:inherit;font-size:15px;color:var(--tinta);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tams button:hover{border-color:var(--tinta)}
+.tams button[aria-checked="true"]{background:var(--tinta);color:var(--marfim);border-color:var(--tinta)}
+.tams button:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+.campo .dica.erro{color:#b3261e;font-weight:500}
+.qtd{display:inline-grid;grid-template-columns:46px 54px 46px;border:1px solid rgba(18,20,18,.25);background:#fff;width:max-content}
+.qtd button{height:44px;font-size:20px;line-height:1}
+.qtd button:hover{background:var(--areia)}
+.qtd output{display:grid;place-items:center;font-family:var(--mono);font-size:14px;border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
+.esc .acs{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
 .esc .acs .btn{flex:1}
-.fecha{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;background:var(--linho);display:grid;place-items:center;z-index:2;border:1px solid var(--linha)}
+.fecha{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;background:var(--marfim);display:grid;place-items:center;z-index:2}
 .fecha svg{width:16px;height:16px}
 
-.car{position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(450px,100%);background:var(--linho);display:flex;flex-direction:column;transform:translateX(102%);visibility:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s .5s}
-.car.on{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.car .cab-c{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--linha)}
-.car .cab-c b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.015em}
-.car .cab-c .fecha{position:static}
-.car ul{list-style:none;flex:1;overflow:auto;padding:6px 24px}
-.car li{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha);align-items:start}
-.car li img{width:76px;aspect-ratio:4/5;object-fit:cover;background:var(--linho2)}
-.car li h4{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.1}
-.car li p{font-size:13px;color:#4d5653;margin-top:4px}
-.car li .qtd{grid-template-columns:34px 38px 34px;margin-top:10px}
-.car li .qtd button{height:34px;font-size:16px}
-.car li .tira{font-size:12.5px;color:var(--cinza);border-bottom:1px solid currentColor}
-.car li .tira:hover{color:var(--tinta)}
-.car .nada{padding:40px 0;color:#4d5653;display:block;border:0}
-.car .pe{padding:20px 24px 24px;border-top:1px solid var(--linha);display:grid;gap:12px;background:var(--linho2)}
-.car .pe .tt{display:flex;justify-content:space-between;font-size:14px;color:#4d5653}
-.car .pe .btn{width:100%;height:54px}
-.car .pe small{font-size:12.5px;color:var(--cinza);text-align:center}
+.sac{visibility:hidden;position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--marfim);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s linear .5s}
+.sac.on{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.sac .cab-s{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--linha)}
+.sac .cab-s b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em}
+.sac .cab-s .fecha{position:static;background:none;border:1px solid var(--linha)}
+.sac ul{list-style:none;flex:1;overflow:auto;padding:6px 24px}
+.sac li{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha);align-items:start}
+.sac li img{width:72px;aspect-ratio:4/5;object-fit:cover;background:var(--areia)}
+.sac li h4{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.1}
+.sac li p{font-size:13px;color:#4b514b;margin-top:4px}
+.sac li .qtd{grid-template-columns:32px 36px 32px;margin-top:10px}
+.sac li .qtd button{height:32px;font-size:16px}
+.sac li .tira{font-size:12.5px;color:var(--cinza);border-bottom:1px solid currentColor}
+.sac li .tira:hover{color:var(--tinta)}
+.sac .nada{padding:40px 0;color:#4b514b}
+.sac .pe{padding:20px 24px 24px;border-top:1px solid var(--linha);display:grid;gap:12px;background:var(--areia)}
+.sac .pe .tt{display:flex;justify-content:space-between;font-size:14px;color:#4b514b}
+.sac .pe .btn{width:100%;height:52px}
+.sac .pe small{font-size:12.5px;color:var(--cinza);text-align:center}
 
-.carfix{position:fixed;right:20px;bottom:20px;z-index:61;display:none;align-items:center;gap:14px;height:58px;padding:0 10px 0 22px;border-radius:999px;background:var(--madeira);color:#1b1410;font-size:14.5px;font-weight:500;box-shadow:0 14px 34px rgba(0,0,0,.25)}
-.carfix .n{height:40px;padding:0 16px;border-radius:999px;background:var(--tinta);color:var(--linho);display:grid;place-items:center;font-size:13px}
-body.tem .carfix{display:flex}
+.sacfix{position:fixed;right:20px;bottom:20px;z-index:61;display:none;align-items:center;gap:12px;height:56px;padding:0 10px 0 20px;border-radius:999px;background:var(--amarelo);color:var(--tinta);font-size:14px;font-weight:500;box-shadow:0 12px 34px rgba(0,0,0,.25)}
+.sacfix .n{height:38px;padding:0 14px;border-radius:999px;background:var(--tinta);color:var(--marfim);display:grid;place-items:center;font-size:13px}
+body.tem .sacfix{display:flex}
 body.tem .wa{display:none}
+footer{padding-bottom:110px}body.tem footer{padding-bottom:120px}
 .pulsa{animation:pulsa .5s ease}
 @keyframes pulsa{50%{transform:scale(1.06)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* movimento */
+@media (prefers-reduced-motion:no-preference){
+ .js .hero h1 .ln span{transform:translateY(105%);animation:sobe 1.1s cubic-bezier(.2,.75,.15,1) forwards}
+ .js .hero h1 .ln:nth-child(2) span{animation-delay:.12s}
+ .js .hero-lado,.js .hero-meta{opacity:0;animation:aparece 1s ease .45s forwards}
+ .js .janela .ft{clip-path:inset(100% 0 0 0);animation:cortina 1.3s cubic-bezier(.7,0,.2,1) forwards}
+ .js .janela figure:nth-child(1) .ft{animation-delay:.35s}
+ .js .janela figure:nth-child(2) .ft{animation-delay:.5s}
+ .js .janela figure:nth-child(3) .ft{animation-delay:.65s}
+ .js .janela .ft img{transform:scale(1.15);animation:assenta 1.8s cubic-bezier(.2,.7,.2,1) .35s forwards}
+ .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+ .js .rv.on{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.faixa .trilho{animation:none}html{scroll-behavior:auto}}
+@keyframes sobe{to{transform:none}}
+@keyframes aparece{to{opacity:1}}
+@keyframes cortina{to{clip-path:inset(0 0 0 0)}}
+@keyframes assenta{to{transform:scale(1.001)}}
 
 /* tablet */
 @media (max-width:1080px){
- .top nav{display:none}
- .hero-tx{grid-column:1 / -1}
- .hero-vd{grid-column:1 / -1;max-width:520px;margin:0 auto 0 0;width:100%}
- .hero-vd .selo{left:auto;right:-10px}
- .cab h2{grid-column:1 / -1}.cab .lado{grid-column:1 / span 9;margin-top:22px}
- .linhas{grid-template-columns:repeat(2,1fr)}
- .grade{grid-template-columns:repeat(2,1fr)}
- .videos{grid-template-columns:repeat(2,1fr)}
- .reforma .tx,.reforma blockquote{grid-column:1 / -1}
- .difs{grid-template-columns:1fr}
- .difs article+article{border-left:0;padding-left:0;border-top:1px solid var(--linha)}
- .difs article{padding:30px 0}
- .info,.mapa{grid-column:1 / -1}.mapa{min-height:400px}
+ .top nav{display:none}.top{grid-template-columns:1fr auto 1fr}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero h1{grid-column:1 / -1}
+ .hero-lado{grid-column:1 / span 8;padding-top:32px}
+ .cab h2{grid-column:1 / -1}.cab .lado,.filtros{grid-column:1 / -1;justify-content:flex-start;margin-top:24px}
+ .info{grid-column:1 / span 6}.fotos{grid-column:7 / span 6}.mapa{grid-column:1 / -1;min-height:380px}
  .rod .logo{grid-column:1 / -1}.rod .c{grid-column:span 4}
 }
 /* celular */
 @media (max-width:640px){
- .top{height:66px}
- .logo img{height:36px}
- .car-bt{height:42px;padding:0 6px 0 14px;font-size:13px}
- .car-bt .tx{display:none}
- .car-bt .n{min-width:28px;height:28px}
- .hero{padding-top:34px}
- .hero .tag{margin-bottom:24px;font-size:10px;letter-spacing:.12em}.hero .tag:before{width:22px}
- .hero h1{font-size:clamp(44px,13.4vw,60px)}
- .hero-tx{padding-bottom:44px}
- .hero-tx p{margin-top:24px;font-size:16px}
- .hero-tx .bts{flex-direction:column}.hero-tx .btn{width:100%}
- .hero-vd{max-width:none}
- .hero-vd .moldura{border-radius:160px 160px 0 0}
- .hero-vd .selo{right:12px;bottom:22px;padding:12px 16px}
- .hero-vd .selo b{font-size:18px}
- .numeros{grid-template-columns:1fr 1fr}
- .numeros div{padding:22px 0 24px}
- .numeros div+div{padding-left:18px}
- .numeros div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--linhac)}
- .numeros div:nth-child(4){border-top:1px solid var(--linhac)}
- .cab .lado{grid-column:1 / -1;font-size:15.5px}
- .linhas{gap:26px 12px}
- .linhas .nm{min-height:0}.linhas .nm b{font-size:20px}
- .linhas .nm i{width:34px;height:34px}
- .linhas .ds{font-size:13px}
- .grade{grid-template-columns:1fr 1fr;gap:36px 12px}
+ .top{height:64px;grid-template-columns:auto 1fr}
+ .top .esq{display:none}
+ .top .logo{align-items:flex-start}
+ .logo img{height:44px}
+ .top .btn{height:40px;padding:0 16px;font-size:13px}
+ .hero{padding-top:28px}
+ .hero-meta{flex-direction:column;gap:6px;padding-bottom:18px}
+ .hero-top{padding:36px 0 40px}
+ .hero h1{font-size:clamp(42px,12.4vw,56px)}
+ .hero-lado{grid-column:1 / -1;padding-top:24px}
+ .hero-lado p{font-size:16px}
+ .hero-lado .bts{flex-direction:column}.hero-lado .btn{width:100%}
+ .janela{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:10px 10px 0}
+ .janela figure:first-child{grid-column:1 / -1}
+ .janela figure:first-child .ft{aspect-ratio:4/4.4}
+ .janela figcaption{padding:10px 2px 12px}
+ .janela figcaption b{font-size:17px}
+ .janela figure:not(:first-child) figcaption .mono{display:none}
+ .cab{margin-bottom:36px}
+ .indice a{grid-template-columns:40px 1fr 40px;gap:14px;padding:22px 0}
+ .indice .ds{display:none}
+ .indice .seta{width:40px;height:40px}
+ .grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 12px}
  .pc h3{font-size:20px}
- .pc .ds{display:none}
- .pc .rd{flex-direction:column;align-items:stretch;gap:10px;font-size:13px}
- .pc .rd .add{justify-content:center}
- .pc .im .ver{display:none}
- .filtros{gap:6px}.filtros button{height:38px;padding:0 13px;font-size:13px}
- .videos{gap:12px}
- .videos figcaption{flex-direction:column;gap:4px}
- .videos figcaption b{font-size:17px}
- .videos figcaption a{margin-top:0}
- .reforma .btn{width:100%}
- .info{padding:32px 22px}
- .info .bts{flex-direction:column}
+ .pc .rd{flex-direction:column;align-items:flex-start;gap:8px;font-size:13px}
+ .pc .qr{display:none}
+ .filtros{gap:6px}.filtros button{height:36px;padding:0 13px;font-size:13px}
+ .info,.fotos,.mapa{grid-column:1 / -1}
+ .info{padding:30px 24px}
+ .fotos{gap:12px}.fotos figure{min-height:0;aspect-ratio:9/16}
  .mapa{min-height:320px}
- .final{min-height:0}
- .final .wrap{padding-top:96px;padding-bottom:96px}
- .final .bts{flex-direction:column;align-items:stretch}
- .rod .c,.rod .c2{grid-column:1 / -1}
- .rod .ass{flex-direction:column}footer.rodape{padding-bottom:110px}
- .wa{right:14px;bottom:14px;height:54px;width:54px;padding:0;justify-content:center}
- .wa .txt{display:none}
+ .final .bts{flex-direction:column;align-items:stretch;padding:0 4px}
+ .rod .c{grid-column:1 / -1}
+ .rod .ass{flex-direction:column}
+ .wa{right:14px;bottom:14px;height:50px;padding:0 16px 0 12px}
+ .wa .txt{display:none}.wa{padding:0 12px}
+ .top .acoes .btn-am{display:none}
+ .sac-bt{height:42px;padding:0 12px;font-size:13px;gap:7px}.sac-bt .txt{display:none}
+ .top{grid-template-columns:auto minmax(0,1fr)}.top>*{min-width:0}.hero-top{display:block}.hero-lado,.hero h1{min-width:0;max-width:100%}
+ img,video,figure,iframe{max-width:100%}
+ .pc .rd .add{width:100%;justify-content:center}
  .esc{left:0;right:0;top:auto;bottom:0;width:100%;transform:translateY(100%);grid-template-columns:1fr;max-height:92vh}
  .esc.on{transform:none}
  .esc .fi img{aspect-ratio:16/11}
- .esc .cx{padding:24px 20px 22px;gap:14px}
+ .esc .cx{padding:24px 20px 22px;gap:16px}
  .esc h3{font-size:30px}
- .carfix{left:14px;right:14px;bottom:14px;justify-content:space-between}
+ .sacfix{left:14px;right:14px;bottom:14px;justify-content:space-between}
 }
 </style>
 <style>/* celular: gaveta do carrinho nunca fica estacionada fora da tela */
@@ -336,155 +336,306 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
 .car,.sac{transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s linear .5s!important}
 .car.on,.sac.on{clip-path:inset(0);visibility:visible;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s!important}
 </style>
+<style>
+/* ===== pacote de efeitos (comum) ===== */
+.mono{font-family:var(--rot);font-weight:600}
+.pc .im .v2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.32);transform-origin:50% 38%;transition:opacity .55s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+@media (hover:hover){.pc:hover .im .v2{opacity:1;transform:scale(1.22)}.pc:hover .im img:first-child{transform:scale(1.02)}}
+.voa{position:fixed;z-index:120;width:46px;height:46px;border-radius:50%;overflow:hidden;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.28);border:2px solid var(--marfim)}
+.voa img{width:100%;height:100%;object-fit:cover}
+.pula{animation:pula .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pula{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+.arrasta{display:none}
+@media (max-width:640px){
+ #grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:74%;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad));padding:0 var(--pad) 6px;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ #grid::-webkit-scrollbar{display:none}
+ #grid>.pc{scroll-snap-align:start}
+ #grid>.vazio{grid-column:auto;width:calc(100vw - 2 * var(--pad))}
+ .hero-meta{letter-spacing:.1em;font-size:10px}
+ .arrasta{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--cinza)}
+ .arrasta .barra{flex:1;height:2px;background:var(--linha);position:relative;overflow:hidden}
+ .arrasta .barra i{position:absolute;left:0;top:0;bottom:0;width:30%;background:var(--tinta);transition:transform .15s linear}
+}
+@media (prefers-reduced-motion:no-preference){
+ .js .rv2{opacity:0;transform:translateY(34px);transition:opacity .9s ease var(--d,0s),transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+ .js .rv2.on{opacity:1;transform:none}
+ .js .zm img,.js .zm video{transform:scale(1.14);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+ .js .zm.on img,.js .zm.on video{transform:scale(1)}
+ header{transition:box-shadow .3s}
+ header .top{transition:height .35s cubic-bezier(.2,.7,.2,1)}
+ header .logo img{transition:height .35s cubic-bezier(.2,.7,.2,1)}
+}
+header.min{box-shadow:0 6px 24px rgba(0,0,0,.18)}
+header.min .top{height:62px}
+header.min .logo img{height:40px}
+
+/* ===== opção B: Revista ===== */
+.mono{font-size:12.5px;letter-spacing:.12em;font-weight:700}
+.hero h1,.cab h2,.final h2,.indice .nm{font-weight:600;letter-spacing:-.025em}
+.hero h1{font-size:clamp(46px,7.4vw,124px);line-height:1}
+.hero h1 em,.cab h2 em,.final h2 em{font-weight:500}
+.cab h2{font-size:clamp(38px,5vw,76px);line-height:1.04}
+.pc h3,.janela figcaption b,.esc h3,.sac .cab-s b,.sac li h4,.vazio b{font-weight:600;letter-spacing:-.01em}
+.pc h3{font-size:21px;line-height:1.2}
+.btn{border-radius:0;letter-spacing:.1em;text-transform:uppercase;font-size:13px;font-weight:700;height:50px;padding:0 26px}
+.sac-bt{border-radius:0}
+.filtros button{border-radius:0;border:0;border-bottom:1px solid transparent;padding:0 2px;margin-right:18px;height:38px;letter-spacing:.08em;text-transform:uppercase;font-size:13px;font-weight:700}
+.filtros button[aria-pressed=true]{background:none;color:var(--tinta);border-bottom-color:var(--tinta)}
+.filtros button[aria-pressed=true] sup{color:var(--verde2)}
+.pc .add{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.pc .qr{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.pc .im{aspect-ratio:2/3}
+.pc .im .v2{transform:translateY(8%) scale(1.3)}
+@media (hover:hover){.pc:hover .im .v2{transform:scale(1.25)}}
+.indice a:hover{padding-left:24px}
+.janela{border:0;padding:0;gap:6px}
+.janela figure:nth-child(2){margin-top:48px}
+@media (prefers-reduced-motion:no-preference){
+ .js .rvi .im{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+ .js .rvi .im img:first-child{transform:scale(1.2);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+ .js .rvi .bd{opacity:0;transform:translateY(16px);transition:opacity .8s ease calc(var(--d,0s) + .35s),transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .35s)}
+ .js .rvi.on .im{clip-path:inset(0)}
+ .js .rvi.on .im img:first-child{transform:none}
+ .js .rvi.on .bd{opacity:1;transform:none}
+ .js .cab h2{clip-path:inset(0 0 100% 0);transform:translateY(30px);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+ .js .cab.on h2{clip-path:inset(0 0 -10% 0);transform:none}
+}
+@media (max-width:640px){
+ .hero h1{font-size:clamp(38px,11.2vw,50px)}
+ .cab h2{font-size:34px}
+ .janela figure:nth-child(2){margin-top:0}
+ #grid{grid-auto-columns:82%}
+ .pc h3{font-size:19.5px}
+}
+</style>
+<style>
+/* ===== Casa do Estofado ===== */
+.mono{letter-spacing:.08em;font-size:12.5px}
+.hero h1,.cab h2,.final h2,.indice .nm{font-weight:400;letter-spacing:-.02em}
+.hero h1 em,.cab h2 em,.final h2 em{font-weight:400}
+.pc h3,.janela figcaption b,.esc h3,.sac .cab-s b,.sac li h4,.vazio b{font-weight:400;letter-spacing:-.005em}
+.hero h1{font-size:clamp(46px,7vw,118px);line-height:1.02}
+.cab h2{line-height:1.08}
+.pc h3{font-size:20px;line-height:1.25}
+.pc .im{aspect-ratio:4/5}
+.logo img{height:52px;width:auto}
+header.min .logo img{height:42px}
+.rod .logo img{height:64px;width:auto}
+.btn-am{background:var(--amarelo);color:var(--tinta)}
+.btn-am:hover{background:#d79d60}
+.faixa{background:#0a3531}
+.hero-lado .bts .btn{flex:1 1 190px}
+.hero-lado .prova{margin-top:22px;font-size:14.5px;color:#c2d3cf}
+.hero-lado .prova b{color:#e6b98a;font-weight:600}
+/* coleções em fotos */
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.col{display:block}
+.col .ph{aspect-ratio:4/5;overflow:hidden;background:var(--areia)}
+.col .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.col:hover .ph img{transform:scale(1.05)}
+.col .tx{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:16px 0 6px;border-bottom:1px solid var(--linha)}
+.col h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,30px);line-height:1.1}
+.col .qt{color:var(--cinza)}
+.col p{color:#3c4744;font-size:15px;margin-top:10px}
+.col .go{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;color:var(--verde2);border-bottom:1px solid currentColor}
+/* cabe na sua sala */
+#sala{background:var(--verde);color:var(--marfim)}
+.sala-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center}
+.sala-tx{grid-column:1/span 5}.sala-cx{grid-column:7/span 6}
+.sala-tx .rot{color:#c2d3cf;display:flex;align-items:center;gap:14px}
+.sala-tx .rot:before{content:'';width:28px;height:1px;background:currentColor}
+.sala-tx h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.2vw,76px);line-height:1.05;letter-spacing:-.02em;margin:20px 0 22px}
+.sala-tx h2 em{color:#e6b98a}
+.sala-tx p{color:#d8e4e0;font-size:17.5px;line-height:1.6;max-width:42ch}
+.sala-tx p+p{margin-top:14px;font-size:15px;color:#b5c9c4}
+.sala-cx{background:#0a3531;border:1px solid var(--linhac);padding:clamp(22px,3vw,38px)}
+.sala-cx .mono{color:#c2d3cf;display:block}
+.parede{position:relative;margin:18px 0 8px;height:150px;border-bottom:2px solid #c2d3cf}
+.parede .muro{position:absolute;left:0;bottom:0;height:120px;width:calc(var(--f,.5) * 100%);background:#14554f;border:1px solid rgba(244,239,230,.25);border-bottom:0;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.parede .muro svg{position:absolute;left:50%;bottom:6px;width:min(150px,80%);transform:translateX(-50%);opacity:.85}
+.cota{position:relative;height:30px;width:calc(var(--f,.5) * 100%);margin-top:10px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.cota:before{content:'';position:absolute;left:0;right:0;top:14px;height:1.5px;background:#e6b98a}
+.cota i{position:absolute;top:6px;width:1.5px;height:18px;background:#e6b98a}
+.cota i:first-child{left:0}.cota i:last-child{right:0}
+.sala-cx .med{display:flex;align-items:baseline;gap:10px;margin:10px 0 6px}
+.sala-cx .med output{font-family:var(--serif);font-size:clamp(46px,5vw,64px);line-height:1;color:#e6b98a}
+.sala-cx .med span{color:#d8e4e0;font-size:17px}
+#sala-cm{width:100%;accent-color:#c48a4f;height:34px;margin:6px 0 18px}
+.amb{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.amb button{height:42px;padding:0 16px;border:1px solid rgba(244,239,230,.35);color:var(--marfim);font-size:14.5px;font-weight:500}
+.amb button[aria-pressed=true]{background:var(--marfim);color:var(--tinta);border-color:var(--marfim)}
+.sala-cx select{width:100%;height:46px;background:#14554f;color:var(--marfim);border:1px solid rgba(244,239,230,.35);padding:0 12px;font:inherit;font-size:15px;margin:10px 0 20px}
+.sala-bts{display:flex;flex-wrap:wrap;gap:10px}
+.sala-bts .btn{flex:1 1 220px}
+.sala-cx .dica{color:#b5c9c4;font-size:14px;line-height:1.5;margin-top:14px}
+/* elogios do Google */
+.dgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
+.dif{border-top:1px solid var(--tinta);padding-top:26px}
+.dif .mono{color:var(--cinza)}
+.dif h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.3vw,34px);line-height:1.12;margin:14px 0 12px}
+.dif q{display:block;font-family:var(--serif);font-style:italic;color:var(--verde2);font-size:17px;line-height:1.5}
+.dif p{color:#3c4744;font-size:16px;margin-top:10px;max-width:36ch}
+.reforma{margin-top:clamp(60px,8vw,110px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center;background:var(--areia);padding:clamp(22px,3vw,40px)}
+.reforma .ph{grid-column:1/span 4;aspect-ratio:4/5;overflow:hidden}
+.reforma .ph img{width:100%;height:100%;object-fit:cover}
+.reforma .tx{grid-column:6/span 7}
+.reforma h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,52px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 16px}
+.reforma h3 em{color:var(--verde2)}
+.reforma p{color:#3c4744;font-size:17px;max-width:44ch;margin-bottom:24px}
+.reforma .btn-esc{background:var(--verde);color:var(--marfim)}
+@media (min-width:1081px){.sala-tx h2{font-size:clamp(40px,4.4vw,64px);white-space:nowrap}}
+@media (max-width:1080px){
+ .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sala-tx,.sala-cx{grid-column:1/-1}
+}
+@media (max-width:640px){
+ .logo img{height:40px}header.min .logo img{height:36px}
+ .cols{gap:28px 12px}.col h3{font-size:21px}.col p{font-size:14px}.col .qt{display:none}
+ .dgrid{grid-template-columns:1fr;gap:40px}
+ .reforma{padding:16px 16px 26px}.reforma .ph,.reforma .tx{grid-column:1/-1}.reforma .ph{aspect-ratio:4/3}
+ .reforma .btn{width:100%;white-space:normal;height:auto;min-height:50px;padding:12px 18px;text-align:center}
+ .parede{height:120px}.parede .muro{height:96px}
+ .sala-bts .btn{flex:1 1 100%}
+}
+</style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 
+
+
 <header>
  <div class="wrap top">
+  <nav class="esq" aria-label="Seções">
+   <a href="#catalogo">Modelos</a><a href="#sala">Cabe na sala?</a><a href="#visita">Showroom</a>
+  </nav>
   <a href="#" class="logo" aria-label="Casa do Estofado, início"><img src="img/logo.png" alt="Casa do Estofado, fabricação própria" width="620" height="233"></a>
-  <nav aria-label="Seções"><a href="#linhas">Linhas</a><a href="#catalogo">Modelos</a><a href="#showroom">Showroom</a><a href="#reforma">Reforma</a><a href="#visita">Visite</a></nav>
-  <button type="button" class="car-bt" data-abre-carrinho aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="tx">Carrinho</span><span class="n" data-n>0</span></button>
+  <div class="acoes"><button type="button" class="sac-bt" data-abre-carrinho aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="txt">Carrinho</span> <span class="n" data-n>0</span></button><a class="btn btn-am" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Pedir orçamento</a></div>
  </div>
 </header>
 
 <main>
 <section class="hero" aria-label="Casa do Estofado">
  <div class="wrap">
-  <div class="hero-g">
-   <div class="hero-tx">
-    <span class="tag">Estofados sob medida · Porto Velho, RO</span>
-    <h1><span class="ln"><span>Design e conforto</span></span><span class="ln"><span><em>feitos sob medida.</em></span></span></h1>
-    <p>Sofás, poltronas e recamiers de fabricação própria, com showroom aberto no Centro de Porto Velho, na Av. Carlos Gomes.</p>
+  <div class="hero-top">
+   <h1><span class="ln"><span>Sob medida</span></span><span class="ln"><span><em>pra sua sala.</em></span></span></h1>
+   <div class="hero-lado">
+    <p>Sofás, poltronas e recamiers de fabricação própria. Escolha o modelo, mande a medida da sua parede e receba o orçamento pelo WhatsApp.</p>
     <div class="bts">
-     <a class="btn btn-md" href="#catalogo">Ver os modelos</a>
-     <a class="btn btn-cl" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Pedir um orçamento</a>
+     <a class="btn btn-am" href="#catalogo">Ver os modelos</a>
+     <a class="btn btn-cl" href="#sala">Cabe na minha sala?</a>
     </div>
-   </div>
-   <div class="hero-vd">
-    <div class="moldura"><video src="video/sofa-off-white-showroom.mp4" poster="video/sofa-off-white-showroom-capa.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sofá off-white no showroom da Casa do Estofado"></video></div>
-    <div class="selo"><b>Fabricação própria</b><span>Showroom na Av. Carlos Gomes, 1450</span></div>
+    <p class="prova">Nota <b>4,6</b> no Google, em 63 avaliações. Quem avaliou conta que a entrega chegou antes do prazo.</p>
    </div>
   </div>
-  <div class="numeros">
-   <div><b data-conta="4.6" data-dec="1">4,6</b><span class="lb">nota no Google</span></div>
-   <div><b data-conta="63">63</b><span class="lb">avaliações no Google</span></div>
-   <div><b><span data-conta="13">13</span> mil</b><span class="lb">seguidores no Instagram</span></div>
-   <div><b>Seg a sáb</b><span class="lb">showroom aberto</span></div>
+  <div class="janela">
+   <figure><div class="ft"><img src="img/sofa-off-white.jpg" alt="Sofá off-white com encosto capitonê diante da parede verde do showroom da Casa do Estofado" fetchpriority="high"></div><figcaption><b>O showroom</b><span class="mono">01</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas sobre tapete"></div><figcaption><b>Poltronas</b><span class="mono">02</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/recamier-bege.jpg" alt="Recamier bege com almofada cilíndrica e base de madeira"></div><figcaption><b>Recamier</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
+ <div class="peitoril"></div>
 </section>
 
-<section id="linhas">
+<div class="faixa" aria-hidden="true"><div class="trilho">
+ <span class="mono">Sofás <i></i> Poltronas <i></i> Recamier <i></i> Reforma de estofados <i></i> Fabricação própria <i></i> Av. Carlos Gomes, 1450 <i></i> Porto Velho, RO <i></i></span>
+ <span class="mono">Sofás <i></i> Poltronas <i></i> Recamier <i></i> Reforma de estofados <i></i> Fabricação própria <i></i> Av. Carlos Gomes, 1450 <i></i> Porto Velho, RO <i></i></span>
+</div></div>
+
+<section id="departamentos">
  <div class="wrap">
   <div class="cab rv">
-   <span class="tag">As linhas da casa</span>
+   <span class="rot mono">Coleções</span>
    <h2>Do sofá da sala ao <em>cantinho de leitura.</em></h2>
-   <p class="lado">Toque numa linha para ver os modelos dela aqui embaixo, com foto real do showroom.</p>
+   <p class="lado">Toque numa coleção e o catálogo aqui embaixo mostra só os modelos dela.</p>
   </div>
-  <div class="linhas">
-   <a class="rv" data-linha="Sofás" href="#catalogo"><div class="ft" data-qt="4"><img loading="lazy" src="img/sofa-terracota.jpg" alt="Sofá terracota em veludo no showroom da Casa do Estofado" width="960" height="1200"></div><div class="nm"><b>Sofás</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Veludo, linho e tons neutros</span></a>
-   <a class="rv" data-linha="Poltronas e cadeiras" href="#catalogo"><div class="ft" data-qt="4"><img loading="lazy" src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas" width="960" height="1200"></div><div class="nm"><b>Poltronas e cadeiras</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Para receber e descansar</span></a>
-   <a class="rv" data-linha="Recamier e balanço" href="#catalogo"><div class="ft" data-qt="2"><img loading="lazy" src="img/balanco-corda.jpg" alt="Balanço de corda tramada com almofada" width="960" height="1200"></div><div class="nm"><b>Recamier e balanço</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">Quarto, closet e varanda</span></a>
-   <a class="rv" data-linha="Mesinhas" href="#catalogo"><div class="ft" data-qt="1"><img loading="lazy" src="img/mesinhas-madeira.jpg" alt="Conjunto de mesinhas amadeiradas de alturas diferentes" width="960" height="1200"></div><div class="nm"><b>Mesinhas</b><i><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></i></div><span class="ds">O detalhe que completa a sala</span></a>
+  <div class="cols">
+   <a class="col" data-linha="Sofás" href="#catalogo"><div class="ph"><img src="img/sofa-terracota.jpg" alt="Sofá terracota em veludo no showroom" loading="lazy"></div><div class="tx"><h3>Sofás</h3><span class="qt mono">04 modelos</span></div><p>Veludo, linho e tons neutros</p><span class="go">Ver os modelos</span></a>
+   <a class="col" data-linha="Poltronas e cadeiras" href="#catalogo"><div class="ph"><img src="img/poltronas-off-white.jpg" alt="Duas poltronas off-white com pés de madeira" loading="lazy"></div><div class="tx"><h3>Poltronas e cadeiras</h3><span class="qt mono">04 modelos</span></div><p>Pra receber visita e pra descansar</p><span class="go">Ver os modelos</span></a>
+   <a class="col" data-linha="Recamier e balanço" href="#catalogo"><div class="ph"><img src="img/balanco-corda.jpg" alt="Balanço de corda tramada com almofada" loading="lazy"></div><div class="tx"><h3>Recamier e balanço</h3><span class="qt mono">02 modelos</span></div><p>Quarto, closet e varanda</p><span class="go">Ver os modelos</span></a>
+   <a class="col" data-linha="Mesinhas" href="#catalogo"><div class="ph"><img src="img/mesinhas-madeira.jpg" alt="Três mesinhas redondas amadeiradas" loading="lazy"></div><div class="tx"><h3>Mesinhas</h3><span class="qt mono">01 modelo</span></div><p>O detalhe que fecha a sala</p><span class="go">Ver o modelo</span></a>
   </div>
  </div>
 </section>
 
+<div class="costura" style="background:var(--marfim)" aria-hidden="true"><svg viewBox="0 0 1200 80"><defs><mask id="cm1" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="80"><path class="lin" pathLength="1" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="lin" pathLength="1" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></mask></defs><g mask="url(#cm1)"><path class="pto" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="pto" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></g><g class="bt" data-x="0.05"><circle cx="60" cy="40" r="7.5"/><circle class="fu" cx="57.8" cy="38" r="1.3"/><circle class="fu" cx="62.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.15"><circle cx="180" cy="40" r="7.5"/><circle class="fu" cx="177.8" cy="38" r="1.3"/><circle class="fu" cx="182.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.25"><circle cx="300" cy="40" r="7.5"/><circle class="fu" cx="297.8" cy="38" r="1.3"/><circle class="fu" cx="302.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.35"><circle cx="420" cy="40" r="7.5"/><circle class="fu" cx="417.8" cy="38" r="1.3"/><circle class="fu" cx="422.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.45"><circle cx="540" cy="40" r="7.5"/><circle class="fu" cx="537.8" cy="38" r="1.3"/><circle class="fu" cx="542.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.55"><circle cx="660" cy="40" r="7.5"/><circle class="fu" cx="657.8" cy="38" r="1.3"/><circle class="fu" cx="662.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.65"><circle cx="780" cy="40" r="7.5"/><circle class="fu" cx="777.8" cy="38" r="1.3"/><circle class="fu" cx="782.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.75"><circle cx="900" cy="40" r="7.5"/><circle class="fu" cx="897.8" cy="38" r="1.3"/><circle class="fu" cx="902.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.85"><circle cx="1020" cy="40" r="7.5"/><circle class="fu" cx="1017.8" cy="38" r="1.3"/><circle class="fu" cx="1022.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.95"><circle cx="1140" cy="40" r="7.5"/><circle class="fu" cx="1137.8" cy="38" r="1.3"/><circle class="fu" cx="1142.2" cy="42" r="1.3"/></g></svg></div>
 <section id="catalogo">
  <div class="wrap">
   <div class="cab rv">
-   <span class="tag">Modelos no showroom</span>
-   <h2>Escolha o modelo, <em>a loja faz o orçamento.</em></h2>
-   <p class="lado">Adicione ao carrinho os modelos que chamaram sua atenção e mande tudo de uma vez pelo WhatsApp.</p>
-   <div class="filtros" id="fl" role="group" aria-label="Filtrar modelos">
-    <button type="button" data-filtro="Todas" aria-pressed="true">Todos<sup>11</sup></button>
-    <button type="button" data-filtro="Sofás" aria-pressed="false">Sofás<sup>4</sup></button>
-    <button type="button" data-filtro="Poltronas e cadeiras" aria-pressed="false">Poltronas e cadeiras<sup>4</sup></button>
-    <button type="button" data-filtro="Recamier e balanço" aria-pressed="false">Recamier e balanço<sup>2</sup></button>
-    <button type="button" data-filtro="Mesinhas" aria-pressed="false">Mesinhas<sup>1</sup></button>
+   <span class="rot mono">No showroom</span>
+   <h2>Separe os modelos, <em>a loja faz o orçamento.</em></h2>
+   <div class="filtros" id="fl" role="group" aria-label="Filtrar modelos"></div>
+  </div>
+  <div class="grade" id="grid" aria-live="polite"></div>
+ </div>
+</section>
+
+<div class="costura" style="background:var(--areia)" aria-hidden="true"><svg viewBox="0 0 1200 80"><defs><mask id="cm2" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="80"><path class="lin" pathLength="1" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="lin" pathLength="1" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></mask></defs><g mask="url(#cm2)"><path class="pto" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="pto" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></g><g class="bt" data-x="0.05"><circle cx="60" cy="40" r="7.5"/><circle class="fu" cx="57.8" cy="38" r="1.3"/><circle class="fu" cx="62.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.15"><circle cx="180" cy="40" r="7.5"/><circle class="fu" cx="177.8" cy="38" r="1.3"/><circle class="fu" cx="182.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.25"><circle cx="300" cy="40" r="7.5"/><circle class="fu" cx="297.8" cy="38" r="1.3"/><circle class="fu" cx="302.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.35"><circle cx="420" cy="40" r="7.5"/><circle class="fu" cx="417.8" cy="38" r="1.3"/><circle class="fu" cx="422.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.45"><circle cx="540" cy="40" r="7.5"/><circle class="fu" cx="537.8" cy="38" r="1.3"/><circle class="fu" cx="542.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.55"><circle cx="660" cy="40" r="7.5"/><circle class="fu" cx="657.8" cy="38" r="1.3"/><circle class="fu" cx="662.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.65"><circle cx="780" cy="40" r="7.5"/><circle class="fu" cx="777.8" cy="38" r="1.3"/><circle class="fu" cx="782.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.75"><circle cx="900" cy="40" r="7.5"/><circle class="fu" cx="897.8" cy="38" r="1.3"/><circle class="fu" cx="902.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.85"><circle cx="1020" cy="40" r="7.5"/><circle class="fu" cx="1017.8" cy="38" r="1.3"/><circle class="fu" cx="1022.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.95"><circle cx="1140" cy="40" r="7.5"/><circle class="fu" cx="1137.8" cy="38" r="1.3"/><circle class="fu" cx="1142.2" cy="42" r="1.3"/></g></svg></div>
+<section id="sala" aria-labelledby="sala-t">
+ <div class="wrap sala-g">
+  <div class="sala-tx rv">
+   <span class="rot mono">Antes do orçamento</span>
+   <h2 id="sala-t">Cabe na <em>sua sala?</em></h2>
+   <p>Meça a parede onde o móvel vai ficar, de um canto ao outro, e marque aqui. Como tudo é feito na fábrica da casa, a loja te diz qual tamanho fica bom no seu espaço.</p>
+   <p>Ninguém precisa saber a medida do sofá. Só a da parede.</p>
+  </div>
+  <div class="sala-cx rv">
+   <label for="sala-cm" class="mono">A parede mede</label>
+   <div class="med"><output id="sala-o">3,00</output><span>metros</span></div>
+   <div class="parede" aria-hidden="true"><div class="muro"><svg viewBox="0 0 150 60"><path d="M14 30V14a6 6 0 0 1 6-6h110a6 6 0 0 1 6 6v16" fill="none" stroke="#f4efe6" stroke-width="2.5"/><rect x="4" y="26" width="16" height="22" rx="4" fill="none" stroke="#f4efe6" stroke-width="2.5"/><rect x="130" y="26" width="16" height="22" rx="4" fill="none" stroke="#f4efe6" stroke-width="2.5"/><path d="M20 36h110M20 48h110" stroke="#f4efe6" stroke-width="2.5"/><path d="M26 48v8M124 48v8" stroke="#f4efe6" stroke-width="2.5"/><circle cx="52" cy="20" r="2" fill="#e6b98a"/><circle cx="75" cy="20" r="2" fill="#e6b98a"/><circle cx="98" cy="20" r="2" fill="#e6b98a"/></svg></div></div>
+   <div class="cota" aria-hidden="true"><i></i><i></i></div>
+   <input type="range" id="sala-cm" min="150" max="600" step="10" value="300" aria-describedby="sala-dica">
+   <span class="mono">Onde vai ficar</span>
+   <div class="amb" role="group" aria-label="Ambiente"><button type="button" aria-pressed="true">Sala</button><button type="button" aria-pressed="false">Quarto</button><button type="button" aria-pressed="false">Varanda</button><button type="button" aria-pressed="false">Escritório</button></div>
+   <label for="sala-mod" class="mono">Modelo que você gostou</label>
+   <select id="sala-mod"><option value="">Ainda não escolhi</option><option>Sofá terracota em veludo</option><option>Sofá cinza claro com pés de madeira</option><option>Sofá off-white</option><option>Sofás fixos marrom</option><option>Poltronas azul-petróleo</option><option>Poltronas off-white</option><option>Poltrona reclinável cinza</option><option>Cadeiras estofadas verde-oliva</option><option>Recamier bege</option><option>Balanço de corda tramada</option></select>
+   <div class="sala-bts"><a class="btn btn-am" id="sala-wa" target="_blank" rel="noopener" href="https://wa.me/5569984661450">Perguntar se cabe</a><a class="btn btn-cl" data-linha="Sofás" href="#catalogo">Ver os sofás</a></div>
+   <p class="dica" id="sala-dica">A medida do móvel quem fecha é a loja, junto com você, no orçamento.</p>
+  </div>
+ </div>
+</section>
+
+<section id="elogios">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="rot mono">Avaliações no Google</span>
+   <h2>Nota 4,6, <em>em 63 avaliações.</em></h2>
+   <p class="lado">Três coisas que voltam no que os clientes escrevem sobre a loja.</p>
+  </div>
+  <div class="dgrid">
+   <div class="dif rv"><span class="mono">Prazo</span><h3>Chegou antes do combinado</h3><q>A entrega foi antes do prazo previsto.</q></div>
+   <div class="dif rv"><span class="mono">Reforma</span><h3>Capricho na mão de obra</h3><q>Excelente mão de obra em reformas.</q></div>
+   <div class="dif rv"><span class="mono">Preço</span><h3>Valor bom pela peça</h3><q>Ótimos preços e ótima mercadoria.</q></div>
+  </div>
+  <div class="reforma rv">
+   <div class="ph"><img src="img/sofa-cinza.jpg" alt="Sofá cinza claro com almofadas estampadas e pés de madeira" loading="lazy"></div>
+   <div class="tx">
+    <span class="mono" style="color:var(--cinza)">Reforma de estofados</span>
+    <h3>O sofá de sempre, <em>de cara nova.</em></h3>
+    <p>Além de fabricar, a casa reforma o estofado que você já tem. Manda uma foto dele no WhatsApp e recebe o orçamento da reforma.</p>
+    <a class="btn btn-esc" id="reforma-wa" target="_blank" rel="noopener" href="https://wa.me/5569984661450">Mandar foto do meu sofá</a>
    </div>
   </div>
-  <div class="grade" id="grid" aria-live="polite">
-   <article class="pc" data-id="sofa-terracota" data-linha="Sofás" data-nome="Sofá terracota em veludo" data-ds="Tom terracota marcante, tecido Veludo Lucenna e design moderno." data-foto="img/sofa-terracota.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá terracota em veludo"><img loading="lazy" src="img/sofa-terracota.jpg" alt="Sofá terracota em veludo com almofadas" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá terracota em veludo</h3><p class="ds">Tom terracota marcante, tecido Veludo Lucenna e design moderno.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="sofa-cinza" data-linha="Sofás" data-nome="Sofá cinza claro com pés de madeira" data-ds="Design contemporâneo, tecido cinza claro e pés de madeira." data-foto="img/sofa-cinza.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá cinza claro com pés de madeira"><img loading="lazy" src="img/sofa-cinza.jpg" alt="Sofá cinza claro com almofadas estampadas e pés de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá cinza claro com pés de madeira</h3><p class="ds">Design contemporâneo, tecido cinza claro e pés de madeira.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="sofa-off-white" data-linha="Sofás" data-nome="Sofá off-white" data-ds="Design moderno e estofamento em tom off-white." data-foto="img/sofa-off-white.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofá off-white"><img loading="lazy" src="img/sofa-off-white.jpg" alt="Sofá off-white com encosto capitonê e almofadas rosa" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofá off-white</h3><p class="ds">Design moderno e estofamento em tom off-white.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="sofas-fixos-marrom" data-linha="Sofás" data-nome="Sofás fixos marrom" data-ds="Conjunto de sofás fixos na cor marrom." data-foto="img/sofa-marrom.jpg"><button type="button" class="im" data-abre aria-label="Ver Sofás fixos marrom"><img loading="lazy" src="img/sofa-marrom.jpg" alt="Sofá fixo marrom diante da parede verde do showroom" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Sofás</span><h3>Sofás fixos marrom</h3><p class="ds">Conjunto de sofás fixos na cor marrom.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="poltronas-azul-petroleo" data-linha="Poltronas e cadeiras" data-nome="Poltronas azul-petróleo" data-ds="Par de poltronas de design orgânico e formato arredondado." data-foto="img/poltronas-azul-petroleo.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltronas azul-petróleo"><img loading="lazy" src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas sobre tapete" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltronas azul-petróleo</h3><p class="ds">Par de poltronas de design orgânico e formato arredondado.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="poltronas-off-white" data-linha="Poltronas e cadeiras" data-nome="Poltronas off-white" data-ds="Conforto e acabamento elegante para relaxar ou receber visitas." data-foto="img/poltronas-off-white.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltronas off-white"><img loading="lazy" src="img/poltronas-off-white.jpg" alt="Duas poltronas off-white com pés de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltronas off-white</h3><p class="ds">Conforto e acabamento elegante para relaxar ou receber visitas.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="poltrona-reclinavel" data-linha="Poltronas e cadeiras" data-nome="Poltrona reclinável cinza" data-ds="Para montar um cantinho de descanso, em tecido cinza claro." data-foto="img/poltrona-reclinavel.jpg"><button type="button" class="im" data-abre aria-label="Ver Poltrona reclinável cinza"><img loading="lazy" src="img/poltrona-reclinavel.jpg" alt="Poltrona reclinável cinza ao lado de mesinha redonda" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Poltrona reclinável cinza</h3><p class="ds">Para montar um cantinho de descanso, em tecido cinza claro.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="cadeiras-verde-oliva" data-linha="Poltronas e cadeiras" data-nome="Cadeiras estofadas verde-oliva" data-ds="Par de cadeiras com estofado confortável e acabamento em madeira." data-foto="img/cadeiras-verdes.jpg"><button type="button" class="im" data-abre aria-label="Ver Cadeiras estofadas verde-oliva"><img loading="lazy" src="img/cadeiras-verdes.jpg" alt="Par de cadeiras estofadas verde-oliva com estrutura de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Poltronas e cadeiras</span><h3>Cadeiras estofadas verde-oliva</h3><p class="ds">Par de cadeiras com estofado confortável e acabamento em madeira.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="recamier-bege" data-linha="Recamier e balanço" data-nome="Recamier bege" data-ds="Linhas retas, tecido bege e almofada cilíndrica. Para quarto, closet, sala ou leitura." data-foto="img/recamier-bege.jpg"><button type="button" class="im" data-abre aria-label="Ver Recamier bege"><img loading="lazy" src="img/recamier-bege.jpg" alt="Recamier bege com almofada cilíndrica e base de madeira" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Recamier e balanço</span><h3>Recamier bege</h3><p class="ds">Linhas retas, tecido bege e almofada cilíndrica.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="balanco-corda" data-linha="Recamier e balanço" data-nome="Balanço de corda tramada" data-ds="Estrutura resistente, acabamento em corda tramada e design leve." data-foto="img/balanco-corda.jpg"><button type="button" class="im" data-abre aria-label="Ver Balanço de corda tramada"><img loading="lazy" src="img/balanco-corda.jpg" alt="Balanço suspenso de corda tramada com almofada clara" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Recamier e balanço</span><h3>Balanço de corda tramada</h3><p class="ds">Estrutura resistente, acabamento em corda tramada e design leve.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-   <article class="pc" data-id="mesinhas-madeira" data-linha="Mesinhas" data-nome="Conjunto de mesinhas" data-ds="Acabamento amadeirado, formas arredondadas e alturas diferentes." data-foto="img/mesinhas-madeira.jpg"><button type="button" class="im" data-abre aria-label="Ver Conjunto de mesinhas"><img loading="lazy" src="img/mesinhas-madeira.jpg" alt="Três mesinhas redondas amadeiradas de alturas diferentes" width="960" height="1200"><span class="ver">Ver modelo</span></button><div class="bd"><span class="ct tag">Mesinhas</span><h3>Conjunto de mesinhas</h3><p class="ds">Acabamento amadeirado, formas arredondadas e alturas diferentes.</p><div class="rd"><span class="pr">Consulte o preço</span><button type="button" class="add" data-abre><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>Adicionar</button></div></div></article>
-  </div>
  </div>
 </section>
-
-<section id="showroom">
- <div class="wrap">
-  <div class="cab rv">
-   <span class="tag">O showroom em movimento</span>
-   <h2>Veja de perto <em>antes de escolher.</em></h2>
-   <p class="lado">Cada modelo filmado no showroom da Av. Carlos Gomes, do jeito que você encontra quando chega lá.</p>
-  </div>
-  <div class="videos">
-   <figure class="rv"><div class="ft"><video src="video/sofa-terracota.mp4" poster="video/sofa-terracota-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá terracota em veludo"></video></div><figcaption><b>Sofá terracota</b><a href="https://www.instagram.com/reel/DhF6w_8yMv7/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
-   <figure class="rv"><div class="ft"><video src="video/poltrona-reclinavel.mp4" poster="video/poltrona-reclinavel-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da poltrona reclinável cinza"></video></div><figcaption><b>Poltrona reclinável</b><a href="https://www.instagram.com/reel/DfscJDVFIMX/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
-   <figure class="rv"><div class="ft"><video src="video/recamier-bege.mp4" poster="video/recamier-bege-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do recamier bege"></video></div><figcaption><b>Recamier bege</b><a href="https://www.instagram.com/reel/DhQN8yfqZZh/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
-   <figure class="rv"><div class="ft"><video src="video/poltronas-off-white.mp4" poster="video/poltronas-off-white-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo das poltronas off-white"></video></div><figcaption><b>Poltronas off-white</b><a href="https://www.instagram.com/reel/DhAxMjxOZVm/" target="_blank" rel="noopener">Ver no Instagram</a></figcaption></figure>
-  </div>
- </div>
-</section>
-
-<section id="reforma">
- <div class="wrap reforma">
-  <div class="tx rv">
-   <span class="tag">Reforma de estofados</span>
-   <h2>O sofá de sempre, <em>de cara nova.</em></h2>
-   <p>Além de fabricar, a Casa do Estofado reforma o estofado que você já tem em casa. Mande uma foto dele pelo WhatsApp e receba o orçamento da reforma.</p>
-   <a class="btn btn-es" data-reforma href="https://wa.me/5569984661450" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Orçar a reforma do meu sofá</a>
-  </div>
-  <blockquote class="rv">
-   <p>"Meu sofá reformado ficou perfeito e a entrega foi antes do prazo previsto."</p>
-   <footer class="tag">Avaliação no Google</footer>
-  </blockquote>
- </div>
-</section>
-
-<section id="diferenciais">
- <div class="wrap">
-  <div class="cab rv">
-   <span class="tag">Quem já comprou conta</span>
-   <h2>O que os clientes <em>mais elogiam.</em></h2>
-   <p class="lado">Três coisas que aparecem nas avaliações da loja no Google, nota 4,6 em 63 avaliações.</p>
-  </div>
-  <div class="difs">
-   <article class="rv"><span class="tag">Prazo</span><h3>Entrega antes do combinado</h3><q>a entrega foi antes do prazo previsto</q><p>Quem avaliou conta que o estofado chegou antes da data combinada.</p></article>
-   <article class="rv"><span class="tag">Mão de obra</span><h3>Capricho nas reformas</h3><q>excelente mão de obra em reformas</q><p>Fabricação própria também na hora de reformar o que você já tem.</p></article>
-   <article class="rv"><span class="tag">Preço</span><h3>Preço bom, peça boa</h3><q>Ótimos preços e ótima mercadoria</q><p>Valor justo por peças bem acabadas, do jeito que aparecem no showroom.</p></article>
-  </div>
- </div>
-</section>
-
+<div class="costura" style="background:var(--marfim)" aria-hidden="true"><svg viewBox="0 0 1200 80"><defs><mask id="cm3" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="80"><path class="lin" pathLength="1" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="lin" pathLength="1" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></mask></defs><g mask="url(#cm3)"><path class="pto" d="M0,12 L60,40 L120,12 L180,40 L240,12 L300,40 L360,12 L420,40 L480,12 L540,40 L600,12 L660,40 L720,12 L780,40 L840,12 L900,40 L960,12 L1020,40 L1080,12 L1140,40 L1200,12"/><path class="pto" d="M0,68 L60,40 L120,68 L180,40 L240,68 L300,40 L360,68 L420,40 L480,68 L540,40 L600,68 L660,40 L720,68 L780,40 L840,68 L900,40 L960,68 L1020,40 L1080,68 L1140,40 L1200,68"/></g><g class="bt" data-x="0.05"><circle cx="60" cy="40" r="7.5"/><circle class="fu" cx="57.8" cy="38" r="1.3"/><circle class="fu" cx="62.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.15"><circle cx="180" cy="40" r="7.5"/><circle class="fu" cx="177.8" cy="38" r="1.3"/><circle class="fu" cx="182.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.25"><circle cx="300" cy="40" r="7.5"/><circle class="fu" cx="297.8" cy="38" r="1.3"/><circle class="fu" cx="302.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.35"><circle cx="420" cy="40" r="7.5"/><circle class="fu" cx="417.8" cy="38" r="1.3"/><circle class="fu" cx="422.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.45"><circle cx="540" cy="40" r="7.5"/><circle class="fu" cx="537.8" cy="38" r="1.3"/><circle class="fu" cx="542.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.55"><circle cx="660" cy="40" r="7.5"/><circle class="fu" cx="657.8" cy="38" r="1.3"/><circle class="fu" cx="662.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.65"><circle cx="780" cy="40" r="7.5"/><circle class="fu" cx="777.8" cy="38" r="1.3"/><circle class="fu" cx="782.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.75"><circle cx="900" cy="40" r="7.5"/><circle class="fu" cx="897.8" cy="38" r="1.3"/><circle class="fu" cx="902.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.85"><circle cx="1020" cy="40" r="7.5"/><circle class="fu" cx="1017.8" cy="38" r="1.3"/><circle class="fu" cx="1022.2" cy="42" r="1.3"/></g><g class="bt" data-x="0.95"><circle cx="1140" cy="40" r="7.5"/><circle class="fu" cx="1137.8" cy="38" r="1.3"/><circle class="fu" cx="1142.2" cy="42" r="1.3"/></g></svg></div>
 <section id="visita">
  <div class="wrap">
   <div class="cab rv">
-   <span class="tag">Showroom</span>
-   <h2>Sente, teste e <em>escolha com calma.</em></h2>
-   <p class="lado">O showroom fica na Av. Carlos Gomes, no Centro. Venha conhecer os modelos ao vivo.</p>
+   <span class="rot mono">Visite</span>
+   <h2>Sente antes <em>de decidir.</em></h2>
+   <p class="lado">No showroom da Carlos Gomes dá pra testar o assento e ver o tecido de perto. Quem tem pressa adianta o orçamento pelo WhatsApp.</p>
   </div>
   <div class="visita-g rv">
    <div class="info">
-    <div class="rw"><span class="tag">Endereço</span><p>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO<br>76801-109</p></div>
-    <div class="rw"><span class="tag">Horário</span>
-     <dl class="hr"><dt>Segunda a sexta</dt><dd>8h às 18h</dd><dt>Sábado</dt><dd>8h às 15h</dd><dt>Domingo</dt><dd>Fechado</dd></dl>
-     <p class="aviso">No domingo o showroom descansa. Pelo WhatsApp dá para adiantar o orçamento a qualquer hora.</p>
-    </div>
-    <div class="bts">
-     <a class="btn btn-md" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20do%20Estofado%2C%20Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO" target="_blank" rel="noopener">Como chegar</a>
-     <a class="btn btn-cl" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Falar com a loja</a>
-    </div>
+    <div class="rw"><span class="mono">Endereço</span><p>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO<br>76801-109</p></div>
+    <div class="rw"><span class="mono">WhatsApp</span><a data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+    <div class="rw"><span class="mono">Horário</span><p>Segunda a sexta, das 8h às 18h<br>Sábado, das 8h às 15h<br>Domingo, showroom fechado</p></div>
+    <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20do%20Estofado%2C%20Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO" target="_blank" rel="noopener">Como chegar</a></div>
+   </div>
+   <div class="fotos">
+    <figure class="vid"><div class="ft"><video src="video/sofa-off-white-showroom.mp4" poster="video/sofa-off-white-showroom-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá off-white no showroom da Casa do Estofado"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/Dg7nl84hcP_/" target="_blank" rel="noopener">O showroom</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/sofa-terracota.mp4" poster="video/sofa-terracota-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá terracota em veludo"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhF6w_8yMv7/" target="_blank" rel="noopener">Sofá terracota</a></figcaption></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Casa do Estofado, Av. Carlos Gomes, 1450, Porto Velho" src="https://www.google.com/maps?q=Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO%2C%2076801-109&amp;output=embed"></iframe></div>
   </div>
@@ -492,82 +643,154 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
 </section>
 
 <section class="final">
- <div class="fundo" aria-hidden="true"></div>
  <div class="wrap">
-  <span class="tag">Casa do Estofado · Porto Velho</span>
-  <h2>A sala que você imagina, <em>na medida certa.</em></h2>
+  <span class="mono">Casa do Estofado · Porto Velho</span>
+  <h2>A parede já tem medida. <em>Falta o sofá.</em></h2>
   <div class="bts">
-   <a class="btn btn-md" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento no WhatsApp</a>
+   <a class="btn btn-am" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento no WhatsApp</a>
    <a class="btn btn-cl" href="https://www.instagram.com/casadoestofadopvh/" target="_blank" rel="noopener">Ver o Instagram</a>
   </div>
  </div>
 </section>
 </main>
 
-<footer class="rodape">
+<footer>
  <div class="wrap rod">
-  <a href="#" class="logo" aria-label="Casa do Estofado, voltar ao início"><img src="img/logo.png" alt="Casa do Estofado, fabricação própria" width="620" height="233"></a>
-  <div class="c"><span class="tag">Showroom</span>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO</div>
-  <div class="c"><span class="tag">Horário</span>Seg a sex, 8h às 18h<br>Sábado, 8h às 15h</div>
-  <div class="c c2"><span class="tag">Contato</span><div class="redes"><a data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="WhatsApp da Casa do Estofado"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.instagram.com/casadoestofadopvh/" target="_blank" rel="noopener" aria-label="Instagram da Casa do Estofado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div></div>
-  <div class="ass"><span>© Casa do Estofado · Estofados sob medida e reforma</span><span>Fabricação própria em Porto Velho, RO</span></div>
+  <a href="#" class="logo" aria-label="Casa do Estofado"><img src="img/logo.png" alt="Casa do Estofado, fabricação própria" width="620" height="233" loading="lazy"></a>
+  <div class="c"><span class="mono">Showroom</span>Av. Carlos Gomes, 1450<br>Centro, Porto Velho, RO</div>
+  <div class="c"><span class="mono">Fale com a gente</span><div class="redes"><a data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="WhatsApp da Casa do Estofado"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.instagram.com/casadoestofadopvh/" target="_blank" rel="noopener" aria-label="Instagram da Casa do Estofado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div></div>
+  <div class="c"><span class="mono">Coleções</span>Sofás, poltronas,<br>recamier e mesinhas</div>
+  <div class="ass"><span>© Casa do Estofado · Estofados sob medida e reforma</span><span>Porto Velho · Rondônia</span></div>
  </div>
 </footer>
 
-<a class="wa" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="Chamar a Casa do Estofado no WhatsApp"><span class="bola"><svg viewBox="0 0 24 24" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span class="txt">Orçamento</span></a>
+<a class="wa" data-contato href="https://wa.me/5569984661450" target="_blank" rel="noopener" aria-label="Chamar a Casa do Estofado no WhatsApp"><span class="bola"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span class="txt">Orçamento</span></a>
 
-<button type="button" class="carfix" data-abre-carrinho><span>Ver carrinho e pedir orçamento</span><span class="n" data-n-txt>0 modelos</span></button>
+<button type="button" class="sacfix" data-abre-carrinho><span>Ver carrinho e pedir orçamento</span><span class="n" data-n-txt>0 modelos</span></button>
 
 <div class="veu" id="veu"></div>
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/sofa-terracota.jpg" alt="" width="960" height="1200"></div>
+ <div class="fi"><img id="esc-img" src="img/sofa-off-white.jpg" alt="Foto do modelo" width="720" height="900"></div>
  <form class="cx" id="esc-form">
-  <span class="ct tag" id="esc-cat"></span>
+  <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
+  <p class="pr" id="esc-pr"></p>
   <p class="ds" id="esc-ds"></p>
-  <p class="pr">Consulte o preço</p>
-  <div class="campo"><label class="tag" for="esc-q">Quantidade</label>
-   <div class="qtd"><button type="button" data-q="-1" aria-label="Diminuir">−</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Aumentar">+</button></div>
+  <a class="mono ig" id="esc-ig" href="#" target="_blank" rel="noopener">Ver o modelo no Instagram da loja</a>
+  <div class="campo" id="esc-tam"></div>
+  <div class="campo"><label class="mono" for="esc-q">Quantidade</label>
+   <div class="qtd"><button type="button" data-q="-1" aria-label="Menos uma">−</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Mais uma">+</button></div>
   </div>
-  <p class="obs">Medidas, tecido e cor você combina com a loja no orçamento.</p>
-  <div class="acs"><button type="submit" class="btn btn-es">Adicionar ao carrinho</button></div>
+  <div class="acs"><button type="submit" class="btn btn-esc">Adicionar ao carrinho</button></div>
  </form>
 </div>
 
-<aside class="car" id="car" aria-label="Carrinho" aria-hidden="true">
- <div class="cab-c"><b>Seu carrinho</b><button type="button" class="fecha" data-fecha aria-label="Fechar carrinho"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
- <ul id="car-lista"></ul>
+<aside class="sac" id="sac" aria-label="Carrinho" aria-hidden="true">
+ <div class="cab-s"><b>Seu carrinho</b><button type="button" class="fecha" data-fecha aria-label="Fechar carrinho"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+ <ul id="sac-lista"></ul>
  <div class="pe">
-  <div class="tt"><span id="car-qt">0 modelos</span><span>Valores no orçamento</span></div>
-  <a class="btn btn-md" id="car-env" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento destes modelos</a>
-  <small>A lista inteira vai numa mensagem só para o WhatsApp da loja.</small>
+  <div class="tt"><span id="sac-qt">0 modelos</span><span id="sac-tt"></span></div>
+  <a class="btn btn-am" id="sac-env" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Pedir orçamento destes modelos</a>
+  <small>Medida, tecido e cor você acerta com a loja na conversa.</small>
  </div>
 </aside>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 (function(){
- var WHATSAPP='5569984661450';
- var wa=function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
- document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá, Casa do Estofado! Estava olhando os modelos do showroom no site e queria conversar sobre um estofado.')});
- document.querySelectorAll('[data-reforma]').forEach(function(a){a.href=wa('Olá, Casa do Estofado! Quero orçar a reforma de um estofado. Posso mandar as fotos dele por aqui?')});
- var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- function esc(s){return (s||'').toString().replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ // Contato da loja e fonte do catálogo (pode ser o link CSV de uma planilha do Google publicada na web)
+ var WHATSAPP = '5569984661450';
+ var CATALOGO_URL = 'catalogo.csv';
+ // Departamentos: cada peça entra em um só (coluna linha)
+ var LINHAS = ['Todas','Sofás','Poltronas e cadeiras','Recamier e balanço','Mesinhas'];
+ var CATALOGO_RESERVA = `nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Sofá terracota em veludo,Sofás,Sofás,"Tom terracota marcante, tecido Veludo Lucenna e design moderno.",,,img/sofa-terracota.jpg,https://www.instagram.com/reel/DhF6w_8yMv7/,disponivel
+Sofá cinza claro com pés de madeira,Sofás,Sofás,"Design contemporâneo, tecido cinza claro e pés de madeira.",,,img/sofa-cinza.jpg,https://www.instagram.com/p/DhNpNF_Fs2S/,disponivel
+Sofá off-white,Sofás,Sofás,"Design moderno, encosto capitonê e estofamento em tom off-white.",,,img/sofa-off-white.jpg,https://www.instagram.com/p/Dg0UrAXnKX-/,disponivel
+Sofás fixos marrom,Sofás,Sofás,Conjunto de sofás fixos na cor marrom.,,,img/sofa-marrom.jpg,https://www.instagram.com/reel/DgxgnbjTi5A/,disponivel
+Poltronas azul-petróleo,Poltronas,Poltronas e cadeiras,Par de poltronas de design orgânico e formato arredondado.,,,img/poltronas-azul-petroleo.jpg,https://www.instagram.com/p/Dg-MYg-lrPq/,disponivel
+Poltronas off-white,Poltronas,Poltronas e cadeiras,Conforto e acabamento elegante para relaxar ou receber visitas.,,,img/poltronas-off-white.jpg,https://www.instagram.com/reel/DhAxMjxOZVm/,disponivel
+Poltrona reclinável cinza,Poltronas,Poltronas e cadeiras,"Para montar um cantinho de descanso, em tecido cinza claro.",,,img/poltrona-reclinavel.jpg,https://www.instagram.com/reel/DfscJDVFIMX/,disponivel
+Cadeiras estofadas verde-oliva,Cadeiras,Poltronas e cadeiras,Par de cadeiras com estofado confortável e acabamento em madeira.,,,img/cadeiras-verdes.jpg,https://www.instagram.com/p/Dguwu_bFgsi/,disponivel
+Recamier bege,Recamier,Recamier e balanço,"Linhas retas, tecido bege e almofada cilíndrica. Para quarto, closet, sala ou leitura.",,,img/recamier-bege.jpg,https://www.instagram.com/reel/DhQN8yfqZZh/,disponivel
+Balanço de corda tramada,Balanço,Recamier e balanço,"Estrutura resistente, acabamento em corda tramada e design leve.",,,img/balanco-corda.jpg,https://www.instagram.com/p/DhDV_AGlrub/,disponivel
+Conjunto de mesinhas,Mesinhas,Mesinhas,"Acabamento amadeirado, formas arredondadas e alturas diferentes.",,,img/mesinhas-madeira.jpg,https://www.instagram.com/p/DfnSjqllaN2/,disponivel`;
 
- // filtros: a linha abre a coleção no próprio catálogo
- var grid=document.getElementById('grid'),fl=document.getElementById('fl');
- function filtrar(l){
-  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.filtro===l?'true':'false')});
-  var vis=[];
-  grid.querySelectorAll('.pc').forEach(function(el){var ok=l==='Todas'||el.dataset.linha===l;el.hidden=!ok;if(ok)vis.push(el)});
-  if(!reduz&&vis[0].animate)vis.forEach(function(el,i){el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*50,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
-  if(window.ScrollTrigger)ScrollTrigger.refresh();
+ var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
+ var waPreco = function(n){return wa('Oi! Vi o modelo '+n+' no site da Casa do Estofado. Qual o valor e em quais medidas vocês fazem?')};
+ document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Oi! Vi o site da Casa do Estofado e queria um orçamento.')});
+
+ function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+ function esc(s){return (s||'').toString().replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function parseCSV(txt){
+  txt=txt.replace(/^﻿/,'');
+  var rows=[],row=[],f='',q=false;
+  for(var i=0;i<txt.length;i++){
+   var c=txt[i];
+   if(q){if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+   else{
+    if(c==='"')q=true;
+    else if(c===','){row.push(f);f=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&txt[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+    else f+=c;
+   }
+  }
+  if(f!==''||row.length){row.push(f);rows.push(row)}
+  rows=rows.filter(function(r){return r.some(function(x){return x.trim()!==''})});
+  if(!rows.length)return [];
+  var h=rows.shift().map(norm);
+  return rows.map(function(r){var o={};h.forEach(function(k,j){o[k]=(r[j]||'').trim()});return o});
  }
- fl.addEventListener('click',function(e){var b=e.target.closest('[data-filtro]');if(b)filtrar(b.dataset.filtro)});
- document.querySelectorAll('a[data-linha]').forEach(function(a){
+ function linhasDe(p){return (p.linha||'').split('|').map(norm).filter(Boolean)}
+ function valor(s){var m=(s||'').replace(/\s/g,'').match(/(\d{1,3}(\.\d{3})*|\d+)(,\d{2})?/);if(!m)return null;return parseFloat(m[0].replace(/\./g,'').replace(',','.'))}
+ function reais(n){return 'R$ '+n.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+
+ var grid=document.getElementById('grid'),fl=document.getElementById('fl'),atual='Todas',PECAS={};
+ var icoMais='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>';
+
+ function render(itens){
+  itens=itens.filter(function(p){return p.nome&&norm(p.status)!=='oculto'});
+  grid.innerHTML='';PECAS={};
+  itens.forEach(function(p,i){
+   var id=norm(p.nome).replace(/[^a-z0-9]+/g,'-');PECAS[id]=p;p.id=id;
+   var esg=norm(p.status)==='esgotado';
+   var el=document.createElement('article');
+   el.className='pc'+(esg?' esg':'');el.dataset.id=id;el.dataset.linhas=linhasDe(p).join('|');
+   el.innerHTML='<div class="im" role="button" tabindex="0" aria-label="Ver '+esc(p.nome)+'">'+(p.foto?'<img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nome)+'">':'')+
+    (esg?'<span class="sold mono">Esgotado</span>':'<button type="button" class="qr" data-add="'+id+'">Adicionar ao carrinho '+icoMais+'</button>')+'</div>'+
+    '<div class="bd"><span class="ct mono">'+esc(p.categoria)+'</span><h3>'+esc(p.nome)+'</h3>'+
+    (p.descricao?'<p class="ds">'+esc(p.descricao)+'</p>':'')+(p.tamanhos?'<p class="tm">Tamanhos: '+esc(p.tamanhos)+'</p>':'')+
+    '<div class="rd">'+(p.preco?'<span class="pr">'+esc(p.preco)+'</span>':'<a class="pr cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço</a>')+'<button type="button" class="add" data-add="'+id+'">'+(esg?'Esgotado':icoMais+'Adicionar')+'</button></div></div>';
+   grid.appendChild(el);
+  });
+  fl.innerHTML='';
+  LINHAS.forEach(function(c){
+   var n=c==='Todas'?itens.length:itens.filter(function(p){return linhasDe(p).indexOf(norm(c))>-1}).length;
+   var b=document.createElement('button');b.type='button';b.dataset.linha=c;b.setAttribute('aria-pressed',c===atual?'true':'false');
+   b.innerHTML=esc(c)+'<sup>'+n+'</sup>';b.onclick=function(){filtrar(c)};fl.appendChild(b);
+  });
+  aplicar();
+ }
+ function aplicar(){
+  var vis=0;
+  grid.querySelectorAll('.pc').forEach(function(el){var ok=atual==='Todas'||el.dataset.linhas.split('|').indexOf(norm(atual))>-1;el.style.display=ok?'':'none';if(ok)vis++});
+  var v=grid.querySelector('.vazio');if(v)v.remove();
+  if(!vis){
+   var e=document.createElement('div');e.className='vazio';
+   e.innerHTML='<b>'+esc(atual)+'</b><p>Os modelos dessa coleção estão no showroom. Peça as fotos pelo WhatsApp.</p><a class="btn btn-esc" target="_blank" rel="noopener" href="'+esc(wa('Oi! Queria ver os modelos de '+atual+' da Casa do Estofado.'))+'">Pedir fotos pelo WhatsApp</a>';
+   grid.appendChild(e);
+  }
+ }
+ function filtrar(c){
+  atual=c;
+  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.linha===c?'true':'false')});
+  aplicar();
+  if(!reduz)grid.querySelectorAll('.pc,.vazio').forEach(function(el,i){if(el.style.display==='none')return;el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*40,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
+ }
+ // cada departamento abre a coleção dele no catálogo
+ document.querySelectorAll('[data-linha]').forEach(function(a){
+  if(a.tagName!=='A')return;
   a.addEventListener('click',function(ev){
    ev.preventDefault();filtrar(a.dataset.linha);
    var y=document.getElementById('catalogo').getBoundingClientRect().top+scrollY-70;
@@ -576,93 +799,199 @@ html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
   });
  });
 
- // carrinho guardado no aparelho
- var CHAVE='casa-do-estofado-carrinho',carrinho=[];
+ // carrinho: guardada no aparelho (localStorage)
+ var CHAVE='casa-do-estofado-porto-velho-carrinho',carrinho=[];
  try{carrinho=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){carrinho=[]}
- var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),carEl=document.getElementById('car'),escQ=document.getElementById('esc-q'),atual=null,ultimo=null;
- function abre(el){ultimo=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('.fecha');if(f)setTimeout(function(){f.focus()},60)}
- function fecha(){[escEl,carEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimo&&ultimo.focus)ultimo.focus()}
+ var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),sacEl=document.getElementById('sac');
+ var escForm=document.getElementById('esc-form'),escQ=document.getElementById('esc-q'),escTam=document.getElementById('esc-tam'),pecaAtual=null,ultimoFoco=null;
+
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenhaCarrinho()}
+ function totalPecas(){return carrinho.reduce(function(s,i){return s+i.qtd},0)}
+ function abre(el){ultimoFoco=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('select,input,button');if(f)setTimeout(function(){f.focus()},60)}
+ function fecha(){[escEl,sacEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimoFoco)ultimoFoco.focus()}
  veu.onclick=fecha;
  document.querySelectorAll('[data-fecha]').forEach(function(b){b.onclick=fecha});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
- function total(){return carrinho.reduce(function(s,i){return s+i.qtd},0)}
- function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenha()}
 
- grid.addEventListener('click',function(e){
-  var b=e.target.closest('[data-abre]');if(!b)return;
-  var p=b.closest('.pc');atual=p.dataset;
-  var im=document.getElementById('esc-img');im.src=atual.foto;im.alt=atual.nome;
-  document.getElementById('esc-cat').textContent=atual.linha;
-  document.getElementById('esc-nome').textContent=atual.nome;
-  document.getElementById('esc-ds').textContent=atual.ds;
-  escQ.textContent='1';
+ function opcoesTam(p){
+  var s=(p.tamanhos||'').trim(),m=s.match(/(\d+)\s*(?:ao|a|até|-)\s*(\d+)/i);
+  if(m){var a=+m[1],b=+m[2],r=[];for(var n=a;n<=b;n+=(a%2===0?2:1))r.push(String(n));return r}
+  var l=s.split(/[,;\/]/).map(function(x){return x.trim()}).filter(Boolean);if(l.length>1)return l;
+  var d=linhasDe(p);
+  if(d.indexOf('infantil')>-1)return ['1','2','3','4','6','8','10','12','14','16'];
+  if(d.indexOf('acessorios')>-1)return ['Único'];
+  return ['P','M','G','GG'];
+ }
+ function escolher(id){
+  var p=PECAS[id];if(!p)return;pecaAtual=p;
+  document.getElementById('esc-img').src=p.foto;document.getElementById('esc-img').alt=p.nome;
+  document.getElementById('esc-cat').textContent=p.categoria;
+  document.getElementById('esc-nome').textContent=p.nome;
+  document.getElementById('esc-pr').innerHTML=p.preco?esc(p.preco):'<a class="cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço no WhatsApp</a>';
+  document.getElementById('esc-ds').textContent=p.descricao||'';
+  var ig=document.getElementById('esc-ig');if(p.fonte){ig.href=p.fonte;ig.style.display=''}else ig.style.display='none';
+  escTam.style.display='none';escTam.innerHTML='<input type="hidden" id="esc-t" value="único">';var t=[];
+  if(t.length)escTam.innerHTML='<span class="mono" id="esc-tl">Tamanho</span><div class="tams" role="radiogroup" aria-labelledby="esc-tl">'+t.map(function(s){return '<button type="button" role="radio" aria-checked="false" data-tam="'+esc(s)+'">'+esc(s)+'</button>'}).join('')+'</div><input type="hidden" id="esc-t" value=""><span class="dica" id="esc-aviso">Toque no tamanho. Se não achar o seu, peça no WhatsApp.</span>';
+  escTam.querySelectorAll('[data-tam]').forEach(function(b){b.onclick=function(){escTam.querySelectorAll('[data-tam]').forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');document.getElementById('esc-t').value=b.dataset.tam;var a=document.getElementById('esc-aviso');a.classList.remove('erro');a.textContent='Tamanho '+b.dataset.tam+' escolhido.'}});
+  escQ.value='1';escQ.textContent='1';
   abre(escEl);
- });
- escEl.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){escQ.textContent=Math.max(1,Math.min(20,parseInt(escQ.textContent,10)+parseInt(b.dataset.q,10)))}});
- document.getElementById('esc-form').onsubmit=function(e){
+ }
+ escEl.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var n=Math.max(1,Math.min(20,parseInt(escQ.textContent,10)+parseInt(b.dataset.q,10)));escQ.textContent=n}});
+ escForm.onsubmit=function(e){
   e.preventDefault();
-  var q=parseInt(escQ.textContent,10)||1,p=atual;
-  var ja=carrinho.filter(function(i){return i.id===p.id})[0];
-  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,qtd:q,foto:p.foto});
-  salvar();fecha();
-  var bt=grid.querySelector('.pc[data-id="'+p.id+'"] .add');
-  if(bt){var h=bt.innerHTML;bt.classList.add('ok');bt.textContent='No carrinho';setTimeout(function(){bt.classList.remove('ok');bt.innerHTML=h},1800)}
-  document.querySelectorAll('.carfix,.car-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
+  var tam=document.getElementById('esc-t').value.trim();if(!tam){var av=document.getElementById('esc-aviso');av.textContent='Escolha um tamanho para continuar.';av.classList.add('erro');var b1=escTam.querySelector('[data-tam]');if(b1)b1.focus();return}
+  var q=parseInt(escQ.textContent,10)||1,p=pecaAtual;
+  var ja=carrinho.filter(function(i){return i.id===p.id&&norm(i.tamanho)===norm(tam)})[0];
+  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
+  salvar();fecha();if(window.afunda)window.afunda(p.id);
+  grid.querySelectorAll('[data-add="'+p.id+'"].add').forEach(function(b){b.classList.add('ok');b.innerHTML='No carrinho ✓';setTimeout(function(){b.classList.remove('ok');b.innerHTML=icoMais+'Adicionar'},1800)});
+  document.querySelectorAll('.sacfix,.sac-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
  };
- document.querySelectorAll('[data-abre-carrinho]').forEach(function(b){b.onclick=function(){abre(carEl)}});
+ grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b)return escolher(b.dataset.add);var v=e.target.closest('.im,h3');var c=v&&v.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)});
+ grid.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('im')){e.preventDefault();var c=e.target.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)}});
+ document.querySelectorAll('[data-abre-carrinho]').forEach(function(b){b.onclick=function(){abre(sacEl)}});
 
  function mensagem(){
-  var l=['Olá, Casa do Estofado! Separei estes modelos no site e gostaria de um orçamento:',''];
-  carrinho.forEach(function(i,k){l.push((k+1)+'. '+i.nome+' (quantidade: '+i.qtd+')')});
-  l.push('','Podem me passar valores, opções de tecido e prazo de entrega?');
+  var l=['Oi! Separei estes modelos no site da Casa do Estofado:',''];
+  carrinho.forEach(function(i,k){l.push((k+1)+'. '+i.nome);l.push('   Quantidade: '+i.qtd+' | Preço: '+(i.preco||'a consultar'))});
+  var tt=totalValor();if(tt!==null)l.push('','Total: '+reais(tt));
+  l.push('','Podem me passar o orçamento? Se precisar, mando a medida da parede.');
   return l.join('\n');
  }
- function desenha(){
-  var n=total(),txt=n+(n===1?' modelo':' modelos');
+ function totalValor(){var s=0;for(var k=0;k<carrinho.length;k++){var v=valor(carrinho[k].preco);if(v===null)return null;s+=v*carrinho[k].qtd}return carrinho.length?s:null}
+ function desenhaCarrinho(){
+  var n=totalPecas(),txt=n+(n===1?' modelo':' modelos');
   document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
   document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
   document.body.classList.toggle('tem',n>0);
-  var ul=document.getElementById('car-lista');
-  if(!carrinho.length)ul.innerHTML='<li class="nada">Nenhum modelo separado por enquanto. Toque em Adicionar nos estofados que combinam com a sua casa.</li>';
+  var ul=document.getElementById('sac-lista');
+  if(!carrinho.length){ul.innerHTML='<li class="nada" style="display:block;border:0">Seu carrinho está vazio. Toque em Adicionar nos modelos que você gostou.</li>'}
   else ul.innerHTML=carrinho.map(function(i,k){
-   return '<li><img src="'+esc(i.foto)+'" alt="'+esc(i.nome)+'"><div><h4>'+esc(i.nome)+'</h4><p>Consulte o preço</p><div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Diminuir">−</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Aumentar">+</button></div></div><button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>';
+   return '<li><img src="'+esc(i.foto)+'" alt=""><div><h4>'+esc(i.nome)+'</h4><p>'+(i.preco?esc(i.preco):'Consulte o preço')+'</p>'+
+    '<div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Menos uma">−</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Mais uma">+</button></div></div>'+
+    '<button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>';
   }).join('');
-  document.getElementById('car-qt').textContent=txt;
-  var env=document.getElementById('car-env');
+  document.getElementById('sac-qt').textContent=txt;
+  var tt=totalValor();document.getElementById('sac-tt').textContent=tt!==null?reais(tt):(carrinho.length?'Valores pelo WhatsApp':'');
+  var env=document.getElementById('sac-env');
   env.href=carrinho.length?wa(mensagem()):'#';
   env.style.opacity=carrinho.length?'':'.45';env.style.pointerEvents=carrinho.length?'':'none';
  }
- document.getElementById('car-lista').addEventListener('click',function(e){
+ document.getElementById('sac-lista').addEventListener('click',function(e){
   var m=e.target.closest('[data-mexe]'),t=e.target.closest('[data-tira]');
   if(m){var i=carrinho[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)carrinho.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
   if(t){carrinho.splice(+t.dataset.tira,1);salvar()}
  });
- desenha();
+ desenhaCarrinho();
 
- // vídeos: tocam só quando aparecem na tela
- var vids=document.querySelectorAll('video');
- if(reduz)vids.forEach(function(v){v.removeAttribute('autoplay');v.pause()});
- else if('IntersectionObserver' in window){
-  var vo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=e.target.play();if(p&&p.catch)p.catch(function(){})}})},{threshold:.15});
-  vids.forEach(function(v){vo.observe(v)});
+ var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})
+  .then(function(t){var d=parseCSV(t);if(!d.length)throw new Error('vazio');render(d)})
+  .catch(function(){render(parseCSV(CATALOGO_RESERVA))});
+
+ // revelação ao rolar; sem suporte, tudo aparece
+ var rv=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)||reduz){rv.forEach(function(e){e.classList.add('on')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+ rv.forEach(function(e){io.observe(e)});
+ setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
+})();
+</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+
+<script>
+(function(){
+ var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var grid=document.getElementById('grid');
+ // segunda vista no hover (detalhe ampliado da mesma foto)
+ function v2(){grid.querySelectorAll('.pc .im').forEach(function(im){var i=im.querySelector('img');if(!i||im.querySelector('.v2'))return;var c=i.cloneNode();c.className='v2';c.alt='';c.setAttribute('aria-hidden','true');c.loading='lazy';im.insertBefore(c,i.nextSibling)})}
+ // revelar ao rolar com escalonamento
+ var io='IntersectionObserver' in window&&!reduz?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
+ function marca(el,cls,d){if(el.dataset.mk)return;el.dataset.mk=1;el.classList.add(cls);if(d!=null)el.style.setProperty('--d',d+'s');if(io)io.observe(el);else el.classList.add('on')}
+ function cards(){var k=0;grid.querySelectorAll('.pc').forEach(function(p){if(p.style.display==='none')return;marca(p,'rvi',(k++%4)*0.08)})}
+ new MutationObserver(function(){v2();cards();progresso()}).observe(grid,{childList:true});
+ document.querySelectorAll('.fotos figure,.info,.mapa').forEach(function(e,i){marca(e,'rv2',i*0.08)});
+ document.querySelectorAll('.fotos figure').forEach(function(e){marca(e,'zm')});
+ document.querySelectorAll('.final h2,.final .bts,.indice a').forEach(function(e,i){marca(e,'rv2',(i%3)*0.07)});
+ setTimeout(function(){document.querySelectorAll('.rv2,.zm,.rvi').forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('on')})},2600);
+ // topo encolhe ao rolar
+ var hd=document.querySelector('header');addEventListener('scroll',function(){hd.classList.toggle('min',scrollY>40)},{passive:true});
+ // carrossel: barra de progresso no celular
+ var ar=document.createElement('div');ar.className='arrasta mono';ar.innerHTML='<span>Arraste</span><span class="barra"><i></i></span>';grid.parentNode.insertBefore(ar,grid.nextSibling);
+ var bi=ar.querySelector('i');
+ function progresso(){var m=grid.scrollWidth-grid.clientWidth;var w=grid.clientWidth/Math.max(grid.scrollWidth,1);bi.style.width=(w*100)+'%';bi.style.transform='translateX('+(m>0?grid.scrollLeft/m*(1/w-1)*100:0)+'%)'}
+ grid.addEventListener('scroll',progresso,{passive:true});addEventListener('resize',progresso);
+ // microanimação ao adicionar: a foto voa até o carrinho
+ var origem=null;
+ grid.addEventListener('click',function(e){var b=e.target.closest('[data-add]');if(!b)return;var pc=b.closest('.pc');var im=pc&&pc.querySelector('.im img');origem={r:(im||b).getBoundingClientRect(),src:im?im.currentSrc||im.src:''}},true);
+ function total(){var e=document.querySelector('[data-n]');return e?parseInt(e.textContent,10)||0:0}
+ var form=document.getElementById('esc-form');var antes=0;
+ form.addEventListener('submit',function(){antes=total()},true);
+ form.addEventListener('submit',function(){setTimeout(function(){if(total()<=antes||!origem)return;
+  var alvo=[].slice.call(document.querySelectorAll('.sac-bt,.sacfix')).filter(function(x){var r=x.getBoundingClientRect();return r.width>0&&getComputedStyle(x).display!=='none'})[0];
+  if(!alvo||reduz)return;
+  alvo.querySelectorAll('.n').forEach(function(n){n.classList.remove('pula');void n.offsetWidth;n.classList.add('pula')});
+  var a=alvo.getBoundingClientRect(),o=origem.r;var v=document.createElement('div');v.className='voa';v.innerHTML=origem.src?'<img src="'+origem.src+'" alt="">':'';document.body.appendChild(v);
+  var x0=o.left+o.width/2-23,y0=o.top+o.height/2-23,x1=a.left+a.width/2-23,y1=a.top+a.height/2-23;
+  var an=v.animate([{transform:'translate('+x0+'px,'+y0+'px) scale(1.6)',opacity:0},{transform:'translate('+x0+'px,'+(y0-30)+'px) scale(1.4)',opacity:1,offset:.18},{transform:'translate('+((x0+x1)/2)+'px,'+(Math.min(y0,y1)-90)+'px) scale(1)',opacity:1,offset:.6},{transform:'translate('+x1+'px,'+y1+'px) scale(.35)',opacity:.2}],{duration:900,easing:'cubic-bezier(.5,0,.3,1)'});
+  v.style.left='0';v.style.top='0';an.onfinish=function(){v.remove()};
+ },30)});
+ // carrinho: itens entram em sequência
+ var sac=document.getElementById('sac');
+ new MutationObserver(function(){if(!sac.classList.contains('on')||reduz)return;sac.querySelectorAll('li').forEach(function(li,i){li.animate([{opacity:0,transform:'translateX(24px)'},{opacity:1,transform:'none'}],{duration:500,delay:120+i*60,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})})}).observe(sac,{attributes:true,attributeFilter:['class']});
+ v2();cards();progresso();
+})();
+</script>
+<style>
+/* costura de capitonê: o fio se desenha ao rolar e os botões vão sendo pregados */
+.costura{position:relative;overflow:hidden;height:clamp(56px,6vw,84px);display:flex;align-items:center;pointer-events:none}
+.costura svg{flex:none;width:max(100%,780px);height:auto;margin-left:50%;transform:translateX(-50%);display:block}
+.costura .lin{fill:none;stroke:#fff;stroke-width:10;stroke-dasharray:1;stroke-dashoffset:1}
+.costura .pto{fill:none;stroke:#b07a43;stroke-width:2.6;stroke-dasharray:9 7;stroke-linecap:round}
+.costura .bt circle{fill:#0e4540}
+.costura .bt .fu{fill:#e6b98a}
+.costura .bt{transform-box:fill-box;transform-origin:center;opacity:0;transform:scale(.2);transition:opacity .35s ease,transform .5s cubic-bezier(.3,1.6,.5,1)}
+.costura .bt.on{opacity:1;transform:none}
+.sem-mov .costura .lin{stroke-dashoffset:0}.sem-mov .costura .bt{opacity:1;transform:none}
+/* almofada afunda no card ao adicionar, e ganha um botão de capitonê */
+.pc .im{transform-origin:50% 100%}
+@media (prefers-reduced-motion:no-preference){.pc .im.afunda{animation:afunda .75s cubic-bezier(.3,.7,.3,1)}}
+@keyframes afunda{0%{transform:none}30%{transform:scale(1.025,.92)}62%{transform:scale(.995,1.015)}100%{transform:none}}
+.pregado{position:absolute;right:12px;top:12px;z-index:3;display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:999px;background:var(--marfim);color:var(--tinta);font-size:13px;font-weight:600;pointer-events:none}
+.pregado svg{width:28px;height:28px}
+@media (prefers-reduced-motion:no-preference){.pregado.bate{animation:prega .6s cubic-bezier(.3,1.5,.5,1) both}}
+@keyframes prega{0%{opacity:0;transform:scale(.3)}100%{opacity:1;transform:none}}
+</style>
+<script>
+(function(){
+ var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var cs=[].slice.call(document.querySelectorAll('.costura'));
+ if(reduz){document.documentElement.classList.add('sem-mov')}
+ else if(cs.length){
+  var dados=cs.map(function(c){return {c:c,l:[].slice.call(c.querySelectorAll('.lin')),b:[].slice.call(c.querySelectorAll('.bt')).map(function(g){return [g,parseFloat(g.getAttribute('data-x'))]})}}),pend=false;
+  function desenha(){pend=false;var vh=innerHeight;dados.forEach(function(d){var r=d.c.getBoundingClientRect();if(r.bottom<-60||r.top>vh+60)return;var p=Math.max(0,Math.min(1,(vh-r.top)/(vh*.7)));var o=(1-p).toFixed(3);d.l.forEach(function(l){l.style.strokeDashoffset=o});d.b.forEach(function(b){b[0].classList.toggle('on',p>=b[1]+.02)})})}
+  addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(desenha)}},{passive:true});
+  addEventListener('resize',desenha);desenha();
  }
-
- // movimento: GSAP só acrescenta, o conteúdo já está visível sem ele
- if(reduz||!window.gsap)return;
- gsap.registerPlugin(ScrollTrigger);
- gsap.from('.hero h1 .ln>span',{yPercent:105,duration:1.15,ease:'power4.out',stagger:.12});
- gsap.from('.hero .tag,.hero-tx p,.hero-tx .bts',{opacity:0,y:18,duration:.9,ease:'power2.out',delay:.4,stagger:.1});
- gsap.from('.hero-vd .moldura',{clipPath:'inset(100% 0 0 0)',duration:1.4,ease:'expo.inOut',delay:.2});
- gsap.from('.hero-vd .selo',{opacity:0,x:-20,duration:.9,delay:1.1,ease:'power2.out'});
- gsap.to('.hero-vd video',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
- gsap.utils.toArray('.rv').forEach(function(el){
-  gsap.from(el,{opacity:0,y:34,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
- });
- gsap.to('.final .fundo',{yPercent:8,ease:'none',scrollTrigger:{trigger:'.final',start:'top bottom',end:'bottom top',scrub:true}});
- document.querySelectorAll('[data-conta]').forEach(function(el){
-  var alvo=parseFloat(el.dataset.conta),dec=+(el.dataset.dec||0),o={v:0};
-  gsap.to(o,{v:alvo,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 95%',once:true},onUpdate:function(){el.textContent=o.v.toFixed(dec).replace('.',',')}});
- });
+ var BOTAO='<svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#0e4540"/><path d="M14 3v6M14 19v6M3 14h6M19 14h6" stroke="#e6b98a" stroke-width="1.4" stroke-dasharray="2 2"/><circle cx="14" cy="14" r="4" fill="#e6b98a"/></svg>';
+ window.afunda=function(id){
+  document.querySelectorAll('#grid .pc[data-id="'+id+'"] .im').forEach(function(im){
+   im.classList.remove('afunda');void im.offsetWidth;im.classList.add('afunda');
+   var f=im.querySelector('.pregado');if(f)f.remove();
+   f=document.createElement('span');f.className='pregado bate';f.setAttribute('aria-hidden','true');f.innerHTML=BOTAO+'No carrinho';im.appendChild(f);
+  });
+ };
+ // cabe na sua sala: só pede a medida da parede e manda pro WhatsApp
+ var cm=document.getElementById('sala-cm'),o=document.getElementById('sala-o'),w=document.getElementById('sala-wa'),mod=document.getElementById('sala-mod'),cx=document.querySelector('.sala-cx');
+ var amb='Sala';
+ document.querySelectorAll('.amb button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.amb button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');amb=b.textContent;atu()}});
+ function atu(){var v=parseInt(cm.value,10),m=(v/100).toFixed(2).replace('.',',');o.textContent=m;cx.style.setProperty('--f',(.3+.7*(v-150)/450).toFixed(3));
+  var t='Oi! Vi o site da Casa do Estofado. A parede '+(amb==='Sala'?'da sala':amb==='Quarto'?'do quarto':amb==='Varanda'?'da varanda':'do escritório')+' onde quero colocar o móvel mede '+m+' m.';
+  t+=mod.value?' Gostei do modelo '+mod.value+'. Que tamanho fica bom nesse espaço e qual o orçamento?':' Que tamanho de sofá fica bom nesse espaço e qual o orçamento?';
+  w.href='https://wa.me/5569984661450?text='+encodeURIComponent(t)}
+ if(cm){cm.addEventListener('input',atu);mod.addEventListener('change',atu);atu()}
+ var rf=document.getElementById('reforma-wa');if(rf)rf.href='https://wa.me/5569984661450?text='+encodeURIComponent('Oi! Queria orçar a reforma do meu estofado. Vou mandar a foto dele aqui.');
 })();
 </script>
 </body></html>

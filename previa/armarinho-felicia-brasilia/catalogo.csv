@@ -1,17 +1,17 @@
-﻿nome,linha,preco,foto,fonte
-Fio Policromia 400 m,Linhas e fios,,img/fio-policromia.jpg,https://www.instagram.com/reel/DgIXYS-IpdZ/
-Kit Amigurumi Natal 2026,Linhas e fios,,img/kit-amigurumi-natal.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/
-Tecidos de Natal,Linhas e fios,,img/tecidos-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Toalha de mesa natalina,Casa e mesa,,img/toalha-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Lugar americano dupla face,Casa e mesa,,img/lugar-americano.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Almofada Feliz Natal,Casa e mesa,,img/almofada-feliz-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Tapete natalino,Casa e mesa,,img/tapete-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Louças de Natal,Casa e mesa,,img/loucas-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/
-Enfeite de porta,Enfeites de Natal,,img/enfeite-porta.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Balão Feliz Natal,Enfeites de Natal,,img/balao-feliz-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/
-Árvore de Natal,Enfeites de Natal,,img/arvore-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/
-Vaso decorativo,Enfeites de Natal,,img/vaso-decorativo.jpg,https://www.instagram.com/reel/DgNghBPIPfH/
-Anjo decorativo,Papais Noéis e cia,,img/anjo.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/
-Papai Noel prata,Papais Noéis e cia,,img/noel-prata.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/
-Boneco de neve,Papais Noéis e cia,,img/boneco-neve.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/
-Vila de Natal,Papais Noéis e cia,,img/vila-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Fio Policromia 400 m,Fios,Linhas e fios,"Cordão multicolor com 400 metros, em diversas cores.",,,img/fio-policromia.jpg,https://www.instagram.com/reel/DgIXYS-IpdZ/,disponivel
+Kit Amigurumi Natal 2026,Kits,Linhas e fios,Kit Círculo para fazer bichinhos de Natal no crochê.,,,img/kit-amigurumi-natal.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/,disponivel
+Tecidos de Natal,Tecidos,Linhas e fios,Estampas natalinas para costura e artesanato.,,,img/tecidos-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Toalha de mesa natalina,Mesa,Casa e mesa,"Vermelha, com árvores bordadas na barra.",,,img/toalha-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Lugar americano dupla face,Mesa,Casa e mesa,Estampa floral com clima de Natal.,,,img/lugar-americano.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Almofada Feliz Natal,Casa,Casa e mesa,Capa com estampa dourada.,,,img/almofada-feliz-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Tapete natalino,Casa,Casa e mesa,"Estampa de renas, bengalas e flocos.",,,img/tapete-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Louças de Natal,Mesa,Casa e mesa,"Bules, canecas e potes com tema natalino.",,,img/loucas-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/,disponivel
+Enfeite de porta,Decoração,Enfeites de Natal,"Pinhas, frutinhas vermelhas e laço.",,,img/enfeite-porta.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Balão Feliz Natal,Decoração,Enfeites de Natal,Letreiro metalizado vermelho.,,,img/balao-feliz-natal.jpg,https://www.instagram.com/reel/DhQqX8YIQpR/,disponivel
+Árvore de Natal,Decoração,Enfeites de Natal,Árvores e bolas para montar a sua.,,,img/arvore-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/,disponivel
+Vaso decorativo,Decoração,Enfeites de Natal,Vaso para plantas com vilarejo esculpido.,,,img/vaso-decorativo.jpg,https://www.instagram.com/reel/DgNghBPIPfH/,disponivel
+Anjo decorativo,Figuras,Papais Noéis e cia,Vestido dourado e asas de pluma.,,,img/anjo.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/,disponivel
+Papai Noel prata,Figuras,Papais Noéis e cia,"De pé, com roupa prata e branca.",,,img/noel-prata.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/,disponivel
+Boneco de neve,Figuras,Papais Noéis e cia,De gorro e cachecol vermelho.,,,img/boneco-neve.jpg,https://www.instagram.com/reel/Df2Yj8xouhY/,disponivel
+Vila de Natal,Figuras,Papais Noéis e cia,Casinhas e cenários para montar em casa.,,,img/vila-natal.jpg,https://www.instagram.com/reel/Dgc9TxgIT60/,disponivel

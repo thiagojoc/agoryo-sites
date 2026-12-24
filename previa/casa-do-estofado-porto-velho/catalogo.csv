@@ -1,12 +1,12 @@
-nome,linha,preco,foto,fonte
-Sofá terracota em veludo,Sofás,,img/sofa-terracota.jpg,https://www.instagram.com/reel/DhF6w_8yMv7/
-Sofá cinza claro com pés de madeira,Sofás,,img/sofa-cinza.jpg,https://www.instagram.com/p/DhNpNF_Fs2S/
-Sofá off-white,Sofás,,img/sofa-off-white.jpg,https://www.instagram.com/p/Dg0UrAXnKX-/
-Sofás fixos marrom,Sofás,,img/sofa-marrom.jpg,https://www.instagram.com/reel/DgxgnbjTi5A/
-Poltronas azul-petróleo,Poltronas e cadeiras,,img/poltronas-azul-petroleo.jpg,https://www.instagram.com/p/Dg-MYg-lrPq/
-Poltronas off-white,Poltronas e cadeiras,,img/poltronas-off-white.jpg,https://www.instagram.com/reel/DhAxMjxOZVm/
-Poltrona reclinável cinza,Poltronas e cadeiras,,img/poltrona-reclinavel.jpg,https://www.instagram.com/reel/DfscJDVFIMX/
-Cadeiras estofadas verde-oliva,Poltronas e cadeiras,,img/cadeiras-verdes.jpg,https://www.instagram.com/p/Dguwu_bFgsi/
-Recamier bege,Recamier e balanço,,img/recamier-bege.jpg,https://www.instagram.com/reel/DhQN8yfqZZh/
-Balanço de corda tramada,Recamier e balanço,,img/balanco-corda.jpg,https://www.instagram.com/p/DhDV_AGlrub/
-Conjunto de mesinhas,Mesinhas,,img/mesinhas-madeira.jpg,https://www.instagram.com/p/DfnSjqllaN2/
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Sofá terracota em veludo,Sofás,Sofás,"Tom terracota marcante, tecido Veludo Lucenna e design moderno.",,,img/sofa-terracota.jpg,https://www.instagram.com/reel/DhF6w_8yMv7/,disponivel
+Sofá cinza claro com pés de madeira,Sofás,Sofás,"Design contemporâneo, tecido cinza claro e pés de madeira.",,,img/sofa-cinza.jpg,https://www.instagram.com/p/DhNpNF_Fs2S/,disponivel
+Sofá off-white,Sofás,Sofás,"Design moderno, encosto capitonê e estofamento em tom off-white.",,,img/sofa-off-white.jpg,https://www.instagram.com/p/Dg0UrAXnKX-/,disponivel
+Sofás fixos marrom,Sofás,Sofás,Conjunto de sofás fixos na cor marrom.,,,img/sofa-marrom.jpg,https://www.instagram.com/reel/DgxgnbjTi5A/,disponivel
+Poltronas azul-petróleo,Poltronas,Poltronas e cadeiras,Par de poltronas de design orgânico e formato arredondado.,,,img/poltronas-azul-petroleo.jpg,https://www.instagram.com/p/Dg-MYg-lrPq/,disponivel
+Poltronas off-white,Poltronas,Poltronas e cadeiras,Conforto e acabamento elegante para relaxar ou receber visitas.,,,img/poltronas-off-white.jpg,https://www.instagram.com/reel/DhAxMjxOZVm/,disponivel
+Poltrona reclinável cinza,Poltronas,Poltronas e cadeiras,"Para montar um cantinho de descanso, em tecido cinza claro.",,,img/poltrona-reclinavel.jpg,https://www.instagram.com/reel/DfscJDVFIMX/,disponivel
+Cadeiras estofadas verde-oliva,Cadeiras,Poltronas e cadeiras,Par de cadeiras com estofado confortável e acabamento em madeira.,,,img/cadeiras-verdes.jpg,https://www.instagram.com/p/Dguwu_bFgsi/,disponivel
+Recamier bege,Recamier,Recamier e balanço,"Linhas retas, tecido bege e almofada cilíndrica. Para quarto, closet, sala ou leitura.",,,img/recamier-bege.jpg,https://www.instagram.com/reel/DhQN8yfqZZh/,disponivel
+Balanço de corda tramada,Balanço,Recamier e balanço,"Estrutura resistente, acabamento em corda tramada e design leve.",,,img/balanco-corda.jpg,https://www.instagram.com/p/DhDV_AGlrub/,disponivel
+Conjunto de mesinhas,Mesinhas,Mesinhas,"Acabamento amadeirado, formas arredondadas e alturas diferentes.",,,img/mesinhas-madeira.jpg,https://www.instagram.com/p/DfnSjqllaN2/,disponivel
