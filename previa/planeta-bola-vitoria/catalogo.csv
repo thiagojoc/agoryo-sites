@@ -1,8 +1,8 @@
-﻿nome,linha,preco,foto,fonte
-Faixa de jiu-jitsu,Faixas,,img/faixas-jiu-jitsu.jpg,https://www.instagram.com/p/DhSm04aSywa/
-Faixa de judô,Faixas,,img/faixas-judo.jpg,https://www.instagram.com/p/DhSmnCuyoTn/
-Kimoninho baby,Kimonos e calças,,img/kimoninho-baby.jpg,https://www.instagram.com/p/DDMysMhOqpX/
-Calça Shiroi,Kimonos e calças,,img/calca-shiroi.jpg,https://www.instagram.com/p/DC6k1IcOE_I/
-Bermuda KTN Combate,Bermudas de luta,,img/bermuda-ktn-combate.jpg,https://www.instagram.com/p/DDJndCqOWH7/
-Bermuda Katana,Bermudas de luta,,img/bermuda-katana.jpg,https://www.instagram.com/p/DDuwIFGSWsG/
-Luva Pretorian,Luvas,,img/luva-pretorian.jpg,https://www.instagram.com/p/DDwVtTcuj08/
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status,cores
+Faixa de jiu-jitsu,Faixa,Faixas,"Todas as cores, vários tamanhos. Qualidade e resistência pro tatame.",,"A1;Outro, combino no WhatsApp",img/faixas-jiu-jitsu.jpg,https://www.instagram.com/p/DhSm04aSywa/,disponivel,Branca|Amarela|Laranja|Verde|Azul|Roxa|Marrom|Preta
+Faixa de judô,Faixa,Faixas,"Algodão encorpado que não desbota e não encolhe, no padrão do judô.",,"M4;Outro, combino no WhatsApp",img/faixas-judo.jpg,https://www.instagram.com/p/DhSmnCuyoTn/,disponivel,Laranja|Amarela|Amarela com ponta azul|Azul|Cinza|Branca com ponta cinza
+Kimoninho baby,Kimono infantil,Kimonos e calças,"Kimono infantil rosa com faixa preta, pro primeiro treino.",,,img/kimoninho-baby.jpg,https://www.instagram.com/p/DDMysMhOqpX/,disponivel,
+Calça Shiroi,Calça de kimono,Kimonos e calças,Calça de kimono Shiroi na cor azul.,,,img/calca-shiroi.jpg,https://www.instagram.com/p/DC6k1IcOE_I/,disponivel,
+Bermuda KTN Combate,Bermuda,Bermudas de luta,"Estampada, pra luta e treino.",,,img/bermuda-ktn-combate.jpg,https://www.instagram.com/p/DDJndCqOWH7/,disponivel,Preta|Branca
+Bermuda Katana,Bermuda,Bermudas de luta,"Estampa Katana, em modelo claro e escuro.",,,img/bermuda-katana.jpg,https://www.instagram.com/p/DDuwIFGSWsG/,disponivel,Escura|Clara
+Luva Pretorian,Luva,Luvas,Luva preta com detalhes em rosa.,,,img/luva-pretorian.jpg,https://www.instagram.com/p/DDwVtTcuj08/,disponivel,
