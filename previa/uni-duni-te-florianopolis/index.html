@@ -180,7 +180,7 @@ footer{background:#1d2a40;color:#dfe4ee;padding:56px 0 40px;font-size:14px}
 .wa .bola{width:26px;height:26px;border-radius:50%;background:#25d366;display:grid;place-items:center}
 .wa .bola svg{width:15px;height:15px;fill:#fff}
 
-/* sacola */
+/* carrinho */
 .top .acoes{gap:10px;align-items:center}
 .sac-bt{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#f5f1e9;font-size:14px;transition:border-color .25s,color .25s}
 .sac-bt:hover{border-color:#fff;color:#fff}
@@ -507,7 +507,7 @@ header.min .logo img{height:38px}
    <a href="#catalogo">Brinquedos</a><a href="#departamentos">Coleções</a><a href="#visita">Visite</a>
   </nav>
   <a href="#" class="logo" aria-label="Uni Duni Tê, início"><img src="img/logo.png" alt="Uni Duni Tê"></a>
-  <div class="acoes"><button type="button" class="sac-bt" data-abre-sacola aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="txt">Carrinho</span> <span class="n" data-n>0</span></button><a class="btn btn-am" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+  <div class="acoes"><button type="button" class="sac-bt" data-abre-carrinho aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="txt">Carrinho</span> <span class="n" data-n>0</span></button><a class="btn btn-am" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
  </div>
 </header>
 
@@ -648,7 +648,7 @@ header.min .logo img{height:38px}
 
 <a class="wa" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener" aria-label="Chamar a Uni Duni Tê no WhatsApp"><span class="bola"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span class="txt">WhatsApp</span></a>
 
-<button type="button" class="sacfix" data-abre-sacola><span>Ver carrinho e enviar</span><span class="n" data-n-txt>0 itens</span></button>
+<button type="button" class="sacfix" data-abre-carrinho><span>Ver carrinho e enviar</span><span class="n" data-n-txt>0 itens</span></button>
 
 <div class="veu" id="veu"></div>
 
@@ -799,14 +799,14 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
   });
  });
 
- // sacola: guardada no aparelho (localStorage)
- var CHAVE='uni-duni-te-carrinho',sacola=[];
- try{sacola=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){sacola=[]}
+ // carrinho: guardada no aparelho (localStorage)
+ var CHAVE='uni-duni-te-carrinho',carrinho=[];
+ try{carrinho=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){carrinho=[]}
  var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),sacEl=document.getElementById('sac');
  var escForm=document.getElementById('esc-form'),escQ=document.getElementById('esc-q'),escTam=document.getElementById('esc-tam'),pecaAtual=null,ultimoFoco=null;
 
- function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(sacola))}catch(e){}desenhaSacola()}
- function totalPecas(){return sacola.reduce(function(s,i){return s+i.qtd},0)}
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(carrinho))}catch(e){}desenhaSacola()}
+ function totalPecas(){return carrinho.reduce(function(s,i){return s+i.qtd},0)}
  function abre(el){ultimoFoco=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('select,input,button');if(f)setTimeout(function(){f.focus()},60)}
  function fecha(){[escEl,sacEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimoFoco)ultimoFoco.focus()}
  veu.onclick=fecha;
@@ -841,46 +841,46 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
   e.preventDefault();
   var tam=document.getElementById('esc-t').value.trim();if(!tam){var av=document.getElementById('esc-aviso');av.textContent='Escolha um tamanho para continuar.';av.classList.add('erro');var b1=escTam.querySelector('[data-tam]');if(b1)b1.focus();return}
   var q=parseInt(escQ.textContent,10)||1,p=pecaAtual;
-  var ja=sacola.filter(function(i){return i.id===p.id&&norm(i.tamanho)===norm(tam)})[0];
-  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else sacola.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
+  var ja=carrinho.filter(function(i){return i.id===p.id&&norm(i.tamanho)===norm(tam)})[0];
+  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
   salvar();fecha();
   grid.querySelectorAll('[data-add="'+p.id+'"].add').forEach(function(b){b.classList.add('ok');b.innerHTML='No carrinho ✓';setTimeout(function(){b.classList.remove('ok');b.innerHTML=icoMais+'Adicionar'},1800)});
   document.querySelectorAll('.sacfix,.sac-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
  };
  grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b)return escolher(b.dataset.add);var v=e.target.closest('.im,h3');var c=v&&v.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)});
  grid.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('im')){e.preventDefault();var c=e.target.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)}});
- document.querySelectorAll('[data-abre-sacola]').forEach(function(b){b.onclick=function(){abre(sacEl)}});
+ document.querySelectorAll('[data-abre-carrinho]').forEach(function(b){b.onclick=function(){abre(sacEl)}});
 
  function mensagem(){
   var l=['Olá! Montei meu pedido no site da Uni Duni Tê:',''];
-  sacola.forEach(function(i,k){l.push((k+1)+'. '+i.nome);l.push('   Quantidade: '+i.qtd+' | Preço: '+(i.preco||'a consultar'))});
+  carrinho.forEach(function(i,k){l.push((k+1)+'. '+i.nome);l.push('   Quantidade: '+i.qtd+' | Preço: '+(i.preco||'a consultar'))});
   var tt=totalValor();if(tt!==null)l.push('','Total: '+reais(tt));
   l.push('','Pode confirmar se tem na loja e como faço para pagar e retirar?');
   return l.join('\n');
  }
- function totalValor(){var s=0;for(var k=0;k<sacola.length;k++){var v=valor(sacola[k].preco);if(v===null)return null;s+=v*sacola[k].qtd}return sacola.length?s:null}
+ function totalValor(){var s=0;for(var k=0;k<carrinho.length;k++){var v=valor(carrinho[k].preco);if(v===null)return null;s+=v*carrinho[k].qtd}return carrinho.length?s:null}
  function desenhaSacola(){
   var n=totalPecas(),txt=n+(n===1?' item':' itens');
   document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
   document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
   document.body.classList.toggle('tem',n>0);
   var ul=document.getElementById('sac-lista');
-  if(!sacola.length){ul.innerHTML='<li class="nada" style="display:block;border:0">Seu carrinho está vazio. Toque em Adicionar nos brinquedos que você gostou.</li>'}
-  else ul.innerHTML=sacola.map(function(i,k){
+  if(!carrinho.length){ul.innerHTML='<li class="nada" style="display:block;border:0">Seu carrinho está vazio. Toque em Adicionar nos brinquedos que você gostou.</li>'}
+  else ul.innerHTML=carrinho.map(function(i,k){
    return '<li><img src="'+esc(i.foto)+'" alt=""><div><h4>'+esc(i.nome)+'</h4><p>'+(i.preco?esc(i.preco):'Consulte o preço')+'</p>'+
     '<div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Menos uma">−</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Mais uma">+</button></div></div>'+
     '<button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>';
   }).join('');
   document.getElementById('sac-qt').textContent=txt;
-  var tt=totalValor();document.getElementById('sac-tt').textContent=tt!==null?reais(tt):(sacola.length?'Valores pelo WhatsApp':'');
+  var tt=totalValor();document.getElementById('sac-tt').textContent=tt!==null?reais(tt):(carrinho.length?'Valores pelo WhatsApp':'');
   var env=document.getElementById('sac-env');
-  env.href=sacola.length?wa(mensagem()):'#';
-  env.style.opacity=sacola.length?'':'.45';env.style.pointerEvents=sacola.length?'':'none';
+  env.href=carrinho.length?wa(mensagem()):'#';
+  env.style.opacity=carrinho.length?'':'.45';env.style.pointerEvents=carrinho.length?'':'none';
  }
  document.getElementById('sac-lista').addEventListener('click',function(e){
   var m=e.target.closest('[data-mexe]'),t=e.target.closest('[data-tira]');
-  if(m){var i=sacola[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)sacola.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
-  if(t){sacola.splice(+t.dataset.tira,1);salvar()}
+  if(m){var i=carrinho[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)carrinho.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
+  if(t){carrinho.splice(+t.dataset.tira,1);salvar()}
  });
  desenhaSacola();
 
