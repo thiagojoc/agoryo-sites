@@ -1,262 +1,986 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uni Duni Tê · Brinquedos educativos em Florianópolis</title>
-<meta name="description" content="Uni Duni Tê: brinquedos educativos e de madeira, jogos e materiais de alfabetização no Estreito, em Florianópolis. Nota 4,8 no Google. Catálogo no WhatsApp.">
-<meta name="robots" content="noindex">
+<title>Uni Duni Tê · Brinquedos educativos em Florianópolis, SC</title>
+<meta name="description" content="Uni Duni Tê: brinquedos educativos e de madeira, jogos e cartas no Estreito, em Florianópolis. Veja os brinquedos e monte seu pedido no WhatsApp.">
+<meta name="robots" content="noindex"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <meta name="theme-color" content="#fff8ec">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%23e5573f'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23fff8ec'%3EU%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff8ec;--ink:#22314a;--g:#8a8f99;--acc:#e5573f;--sun:#ffd977;--line:rgba(34,49,74,.14);--tint:#dfe2e8}
+:root{
+ --verde:#22314a;--verde2:#2f4566;--salvia:#5d6f8c;--marfim:#fff8ec;--areia:#f6ead3;--tinta:#1d2638;--cinza:#66708a;--amarelo:#ffd977;--coral:#e5573f;
+ --linha:rgba(34,49,74,.15);--linhac:rgba(255,248,236,.22);
+ --w:1320px;--pad:clamp(20px,4vw,56px);
+ --serif:'Baloo 2',system-ui,sans-serif;--sans:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'Nunito',system-ui,sans-serif;--rot:'Nunito',system-ui,sans-serif;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-html{overflow-x:hidden}
-body{background:var(--bg);color:var(--ink);font-family:'Nunito',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+body{background:var(--marfim);color:var(--tinta);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.serif{font-family:'DM Serif Display',serif;font-weight:400;letter-spacing:-.02em}
-.serif i{font-style:italic;color:var(--acc)}
-.k{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);font-weight:800;display:inline-flex;align-items:center;gap:12px;margin-bottom:26px}
-.k:before{content:'';width:10px;height:10px;border-radius:3px;background:var(--acc);transform:rotate(45deg)}
-/* faixa */
-.pv{font-size:12.5px;text-align:center;padding:10px 5vw;color:var(--g);border-bottom:1px solid var(--line);letter-spacing:.02em}
-.pv b{color:var(--ink);font-weight:700}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:relative;z-index:20}
-.lg{font-family:'DM Serif Display',serif;font-size:26px;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
-.lg i{color:var(--acc)}
-.lg svg{width:30px;height:30px}
-.nl{display:flex;gap:30px;font-size:14px;font-weight:700}
-.nl a{opacity:.7;transition:opacity .2s}.nl a:hover{opacity:1}
-.btn{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--ink);padding:14px 26px;border-radius:999px;font-weight:800;font-size:15px;transition:background .3s,color .3s,transform .3s,border-color .3s;min-height:48px}
-.btn:hover{background:var(--ink);color:var(--bg)}
-.btn.f{background:var(--acc);border-color:var(--acc);color:#fff}.btn.f:hover{background:var(--ink);border-color:var(--ink)}
-.btn.s{padding:10px 18px;font-size:14px;min-height:42px}
-/* hero */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:4vw;align-items:center;padding:40px 5vw 100px;min-height:min(calc(100vh - 110px),900px);position:relative}
-.hero h1{font-size:clamp(56px,8.6vw,156px);line-height:.9;letter-spacing:-.035em}
-.hero h1 .w{display:inline-block}
-.hero p{max-width:480px;font-size:18.5px;color:#4b5770;margin-top:30px}
-.hero .ac{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.play{position:relative;width:100%;max-width:560px;aspect-ratio:1/1;justify-self:center;cursor:pointer}
-.play .fl{position:absolute;left:4%;right:4%;bottom:0;height:2px;background:var(--ink);border-radius:2px}
-.b{position:absolute;will-change:transform}
-.b svg{width:100%;height:100%;display:block;overflow:visible}
-.hint{position:absolute;right:0;bottom:-34px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g);font-weight:700}
-/* números */
-.nums{padding:120px 5vw;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.st{padding:10px 3vw 10px 0;border-right:1px solid var(--line)}
-.st+.st{padding-left:3vw}
-.st:last-child{border-right:0}
-.st b{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(84px,11vw,190px);line-height:.85;letter-spacing:-.04em;display:block}
-.st b.tx{font-size:clamp(54px,6vw,104px);font-style:italic;color:var(--acc);line-height:1.05;padding-top:.2em}
-.st>span{display:block;margin-top:16px;color:var(--g);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
-.st .dot{display:inline-block;width:.16em;height:.16em;background:var(--acc);border-radius:50%;margin-left:.06em}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+.serif em{font-style:italic}
+
+
+/* logo: recorte do convite da reinauguração (post DMxUvmkO5km), sem redesenho */
+.logo{display:inline-flex;align-items:center;line-height:0}
+.logo img{height:54px;width:auto}
+
+/* topo */
+header{position:sticky;top:0;z-index:50;background:#1d2a40;border-bottom:1px solid rgba(255,255,255,.12)}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px}
+.top nav{display:flex;gap:30px}
+.top nav a{font-size:14px;color:#dfe4ee;transition:color .2s}
+.top nav a:hover{color:#fff}
+.top .acoes{display:flex;justify-content:flex-end}
+.btn{max-width:100%;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 22px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.01em;transition:transform .25s ease,background .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-esc{background:var(--tinta);color:var(--marfim)}
+.btn-esc:hover{background:var(--verde)}
+.btn-am{background:var(--amarelo);color:var(--tinta)}
+.btn-am:hover{background:#ffe39a}
+.btn-cl{border:1px solid var(--linhac);color:var(--marfim)}
+.btn-cl:hover{border-color:var(--marfim)}
+.btn svg{width:17px;height:17px;flex:none}
+
+/* hero: a vitrine */
+.hero{background:var(--verde);color:var(--marfim);padding:56px 0 0;position:relative;overflow:hidden}
+.hero-meta{display:flex;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--linhac);color:#b8c2d4}
+.hero-meta .am{color:var(--amarelo)}
+.hero-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;padding:56px 0 60px;align-items:end}
+.hero h1{grid-column:1 / span 8;font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.8vw,128px);line-height:.96;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:#ffd977}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block}
+.hero-lado{grid-column:9 / span 4;padding-bottom:12px}
+.hero-lado p{font-size:17px;line-height:1.6;color:#dfe4ee;max-width:34ch;margin-bottom:28px;font-weight:400}
+.hero-lado .bts{display:flex;flex-wrap:wrap;gap:10px}
+
+.janela{border:1px solid var(--linhac);border-bottom:0;padding:14px 14px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.janela figure{position:relative}
+.janela .ft{aspect-ratio:4/5;overflow:hidden;background:var(--areia)}
+.janela img{width:100%;height:100%;object-fit:cover;transform:scale(1.001);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.janela figure:hover img{transform:scale(1.04)}
+.janela figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:14px 2px 16px;color:#c6cfdf}
+.janela figcaption b{font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:0;text-transform:none;color:var(--marfim)}
+.peitoril{height:12px;background:var(--verde2);border-top:1px solid var(--linhac)}
+
+/* faixa corrida */
+.faixa{background:var(--tinta);color:var(--marfim);overflow:hidden;white-space:nowrap;padding:15px 0}
+.faixa .trilho{display:inline-flex;animation:corre 38s linear infinite}
+.faixa span{display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+.faixa i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--amarelo)}
+@keyframes corre{to{transform:translateX(-50%)}}
+
 /* seções */
-section{padding:130px 5vw;position:relative}
-h2{font-size:clamp(46px,6.4vw,112px);line-height:.94;letter-spacing:-.03em}
-.lead{font-size:18px;color:#4b5770;max-width:480px;margin-top:24px}
-.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
-/* cards flip */
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:70px;perspective:1400px}
+section{padding:clamp(84px,11vw,150px) 0}
+.cab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;align-items:end;margin-bottom:56px}
+.cab .rot{grid-column:1 / -1;display:flex;align-items:center;gap:14px;color:var(--cinza);margin-bottom:22px}
+.cab .rot:before{content:'';width:28px;height:1px;background:currentColor}
+.cab h2{grid-column:1 / span 7;font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.2vw,78px);line-height:1;letter-spacing:-.015em}
+.cab h2 em{font-style:italic;color:var(--verde2)}
+.cab .lado{grid-column:9 / span 4;color:#3a3f3a;font-size:17px;font-weight:400}
+
+/* departamentos: índice */
+.indice{border-top:1px solid var(--tinta)}
+.indice a{display:grid;grid-template-columns:80px 1fr auto 44px;align-items:center;gap:24px;padding:28px 0;border-bottom:1px solid var(--linha);transition:padding .35s cubic-bezier(.2,.7,.2,1),color .3s}
+.indice .num{color:var(--cinza)}
+.indice .nm{font-family:var(--serif);font-size:clamp(32px,4.2vw,60px);line-height:1.05;letter-spacing:-.01em}
+.indice .ds{color:#3a3f3a;font-size:16px;font-weight:400;text-align:right}
+.indice .seta{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .35s}
+.indice .seta svg{width:16px;height:16px}
+.indice a:hover{padding-left:14px;color:var(--verde)}
+.indice a:hover .seta{background:var(--amarelo);border-color:var(--amarelo);transform:rotate(-45deg)}
+
+/* catálogo */
+#catalogo{background:var(--areia);border-top:1px solid var(--linha)}
+.filtros{grid-column:1 / -1;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:36px;padding-top:24px;border-top:1px solid var(--linha)}
+.filtros button{height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(18,20,18,.24);font-size:14.5px;font-weight:500;color:#2a2e2a;transition:all .25s}
+.filtros button sup{font-family:var(--mono);font-size:12px;font-weight:600;margin-left:6px;color:var(--cinza);vertical-align:super}
+.filtros button:hover{border-color:var(--tinta);color:var(--tinta)}
+.filtros button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:var(--marfim)}
+.filtros button[aria-pressed=true] sup{color:var(--amarelo)}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 20px}
+.pc{display:flex;flex-direction:column}
+.pc .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#efe3cc}
+.pc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .im img{transform:scale(1.045)}
+.pc .sold{position:absolute;left:12px;top:12px;background:var(--tinta);color:var(--marfim);padding:6px 10px}
+.pc.esg .im img{opacity:.55}
+.pc .qr{position:absolute;left:12px;right:12px;bottom:12px;height:44px;border-radius:999px;background:var(--marfim);display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:500;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.pc .qr svg{width:15px;height:15px}
+.pc:hover .qr{opacity:1;transform:none}
+.pc .bd{padding-top:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc .ct{color:var(--cinza)}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.12;letter-spacing:0}
+.pc .ds{font-size:15px;color:#3a3f3a;font-weight:400}
+.pc .tm{font-size:14px;color:#3a3f3a}
+.pc .rd{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linha);font-size:14px}
+.pc .rd .pr{color:#4b514b}
+.pc .im,.pc h3{cursor:pointer}
+.pc .rd a.cp{color:var(--tinta)}
+.esc .ds{font-size:15px;color:#3a3f3a;font-weight:400;line-height:1.55}
+.esc .ig{display:inline-block;font-size:13px;color:var(--cinza);border-bottom:1px solid currentColor;width:max-content}
+.esc .cp{border-bottom:1px solid currentColor}
+.pc .rd a{font-weight:500;display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid currentColor;padding-bottom:1px}
+.pc.esg .rd a{opacity:.4;pointer-events:none;border:0}
+.vazio{grid-column:1 / -1;padding:40px 0;color:#4b514b}
+
+/* visita */
+.visita-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;align-items:stretch}
+.info{grid-column:1 / span 4;background:var(--verde);color:var(--marfim);padding:36px 32px;display:flex;flex-direction:column}
+.info .rw{padding:18px 0;border-bottom:1px solid var(--linhac)}
+.info .rw:first-child{padding-top:0}
+.info .rw .mono{color:#c6cfdf;display:block;margin-bottom:8px;font-size:12px}
+.info .rw p,.info .rw a{font-size:16px;line-height:1.45}
+.info .rw a:hover{color:var(--amarelo)}
+.info .btn{margin-top:auto}
+.info .bx{padding-top:28px;margin-top:auto}
+.fotos{grid-column:5 / span 4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.fotos figure{position:relative;overflow:hidden;background:var(--areia);min-height:340px}
+.fotos .ft{position:absolute;inset:0}
+.fotos img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.fotos a{display:block;position:absolute;inset:0}
+.fotos video{width:100%;height:100%;object-fit:cover;display:block}
+.fotos figcaption a{position:static;display:inline;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fotos a:hover img{transform:scale(1.04)}
+.fotos .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(245,241,233,.92);color:var(--tinta);display:grid;place-items:center;transition:transform .3s}
+.fotos .play svg{width:22px;height:22px;margin-left:3px}
+.fotos a:hover .play{transform:scale(1.08)}
+.fotos figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;color:var(--marfim);background:linear-gradient(transparent,rgba(14,20,34,.7))}
+.mapa{grid-column:9 / span 4;position:relative;min-height:100%;background:var(--areia);overflow:hidden}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* chamada final */
+.final{background:var(--verde);color:var(--marfim);text-align:center;padding:clamp(100px,14vw,190px) 0;position:relative;overflow:hidden}
+.final .mono{color:#aab5c9;margin-bottom:30px;display:block}
+.final h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,108px);line-height:1;letter-spacing:-.02em;max-width:12ch;margin:0 auto 44px}
+.final h2 em{font-style:italic;color:var(--amarelo)}
+.final .bts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.final .tel{margin-top:22px;color:#aab5c9;font-size:14px}
+
+footer{background:#1d2a40;color:#dfe4ee;padding:56px 0 40px;font-size:14px}
+.rod{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.rod .logo{grid-column:1 / span 3;align-self:start}.rod .logo img{height:68px}
+.rod .c{grid-column:span 3}
+.rod .c .mono{display:block;color:#fff8ec;margin-bottom:12px;font-size:12.5px;letter-spacing:.08em}
+.rod .c a:hover{color:var(--marfim)}
+.redes{display:flex;gap:10px}.redes a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s}.redes a:hover{background:var(--marfim);color:#1d2a40;border-color:var(--marfim)}.redes svg{width:21px;height:21px}.redes a{color:#fff}
+.rod .ass{grid-column:1 / -1;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;margin-top:22px;display:flex;justify-content:space-between;gap:16px;color:#aab5c9;font-size:12.5px}
+
+/* WhatsApp fixo */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 16px;border-radius:999px;background:var(--tinta);color:var(--marfim);font-size:14px;font-weight:500;box-shadow:0 10px 30px rgba(0,0,0,.22);transition:transform .3s}
+.wa:hover{transform:translateY(-2px)}
+.wa .bola{width:26px;height:26px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.wa .bola svg{width:15px;height:15px;fill:#fff}
+
+/* sacola */
+.top .acoes{gap:10px;align-items:center}
+.sac-bt{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#f5f1e9;font-size:14px;transition:border-color .25s,color .25s}
+.sac-bt:hover{border-color:#fff;color:#fff}
+.sac-bt svg{width:17px;height:17px}
+.sac-bt .n{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--amarelo);color:var(--tinta);font-family:var(--mono);font-size:12px;display:grid;place-items:center}
+.pc .add{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px;border-radius:999px;background:var(--tinta);color:var(--marfim);font-size:13px;font-weight:500;transition:background .25s}
+.pc .add:hover{background:var(--verde)}
+.pc .add svg{width:14px;height:14px}
+.pc .add.ok{background:var(--verde)}
+.pc.esg .add{opacity:.4;pointer-events:none}
+.vazio{display:grid;gap:18px;justify-items:start;max-width:52ch}
+.vazio b{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1;color:var(--tinta)}
+
+.veu{position:fixed;inset:0;z-index:80;background:rgba(14,20,34,.5);opacity:0;pointer-events:none;transition:opacity .35s}
+.veu.on{opacity:1;pointer-events:auto}
+.esc{visibility:hidden;position:fixed;z-index:90;left:50%;top:50%;width:min(760px,calc(100% - 40px));transform:translate(-50%,-46%);opacity:0;pointer-events:none;background:var(--marfim);display:grid;grid-template-columns:300px 1fr;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s linear .45s;max-height:calc(100vh - 40px);overflow:auto}
+.esc.on{transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s;visibility:visible;opacity:1;pointer-events:auto;transform:translate(-50%,-50%)}
+.esc .fi{background:var(--areia);min-height:100%}
+.esc .fi img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.esc .cx{padding:34px 32px 30px;display:flex;flex-direction:column;gap:20px}
+.esc h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;letter-spacing:-.01em}
+.esc .pr{color:#4b514b;font-size:15px}
+.campo{display:grid;gap:8px}
+.campo label{color:var(--cinza)}
+.campo input,.campo select{height:46px;border:1px solid rgba(18,20,18,.25);background:#fff;padding:0 14px;font:inherit;font-size:15px;color:var(--tinta);border-radius:0}
+.campo input:focus,.campo select:focus{outline:2px solid var(--verde);outline-offset:-1px}
+.campo .dica{font-size:12.5px;color:var(--cinza)}
+.tams{display:flex;flex-wrap:wrap;gap:8px}
+.tams button{min-width:48px;height:44px;padding:0 14px;border:1px solid rgba(18,20,18,.25);background:#fff;font:inherit;font-size:15px;color:var(--tinta);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tams button:hover{border-color:var(--tinta)}
+.tams button[aria-checked="true"]{background:var(--tinta);color:var(--marfim);border-color:var(--tinta)}
+.tams button:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+.campo .dica.erro{color:#b3261e;font-weight:500}
+.qtd{display:inline-grid;grid-template-columns:46px 54px 46px;border:1px solid rgba(18,20,18,.25);background:#fff;width:max-content}
+.qtd button{height:44px;font-size:20px;line-height:1}
+.qtd button:hover{background:var(--areia)}
+.qtd output{display:grid;place-items:center;font-family:var(--mono);font-size:14px;border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
+.esc .acs{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.esc .acs .btn{flex:1}
+.fecha{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;background:var(--marfim);display:grid;place-items:center;z-index:2}
+.fecha svg{width:16px;height:16px}
+
+.sac{visibility:hidden;position:fixed;z-index:90;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--marfim);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s linear .5s}
+.sac.on{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.sac .cab-s{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--linha)}
+.sac .cab-s b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em}
+.sac .cab-s .fecha{position:static;background:none;border:1px solid var(--linha)}
+.sac ul{list-style:none;flex:1;overflow:auto;padding:6px 24px}
+.sac li{display:grid;grid-template-columns:72px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--linha);align-items:start}
+.sac li img{width:72px;aspect-ratio:4/5;object-fit:cover;background:var(--areia)}
+.sac li h4{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.1}
+.sac li p{font-size:13px;color:#4b514b;margin-top:4px}
+.sac li .qtd{grid-template-columns:32px 36px 32px;margin-top:10px}
+.sac li .qtd button{height:32px;font-size:16px}
+.sac li .tira{font-size:12.5px;color:var(--cinza);border-bottom:1px solid currentColor}
+.sac li .tira:hover{color:var(--tinta)}
+.sac .nada{padding:40px 0;color:#4b514b}
+.sac .pe{padding:20px 24px 24px;border-top:1px solid var(--linha);display:grid;gap:12px;background:var(--areia)}
+.sac .pe .tt{display:flex;justify-content:space-between;font-size:14px;color:#4b514b}
+.sac .pe .btn{width:100%;height:52px}
+.sac .pe small{font-size:12.5px;color:var(--cinza);text-align:center}
+
+.sacfix{position:fixed;right:20px;bottom:20px;z-index:61;display:none;align-items:center;gap:12px;height:56px;padding:0 10px 0 20px;border-radius:999px;background:var(--amarelo);color:var(--tinta);font-size:14px;font-weight:500;box-shadow:0 12px 34px rgba(0,0,0,.25)}
+.sacfix .n{height:38px;padding:0 14px;border-radius:999px;background:var(--tinta);color:var(--marfim);display:grid;place-items:center;font-size:13px}
+body.tem .sacfix{display:flex}
+body.tem .wa{display:none}
+footer{padding-bottom:110px}body.tem footer{padding-bottom:120px}
+.pulsa{animation:pulsa .5s ease}
+@keyframes pulsa{50%{transform:scale(1.06)}}
+
+/* movimento */
+@media (prefers-reduced-motion:no-preference){
+ .js .hero h1 .ln span{transform:translateY(105%);animation:sobe 1.1s cubic-bezier(.2,.75,.15,1) forwards}
+ .js .hero h1 .ln:nth-child(2) span{animation-delay:.12s}
+ .js .hero-lado,.js .hero-meta{opacity:0;animation:aparece 1s ease .45s forwards}
+ .js .janela .ft{clip-path:inset(100% 0 0 0);animation:cortina 1.3s cubic-bezier(.7,0,.2,1) forwards}
+ .js .janela figure:nth-child(1) .ft{animation-delay:.35s}
+ .js .janela figure:nth-child(2) .ft{animation-delay:.5s}
+ .js .janela figure:nth-child(3) .ft{animation-delay:.65s}
+ .js .janela .ft img{transform:scale(1.15);animation:assenta 1.8s cubic-bezier(.2,.7,.2,1) .35s forwards}
+ .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+ .js .rv.on{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.faixa .trilho{animation:none}html{scroll-behavior:auto}}
+@keyframes sobe{to{transform:none}}
+@keyframes aparece{to{opacity:1}}
+@keyframes cortina{to{clip-path:inset(0 0 0 0)}}
+@keyframes assenta{to{transform:scale(1.001)}}
+
+/* tablet */
+@media (max-width:1080px){
+ .top nav{display:none}.top{grid-template-columns:1fr auto 1fr}
+ .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero h1{grid-column:1 / -1}
+ .hero-lado{grid-column:1 / span 8;padding-top:32px}
+ .cab h2{grid-column:1 / -1}.cab .lado,.filtros{grid-column:1 / -1;justify-content:flex-start;margin-top:24px}
+ .info{grid-column:1 / span 6}.fotos{grid-column:7 / span 6}.mapa{grid-column:1 / -1;min-height:380px}
+ .rod .logo{grid-column:1 / -1}.rod .c{grid-column:span 4}
+}
+/* celular */
+@media (max-width:640px){
+ .top{height:64px;grid-template-columns:auto 1fr}
+ .top .esq{display:none}
+ .top .logo{align-items:flex-start}
+ .logo img{height:44px}
+ .top .btn{height:40px;padding:0 16px;font-size:13px}
+ .hero{padding-top:28px}
+ .hero-meta{flex-direction:column;gap:6px;padding-bottom:18px}
+ .hero-top{padding:36px 0 40px}
+ .hero h1{font-size:clamp(42px,12.4vw,56px)}
+ .hero-lado{grid-column:1 / -1;padding-top:24px}
+ .hero-lado p{font-size:16px}
+ .hero-lado .bts{flex-direction:column}.hero-lado .btn{width:100%}
+ .janela{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:10px 10px 0}
+ .janela figure:first-child{grid-column:1 / -1}
+ .janela figure:first-child .ft{aspect-ratio:4/4.4}
+ .janela figcaption{padding:10px 2px 12px}
+ .janela figcaption b{font-size:17px}
+ .janela figure:not(:first-child) figcaption .mono{display:none}
+ .cab{margin-bottom:36px}
+ .indice a{grid-template-columns:40px 1fr 40px;gap:14px;padding:22px 0}
+ .indice .ds{display:none}
+ .indice .seta{width:40px;height:40px}
+ .grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 12px}
+ .pc h3{font-size:20px}
+ .pc .rd{flex-direction:column;align-items:flex-start;gap:8px;font-size:13px}
+ .pc .qr{display:none}
+ .filtros{gap:6px}.filtros button{height:36px;padding:0 13px;font-size:13px}
+ .info,.fotos,.mapa{grid-column:1 / -1}
+ .info{padding:30px 24px}
+ .fotos{gap:12px}.fotos figure{min-height:0;aspect-ratio:9/16}
+ .mapa{min-height:320px}
+ .final .bts{flex-direction:column;align-items:stretch;padding:0 4px}
+ .rod .c{grid-column:1 / -1}
+ .rod .ass{flex-direction:column}
+ .wa{right:14px;bottom:14px;height:50px;padding:0 16px 0 12px}
+ .wa .txt{display:none}.wa{padding:0 12px}
+ .top .acoes .btn-am{display:none}
+ .sac-bt{height:42px;padding:0 12px;font-size:13px;gap:7px}.sac-bt .txt{display:none}
+ .top{grid-template-columns:auto minmax(0,1fr)}.top>*{min-width:0}.hero-top{display:block}.hero-lado,.hero h1{min-width:0;max-width:100%}
+ img,video,figure,iframe{max-width:100%}
+ .pc .rd .add{width:100%;justify-content:center}
+ .esc{left:0;right:0;top:auto;bottom:0;width:100%;transform:translateY(100%);grid-template-columns:1fr;max-height:92vh}
+ .esc.on{transform:none}
+ .esc .fi img{aspect-ratio:16/11}
+ .esc .cx{padding:24px 20px 22px;gap:16px}
+ .esc h3{font-size:30px}
+ .sacfix{left:14px;right:14px;bottom:14px;justify-content:space-between}
+}
+</style>
+<style>/* celular: gaveta do carrinho nunca fica estacionada fora da tela */
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}
+.car,.sac{transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s linear .5s!important}
+.car.on,.sac.on{clip-path:inset(0);visibility:visible;transition:clip-path .5s cubic-bezier(.2,.7,.2,1),visibility 0s!important}
+</style>
+<style>
+/* ===== pacote de efeitos (comum) ===== */
+.mono{font-family:var(--rot);font-weight:600}
+.pc .im .v2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.32);transform-origin:50% 38%;transition:opacity .55s ease,transform 1.2s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+@media (hover:hover){.pc:hover .im .v2{opacity:1;transform:scale(1.22)}.pc:hover .im img:first-child{transform:scale(1.02)}}
+.voa{position:fixed;z-index:120;width:46px;height:46px;border-radius:50%;overflow:hidden;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.28);border:2px solid var(--marfim)}
+.voa img{width:100%;height:100%;object-fit:cover}
+.pula{animation:pula .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pula{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+.arrasta{display:none}
+@media (max-width:640px){
+ #grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:74%;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad));padding:0 var(--pad) 6px;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ #grid::-webkit-scrollbar{display:none}
+ #grid>.pc{scroll-snap-align:start}
+ #grid>.vazio{grid-column:auto;width:calc(100vw - 2 * var(--pad))}
+ .hero-meta{letter-spacing:.1em;font-size:10px}
+ .arrasta{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--cinza)}
+ .arrasta .barra{flex:1;height:2px;background:var(--linha);position:relative;overflow:hidden}
+ .arrasta .barra i{position:absolute;left:0;top:0;bottom:0;width:30%;background:var(--tinta);transition:transform .15s linear}
+}
+@media (prefers-reduced-motion:no-preference){
+ .js .rv2{opacity:0;transform:translateY(34px);transition:opacity .9s ease var(--d,0s),transform 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+ .js .rv2.on{opacity:1;transform:none}
+ .js .zm img,.js .zm video{transform:scale(1.14);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+ .js .zm.on img,.js .zm.on video{transform:scale(1)}
+ header{transition:box-shadow .3s}
+ header .top{transition:height .35s cubic-bezier(.2,.7,.2,1)}
+ header .logo img{transition:height .35s cubic-bezier(.2,.7,.2,1)}
+}
+header.min{box-shadow:0 6px 24px rgba(0,0,0,.18)}
+header.min .top{height:62px}
+header.min .logo img{height:40px}
+
+/* ===== opção B: Revista ===== */
+.mono{font-size:12.5px;letter-spacing:.12em;font-weight:700}
+.hero h1,.cab h2,.final h2,.indice .nm{font-weight:600;letter-spacing:-.025em}
+.hero h1{font-size:clamp(46px,7.4vw,124px);line-height:1}
+.hero h1 em,.cab h2 em,.final h2 em{font-weight:500}
+.cab h2{font-size:clamp(38px,5vw,76px);line-height:1.04}
+.pc h3,.janela figcaption b,.esc h3,.sac .cab-s b,.sac li h4,.vazio b{font-weight:600;letter-spacing:-.01em}
+.pc h3{font-size:21px;line-height:1.2}
+.btn{border-radius:0;letter-spacing:.1em;text-transform:uppercase;font-size:13px;font-weight:700;height:50px;padding:0 26px}
+.sac-bt{border-radius:0}
+.filtros button{border-radius:0;border:0;border-bottom:1px solid transparent;padding:0 2px;margin-right:18px;height:38px;letter-spacing:.08em;text-transform:uppercase;font-size:13px;font-weight:700}
+.filtros button[aria-pressed=true]{background:none;color:var(--tinta);border-bottom-color:var(--tinta)}
+.filtros button[aria-pressed=true] sup{color:var(--verde2)}
+.pc .add{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.pc .qr{border-radius:0;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.pc .im{aspect-ratio:2/3}
+.pc .im .v2{transform:translateY(8%) scale(1.3)}
+@media (hover:hover){.pc:hover .im .v2{transform:scale(1.25)}}
+.indice a:hover{padding-left:24px}
+.janela{border:0;padding:0;gap:6px}
+.janela figure:nth-child(2){margin-top:48px}
+@media (prefers-reduced-motion:no-preference){
+ .js .rvi .im{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1) var(--d,0s)}
+ .js .rvi .im img:first-child{transform:scale(1.2);transition:transform 1.6s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+ .js .rvi .bd{opacity:0;transform:translateY(16px);transition:opacity .8s ease calc(var(--d,0s) + .35s),transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .35s)}
+ .js .rvi.on .im{clip-path:inset(0)}
+ .js .rvi.on .im img:first-child{transform:none}
+ .js .rvi.on .bd{opacity:1;transform:none}
+ .js .cab h2{clip-path:inset(0 0 100% 0);transform:translateY(30px);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+ .js .cab.on h2{clip-path:inset(0 0 -10% 0);transform:none}
+}
+@media (max-width:640px){
+ .hero h1{font-size:clamp(38px,11.2vw,50px)}
+ .cab h2{font-size:34px}
+ .janela figure:nth-child(2){margin-top:0}
+ #grid{grid-auto-columns:82%}
+ .pc h3{font-size:19.5px}
+}
+</style>
+<style>
+/* ===== Uni Duni Tê ===== */
+.serif em,.hero h1 em,.cab h2 em,.final h2 em{font-style:normal}
+.hero h1,.cab h2,.final h2,.pc h3,.esc h3,.sac .cab-s b,.sac li h4,.vazio b,.janela figcaption b{font-family:var(--serif);font-weight:700;letter-spacing:-.015em}
+.hero h1{line-height:.98}
+.cab h2{line-height:1.02}
+.cab h2 em{color:var(--coral)}
+.pc h3{font-size:21px;line-height:1.15}
+.btn-am{background:var(--coral);color:#fff}.btn-am:hover{background:var(--verde)}
+.sac .pe .btn-am,.sacfix{background:var(--amarelo);color:var(--tinta)}
+.sac .pe .btn-am:hover{background:#ffe39a}
+/* topo claro: a logo é colorida */
+header{background:var(--marfim);border-bottom:1px solid var(--linha)}
+.top nav a{color:#46536d;font-weight:600}.top nav a:hover{color:var(--coral)}
+.sac-bt{border-color:rgba(34,49,74,.3);color:var(--tinta)}.sac-bt:hover{border-color:var(--tinta);color:var(--tinta)}
+.logo img{height:46px;width:auto}
+header.min .logo img{height:38px}
+/* hero claro com os blocos */
+.hero{background:var(--marfim);color:var(--tinta);padding-top:40px}
+.hero-top{align-items:center;padding:30px 0 70px}
+.hero-txt{grid-column:1 / span 7}
+.hero h1{font-size:clamp(50px,7.4vw,124px)}
+.hero h1 em{color:var(--coral)}
+.hero-lado{padding-top:30px}
+.hero-lado p{color:#4b5770;max-width:40ch}
+.hero .btn-cl{border-color:rgba(34,49,74,.3);color:var(--tinta)}.hero .btn-cl:hover{border-color:var(--tinta)}
+.play{grid-column:8 / span 5;position:relative;width:100%;max-width:520px;aspect-ratio:1/1;justify-self:center;cursor:pointer}
+.play .fl{position:absolute;left:4%;right:4%;bottom:0;height:2px;background:var(--tinta);border-radius:2px}
+.play .b{position:absolute;will-change:transform}
+.play .b svg{width:100%;height:100%;display:block;overflow:visible}
+.play .hint{position:absolute;right:0;bottom:-34px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza);font-weight:700}
+.janela figcaption{color:var(--cinza)}.janela figcaption b{color:var(--tinta)}
+.janela .ft{border-radius:22px 22px 0 0}
+.peitoril{background:var(--verde);border-top:0}
+.faixa i{background:var(--coral)}
+/* coleções: cards que viram */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;perspective:1400px}
 .card{position:relative;transform-style:preserve-3d;display:block}
 .face{backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;overflow:hidden}
-.front{background:#fff;border:1px solid var(--line);position:relative}
-.front .ph{aspect-ratio:4/5;overflow:hidden}
-.front .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.02);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.front{background:#fff;border:1px solid var(--linha);position:relative}
+.front .ph{aspect-ratio:4/5;overflow:hidden;background:var(--areia)}
+.front .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .card:hover .front .ph img{transform:scale(1.06)}
-.front .tx{padding:22px 22px 26px}
-.front h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,2.5vw,40px);line-height:1;letter-spacing:-.02em}
-.front p{color:var(--g);font-size:15px;margin-top:8px}
-.front .go{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:var(--acc)}
-.front .tag{position:absolute;top:16px;left:16px;background:var(--bg);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.14em}
-.back{position:absolute;inset:0;transform:rotateY(180deg);background:var(--acc);display:grid;place-items:center}
+.front .tx{padding:20px 20px 24px}
+.front h3{font-family:var(--serif);font-weight:700;font-size:clamp(28px,2.4vw,38px);line-height:1}
+.front p{color:#4b5770;font-size:15px;margin-top:8px}
+.front .go{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:var(--coral)}
+.front .tag{position:absolute;top:14px;left:14px;background:var(--marfim);border-radius:999px;padding:5px 12px}
+.back{position:absolute;inset:0;transform:rotateY(180deg);background:var(--coral);display:grid;place-items:center}
 .back svg{width:46%}
-/* diferenciais */
-.difs{background:var(--ink);color:var(--bg);border-radius:40px 40px 0 0}
-.difs .k{color:var(--bg)}
-.difs h2 i{color:var(--sun)}
-.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:80px}
+/* o que as famílias contam */
+.difs{background:var(--verde);color:var(--marfim);border-radius:40px 40px 0 0}
+.difs .cab .rot{color:#c6cfdf}.difs .cab h2 em{color:var(--amarelo)}.difs .cab .lado{color:#dfe4ee}
+.dgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw}
 .dif{border-top:1px solid rgba(255,248,236,.2);padding-top:30px}
-.dif .ic{width:54px;height:54px;margin-bottom:28px}
-.dif h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(30px,2.6vw,42px);line-height:1.05}
-.dif p{color:#b9c0cc;font-size:17px;margin-top:12px;max-width:340px}
-.strip{margin-top:100px;border-radius:26px;overflow:hidden;height:min(46vh,480px);min-height:260px;position:relative}
-.strip img{width:100%;height:130%;object-fit:cover;filter:saturate(.8) brightness(.9)}
-/* visita */
-.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:5vw;align-items:stretch;background:var(--ink);color:var(--bg);padding-top:40px}
-.visit .k{color:var(--bg)}
-.visit h2 i{color:var(--sun)}
-.info{margin-top:44px;border-top:1px solid rgba(255,248,236,.18)}
-.info div{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(255,248,236,.18);font-size:17px}
-.info .l{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9aa3b3;font-weight:800;padding-top:4px}
-.info a.u{color:var(--sun);border-bottom:1px solid currentColor}
-.visit .btn{border-color:var(--bg)}.visit .btn.f{border-color:var(--acc)}
-.map{border-radius:26px;overflow:hidden;position:relative;min-height:440px;background:#2c3d5a}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05) brightness(1.02) sepia(.18)}
-/* final */
-.end{min-height:min(100vh,940px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:120px 6vw}
-.end h2{font-size:clamp(56px,10vw,176px);line-height:.9;position:relative;z-index:2}
-.end p{position:relative;z-index:2;margin:44px auto 0;max-width:460px;font-size:18px;color:#4b5770}
-.end .btn{position:relative;z-index:2;margin-top:36px}
-.conf{position:absolute;inset:0;pointer-events:none}
-.conf .c{position:absolute}
-footer{padding:36px 5vw 110px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--g);font-size:14px;font-weight:600}
-footer a:hover{color:var(--acc)}
-.wa{position:fixed;right:18px;bottom:18px;z-index:90;display:inline-flex;align-items:center;gap:10px;background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);padding:11px 18px 11px 13px;border-radius:999px;font-weight:800;font-size:14px;box-shadow:0 10px 28px -14px rgba(34,49,74,.5);min-height:46px}
-.wa svg{width:20px;height:20px;fill:var(--acc)}
-@media(max-width:860px){
- .nl{display:none}
- .lg{font-size:22px}
- .hero{grid-template-columns:1fr;padding:30px 6vw 90px;min-height:auto;gap:40px}
- .play{max-width:380px}
- .nums{grid-template-columns:1fr;padding:80px 6vw}
- .st,.st+.st{border-right:0;border-bottom:1px solid var(--line);padding:28px 0}
- .st:last-child{border-bottom:0}
- section{padding:96px 6vw}
- .cats{grid-template-columns:1fr 1fr;gap:14px;margin-top:46px}
- .front .tx{padding:16px 14px 18px}
- .front h3{font-size:26px}
- .dgrid{grid-template-columns:1fr;gap:46px;margin-top:56px}
- .visit{grid-template-columns:1fr}
- .info div{grid-template-columns:1fr;gap:4px}
- .map{min-height:330px}
- .difs{border-radius:28px 28px 0 0}
+.dif .ic{width:54px;height:54px;margin-bottom:26px;display:block}
+.dif h3{font-family:var(--serif);font-weight:700;font-size:clamp(28px,2.4vw,38px);line-height:1.05}
+.dif p{color:#dfe4ee;font-size:17px;margin-top:12px;max-width:36ch}
+.dif small{display:block;margin-top:12px;color:#aab5c9;font-size:13.5px}
+.strip{margin-top:90px;border-radius:26px;overflow:hidden;height:min(46vh,480px);min-height:260px;position:relative;background:#2f4566}
+.strip img{width:100%;height:130%;object-fit:cover;display:block}
+#visita{padding-top:clamp(84px,11vw,150px)}
+/* final com confete */
+.final{background:var(--verde)}
+.final h2 em{color:var(--amarelo)}
+.final .wrap{position:relative;z-index:2}
+.conf{position:absolute;inset:0;pointer-events:none;z-index:1}
+.conf .c{position:absolute;display:block}
+.rod .logo{background:var(--marfim);padding:12px 16px;border-radius:16px;width:max-content}
+.rod .logo img{height:44px;width:auto}
+@media (max-width:1080px){
+ .hero-txt{grid-column:1 / -1}
+ .play{grid-column:1 / -1;max-width:420px;margin-top:40px}
+ .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:420px){.cats{grid-template-columns:1fr}.front .ph{aspect-ratio:4/3}.wa span{display:none}.wa{padding:12px}}
-</style></head><body>
-<div class="pv">Prévia de site feita especialmente para a <b>Uni Duni Tê</b>. Ainda não é o site oficial da loja.</div>
-<nav><a class="lg" href="#topo"><svg viewBox="0 0 40 40"><rect x="3" y="20" width="16" height="16" rx="3" fill="#e5573f"/><path d="M21 36h16L29 21z" fill="#22314a"/><circle cx="11" cy="11" r="7" fill="#ffd977"/></svg>Uni Duni <i>Tê</i></a>
-<div class="nl"><a href="#brinquedos">Brinquedos</a><a href="#por-que">Por que nós</a><a href="#visite">Visite</a></div>
-<a class="btn s" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">WhatsApp</a></nav>
+@media (max-width:640px){
+ .logo img{height:34px}.rod .logo img{height:38px}
+ .hero{padding-top:20px}
+ .hero-top{padding:24px 0 70px}
+ .play{max-width:330px;margin:44px auto 0}
+ .cats{gap:12px}
+ .front .tx{padding:14px 12px 16px}.front h3{font-size:24px}.front p{font-size:13.5px}
+ .dgrid{grid-template-columns:1fr;gap:44px}
+ .difs{border-radius:28px 28px 0 0}
+ .conf .c{transform-origin:center}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
 
-<header class="hero" id="topo">
- <div>
-  <div class="k hf">Brinquedos educativos no Estreito</div>
-  <h1 class="serif" id="h1"><span class="w">Brincar</span> <span class="w">também</span><br><i class="w">é aprender.</i></h1>
-  <p class="hf">Brinquedos educativos e de madeira, jogos e materiais de alfabetização, do chocalho do bebê ao jogo das crianças maiores. Venha escolher com a nossa ajuda ou peça pelo WhatsApp.</p>
-  <div class="ac hf"><a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a><a class="btn" href="#brinquedos">Conhecer a loja</a></div>
- </div>
- <div class="play" id="play" aria-hidden="true">
-  <div class="fl"></div>
-  <div class="b" style="left:6%;bottom:0;width:88%;height:13%"><svg viewBox="0 0 100 15" preserveAspectRatio="none"><rect width="100" height="15" rx="2.4" fill="#22314a"/></svg></div>
-  <div class="b" style="left:10%;bottom:13%;width:31%;height:31%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="8" fill="#e5573f"/><text x="50" y="72" font-family="DM Serif Display,Georgia,serif" font-style="italic" font-size="64" text-anchor="middle" fill="#fff8ec">a</text></svg></div>
-  <div class="b" style="left:46%;bottom:13%;width:44%;height:22%"><svg viewBox="0 0 200 100"><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="#dfe2e8"/><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="none" stroke="#22314a" stroke-width="2.5"/></svg></div>
-  <div class="b" style="left:10%;bottom:44%;width:31%;height:25%"><svg viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#22314a"/></svg></div>
-  <div class="b" style="left:59%;bottom:35%;width:16%;height:30%"><svg viewBox="0 0 50 100" preserveAspectRatio="none"><rect width="50" height="100" rx="4" fill="#fff8ec" stroke="#22314a" stroke-width="2.5"/><path d="M0 33h50M0 66h50" stroke="#22314a" stroke-width="2"/></svg></div>
-  <div class="b" style="left:56%;bottom:65%;width:22%;height:22%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#e5573f"/><path d="M50 0a50 50 0 0 1 0 100" fill="#c9462f"/></svg></div>
-  <div class="b" style="left:20.5%;bottom:69%;width:10%;height:10%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg></div>
-  <div class="b" style="left:78%;bottom:35%;width:13%;height:13%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#22314a"/><circle cx="50" cy="50" r="18" fill="#ffd977"/></svg></div>
-  <div class="hint" id="hint">Toque pra empilhar de novo</div>
+
+
+<header>
+ <div class="wrap top">
+  <nav class="esq" aria-label="Seções">
+   <a href="#catalogo">Brinquedos</a><a href="#departamentos">Coleções</a><a href="#visita">Visite</a>
+  </nav>
+  <a href="#" class="logo" aria-label="Uni Duni Tê, início"><img src="img/logo.png" alt="Uni Duni Tê"></a>
+  <div class="acoes"><button type="button" class="sac-bt" data-abre-sacola aria-label="Abrir carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2.2l2.3 11h10.2l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="16.5" cy="19.5" r="1.3"/></svg><span class="txt">Carrinho</span> <span class="n" data-n>0</span></button><a class="btn btn-am" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
  </div>
 </header>
 
-<div class="nums" id="numeros">
- <div class="st"><b><span class="cnt" data-to="4.8" data-d="1">4,8</span></b><span>nota no Google</span></div>
- <div class="st"><b><span class="cnt" data-to="82" data-d="0">82</span></b><span>avaliações</span></div>
- <div class="st"><b class="tx">Catálogo</b><span>no WhatsApp</span></div>
+<main>
+<section class="hero" aria-label="Uni Duni Tê">
+ <div class="wrap">
+  <div class="hero-top">
+   <div class="hero-txt">
+    <h1><span class="ln"><span>Brincar também</span></span><span class="ln"><span><em>é aprender.</em></span></span></h1>
+    <div class="hero-lado">
+     <p>Brinquedos educativos e de madeira, jogos e cartas, do andador do bebê ao jogo das crianças maiores. No Estreito, em Florianópolis.</p>
+     <div class="bts">
+      <a class="btn btn-am" href="#catalogo">Ver os brinquedos</a>
+      <a class="btn btn-cl" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener">Falar com a loja</a>
+     </div>
+    </div>
+   </div>
+   <div class="play" id="play" aria-hidden="true">
+    <div class="fl"></div>
+    <div class="b" style="left:6%;bottom:0;width:88%;height:13%"><svg viewBox="0 0 100 15" preserveAspectRatio="none"><rect width="100" height="15" rx="2.4" fill="#22314a"/></svg></div>
+    <div class="b" style="left:10%;bottom:13%;width:31%;height:31%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="8" fill="#e5573f"/><text x="50" y="73" font-family="Baloo 2,Nunito,sans-serif" font-weight="800" font-size="66" text-anchor="middle" fill="#fff8ec">a</text></svg></div>
+    <div class="b" style="left:46%;bottom:13%;width:44%;height:22%"><svg viewBox="0 0 200 100"><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="#dfe2e8"/><path d="M0 100V0h200v100h-44a56 56 0 0 0-112 0z" fill="none" stroke="#22314a" stroke-width="2.5"/></svg></div>
+    <div class="b" style="left:10%;bottom:44%;width:31%;height:25%"><svg viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#22314a"/></svg></div>
+    <div class="b" style="left:59%;bottom:35%;width:16%;height:30%"><svg viewBox="0 0 50 100" preserveAspectRatio="none"><rect width="50" height="100" rx="4" fill="#fff8ec" stroke="#22314a" stroke-width="2.5"/><path d="M0 33h50M0 66h50" stroke="#22314a" stroke-width="2"/></svg></div>
+    <div class="b" style="left:56%;bottom:65%;width:22%;height:22%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#e5573f"/><path d="M50 0a50 50 0 0 1 0 100" fill="#c9462f"/></svg></div>
+    <div class="b" style="left:20.5%;bottom:69%;width:10%;height:10%"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg></div>
+    <div class="b" style="left:78%;bottom:35%;width:13%;height:13%"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#22314a"/><circle cx="50" cy="50" r="18" fill="#ffd977"/></svg></div>
+    <div class="hint" id="hint">Toque pra empilhar de novo</div>
+   </div>
+  </div>
+  <div class="janela">
+   <figure><div class="ft"><img src="img/loja-letreiro.webp" alt="Entrada da Uni Duni Tê, com o letreiro colorido e brinquedos pendurados no teto" fetchpriority="high"></div><figcaption><b>A loja no Estreito</b><span class="mono">01</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/xilofone-piano.webp" alt="Xilofone e piano de madeira 2 em 1"></div><figcaption><b>Xilofone e piano</b><span class="mono">02</span></figcaption></figure>
+   <figure><div class="ft"><img src="img/quebra-cabeca-arco-iris.webp" alt="Arco-íris de madeira para empilhar"></div><figcaption><b>Arco-íris de madeira</b><span class="mono">03</span></figcaption></figure>
+  </div>
+ </div>
+ <div class="peitoril"></div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="trilho">
+ <span class="mono">Brinquedos educativos <i></i> Madeira <i></i> Jogos e cartas <i></i> R. Profa. Antonieta de Barros, 68 <i></i> Estreito, Florianópolis <i></i></span>
+ <span class="mono">Brinquedos educativos <i></i> Madeira <i></i> Jogos e cartas <i></i> R. Profa. Antonieta de Barros, 68 <i></i> Estreito, Florianópolis <i></i></span>
+</div></div>
+
+<section id="departamentos">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="rot mono">Coleções</span>
+   <h2>Pra cada idade, <em>um jeito de brincar.</em></h2>
+   <p class="lado">Toque numa coleção para ver só os brinquedos dela aqui embaixo.</p>
+  </div>
+  <div class="cats">
+   <a class="card" data-linha="Madeira" href="#catalogo"><div class="face front"><div class="ph"><img src="img/casa-de-bonecas.webp" alt="Casa de bonecas de madeira" loading="lazy"></div><span class="tag mono">01</span><div class="tx"><h3>Madeira</h3><p>Xilofone, casinha, trem e quebra-cabeças</p><span class="go">Ver os brinquedos</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="10" fill="#fff8ec"/></svg></div></a>
+   <a class="card" data-linha="Jogos" href="#catalogo"><div class="face front"><div class="ph"><img src="img/hora-do-rush.webp" alt="Jogo Hora do Rush" loading="lazy"></div><span class="tag mono">02</span><div class="tx"><h3>Jogos</h3><p>Tabuleiro, lógica e desafio</p><span class="go">Ver os brinquedos</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M50 10l42 76H8z" fill="#fff8ec"/></svg></div></a>
+   <a class="card" data-linha="Cartas" href="#catalogo"><div class="face front"><div class="ph"><img src="img/uno-flip.webp" alt="Jogo de cartas Uno Flip" loading="lazy"></div><span class="tag mono">03</span><div class="tx"><h3>Cartas</h3><p>Cabem na bolsa: Uno, memória e cartas geniais</p><span class="go">Ver os brinquedos</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#fff8ec"/></svg></div></a>
+   <a class="card" data-linha="Bebê" href="#catalogo"><div class="face front"><div class="ph"><img src="img/andador-infantil.webp" alt="Andador infantil" loading="lazy"></div><span class="tag mono">04</span><div class="tx"><h3>Bebê</h3><p>Andador e cavalinho de balanço</p><span class="go">Ver os brinquedos</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M10 80a40 40 0 0 1 80 0z" fill="#fff8ec"/></svg></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="catalogo">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="rot mono">Na loja</span>
+   <h2>Escolha o presente, <em>a gente separa.</em></h2>
+   <div class="filtros" id="fl" role="group" aria-label="Filtrar brinquedos"></div>
+  </div>
+  <div class="grade" id="grid" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="difs" id="familias">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="rot mono">No Google</span>
+   <h2>O que as famílias <em>contam da loja.</em></h2>
+   <p class="lado">Nota 4,8 com 82 avaliações. Três coisas que aparecem nelas.</p>
+  </div>
+  <div class="dgrid">
+   <div class="dif"><svg class="ic" viewBox="0 0 54 54"><rect x="2" y="2" width="50" height="50" rx="8" fill="#e5573f"/></svg><h3>Ajuda pra escolher</h3><p>A atendente explica os brinquedos e ajuda a escolher pela idade e pelo jeito da criança.</p></div>
+   <div class="dif"><svg class="ic" viewBox="0 0 54 54"><path d="M27 2l25 48H2z" fill="#ffd977"/></svg><h3>Indicada por quem entende</h3><p>Tem mãe que chegou por indicação da fonoaudióloga do filho.</p></div>
+   <div class="dif"><svg class="ic" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="none" stroke="#fff8ec" stroke-width="2"/><circle cx="27" cy="27" r="10" fill="#fff8ec"/></svg><h3>Preço justo</h3><p>Bons produtos e muita variedade, do brinquedo de madeira ao jogo de cartas.</p></div>
+  </div>
+  <div class="strip"><img id="simg" src="img/loja-por-dentro.webp" alt="A Uni Duni Tê por dentro, com prateleiras cheias de brinquedos" loading="lazy"></div>
+ </div>
+</section>
+
+<section id="visita">
+ <div class="wrap">
+  <div class="cab rv">
+   <span class="rot mono">Visite</span>
+   <h2>Pertinho, <em>no Estreito.</em></h2>
+   <p class="lado">Venha ver os brinquedos de perto, ou mande o pedido pelo WhatsApp e combine a retirada.</p>
+  </div>
+  <div class="visita-g rv">
+   <div class="info">
+    <div class="rw"><span class="mono">Endereço</span><p>R. Profa. Antonieta de Barros, 68<br>Estreito, Florianópolis, SC<br>88070-700</p></div>
+    <div class="rw"><span class="mono">WhatsApp</span><a data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener">Chamar a loja no WhatsApp</a></div>
+    <div class="rw"><span class="mono">Horário</span><p>Segunda a sexta, das 9h às 18h<br>Sábado, das 9h às 12h<br>Domingo, fechado</p></div>
+    <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Profa.%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC" target="_blank" rel="noopener">Como chegar</a></div>
+   </div>
+   <div class="fotos">
+    <figure class="vid"><div class="ft"><video src="video/loja.mp4" poster="img/loja-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da Uni Duni Tê por dentro"></video></div><figcaption class="mono"><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">A loja por dentro</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/xilofone.mp4" poster="img/xilofone-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do xilofone e piano de madeira"></video></div><figcaption class="mono"><a href="https://www.instagram.com/p/DgQY0D6HZV5/" target="_blank" rel="noopener">Xilofone e piano</a></figcaption></figure>
+   </div>
+   <div class="mapa"><iframe loading="lazy" title="Mapa da Uni Duni Tê, R. Profa. Antonieta de Barros, 68, Estreito, Florianópolis" src="https://www.google.com/maps?q=R.%20Profa.%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC&amp;output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="conf" id="conf" aria-hidden="true">
+  <svg class="c" style="left:8%;top:14%;width:70px" viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#e5573f"/></svg>
+  <svg class="c" style="right:10%;top:18%;width:84px" viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#fff8ec"/></svg>
+  <svg class="c" style="left:14%;bottom:14%;width:56px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg>
+  <svg class="c" style="right:14%;bottom:16%;width:92px" viewBox="0 0 200 100"><path d="M0 100a100 100 0 0 1 200 0z" fill="#dfe2e8" stroke="#fff8ec" stroke-width="3"/></svg>
+ </div>
+ <div class="wrap">
+  <span class="mono">Uni Duni Tê · Florianópolis</span>
+  <h2>Vamos escolher <em>juntos?</em></h2>
+  <div class="bts">
+   <a class="btn btn-am" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</a>
+   <a class="btn btn-cl" href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">Ver o Instagram</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap rod">
+  <a href="#" class="logo" aria-label="Uni Duni Tê"><img src="img/logo.png" alt="Uni Duni Tê" loading="lazy"></a>
+  <div class="c"><span class="mono">Endereço</span>R. Profa. Antonieta de Barros, 68<br>Estreito, Florianópolis, SC</div>
+  <div class="c"><span class="mono">Fale com a gente</span><div class="redes"><a data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener" aria-label="WhatsApp da Uni Duni Tê"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener" aria-label="Instagram da Uni Duni Tê"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a></div></div>
+  <div class="c"><span class="mono">Coleções</span>Madeira, jogos,<br>cartas e bebê</div>
+  <div class="ass"><span>© Uni Duni Tê · Brinquedos educativos</span><span>Florianópolis · Santa Catarina</span></div>
+ </div>
+</footer>
+
+<a class="wa" data-contato href="https://wa.me/554833072414" target="_blank" rel="noopener" aria-label="Chamar a Uni Duni Tê no WhatsApp"><span class="bola"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span class="txt">WhatsApp</span></a>
+
+<button type="button" class="sacfix" data-abre-sacola><span>Ver carrinho e enviar</span><span class="n" data-n-txt>0 itens</span></button>
+
+<div class="veu" id="veu"></div>
+
+<div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
+ <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+ <div class="fi"><img id="esc-img" src="img/loja-por-dentro.webp" alt="Foto do brinquedo" width="720" height="900"></div>
+ <form class="cx" id="esc-form">
+  <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
+  <h3 id="esc-nome"></h3>
+  <p class="pr" id="esc-pr"></p>
+  <p class="ds" id="esc-ds"></p>
+  <a class="mono ig" id="esc-ig" href="#" target="_blank" rel="noopener">Ver no Instagram da loja</a>
+  <div class="campo" id="esc-tam"></div>
+  <div class="campo"><label class="mono" for="esc-q">Quantidade</label>
+   <div class="qtd"><button type="button" data-q="-1" aria-label="Menos uma">−</button><output id="esc-q">1</output><button type="button" data-q="1" aria-label="Mais uma">+</button></div>
+  </div>
+  <div class="acs"><button type="submit" class="btn btn-esc">Adicionar ao carrinho</button></div>
+ </form>
 </div>
 
-<section id="brinquedos">
- <div class="hd"><div><div class="k">Os brinquedos</div><h2 class="serif rv">Pra cada idade,<br><i>um jeito de brincar.</i></h2></div>
- <p class="lead rv">Escolha a categoria e peça o catálogo pelo WhatsApp. A equipe ajuda a achar o brinquedo certo.</p></div>
- <div class="cats">
-  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1505003098838-83ce5356c228?w=1000&q=80&auto=format&fit=crop" alt="Trenzinho de madeira" loading="lazy"></div><span class="tag">01</span><div class="tx"><h3>Madeira</h3><p>Carrinhos, fogõezinhos e encaixes</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="10" fill="#fff8ec"/></svg></div></a>
-  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1489850846882-35ef10a4b480?w=1000&q=80&auto=format&fit=crop" alt="Criança montando um jogo de blocos" loading="lazy"></div><span class="tag">02</span><div class="tx"><h3>Jogos</h3><p>Enigmas e jogos pra toda idade</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M50 10l42 76H8z" fill="#fff8ec"/></svg></div></a>
-  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1539632346654-dd4c3cffad8c?w=1000&q=80&auto=format&fit=crop" alt="Brinquedo de letras do alfabeto" loading="lazy"></div><span class="tag">03</span><div class="tx"><h3>Alfabetização</h3><p>Pra aprender brincando</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#fff8ec"/></svg></div></a>
-  <a class="card" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais."><div class="face front"><div class="ph"><img src="https://images.unsplash.com/photo-1504484656217-38f8ffc617f9?w=1000&q=80&auto=format&fit=crop" alt="Bebê brincando com xilofone" loading="lazy"></div><span class="tag">04</span><div class="tx"><h3>Bebês</h3><p>Chocalhos e primeiros brinquedos</p><span class="go">Pedir catálogo</span></div></div><div class="face back"><svg viewBox="0 0 100 100"><path d="M10 80a40 40 0 0 1 80 0z" fill="#fff8ec"/></svg></div></a>
+<aside class="sac" id="sac" aria-label="Carrinho" aria-hidden="true">
+ <div class="cab-s"><b>Seu carrinho</b><button type="button" class="fecha" data-fecha aria-label="Fechar carrinho"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button></div>
+ <ul id="sac-lista"></ul>
+ <div class="pe">
+  <div class="tt"><span id="sac-qt">0 itens</span><span id="sac-tt"></span></div>
+  <a class="btn btn-am" id="sac-env" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Enviar pedido no WhatsApp</a>
+  <small>A loja confirma estoque, cor e valor pelo WhatsApp.</small>
  </div>
-</section>
-
-<section class="difs" id="por-que">
- <div class="k">Por que a Uni Duni Tê</div>
- <h2 class="serif rv">O que as famílias<br><i>contam no Google.</i></h2>
- <div class="dgrid">
-  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><rect x="2" y="2" width="50" height="50" rx="8" fill="#e5573f"/></svg><h3>Ajuda pra escolher</h3><p>A equipe explica os brinquedos e indica o ideal pra idade e o jeito de cada criança.</p></div>
-  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><path d="M27 2l25 48H2z" fill="#ffd977"/></svg><h3>Indicada por quem entende</h3><p>Tem cliente que chegou por indicação da fonoaudióloga do filho.</p></div>
-  <div class="dif"><svg class="ic" viewBox="0 0 54 54"><circle cx="27" cy="27" r="25" fill="none" stroke="#fff8ec" stroke-width="2"/><circle cx="27" cy="27" r="10" fill="#fff8ec"/></svg><h3>Preço justo</h3><p>Bons produtos e preço justo, como contam os clientes no Google.</p></div>
- </div>
- <div class="strip"><img id="simg" src="https://images.unsplash.com/photo-1777351396220-9a3801de44df?w=1800&q=80&auto=format&fit=crop" alt="Cesto com blocos de madeira coloridos" loading="lazy"></div>
-</section>
-
-<section class="visit" id="visite">
- <div>
-  <div class="k">Visite a loja</div>
-  <h2 class="serif rv">Pertinho,<br><i>no Estreito.</i></h2>
-  <div class="info">
-   <div><span class="l">Endereço</span><span>R. Profa. Antonieta de Barros, 68, Estreito, Florianópolis, SC</span></div>
-   <div><span class="l">Horário</span><span>Seg a sex 9h às 18h · Sáb 9h às 12h</span></div>
-   <div><span class="l">Instagram</span><a class="u" href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">@unidunitefloripa</a></div>
-  </div>
-  <div style="margin-top:34px"><a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a></div>
- </div>
- <div class="map"><iframe title="Mapa da Uni Duni Tê" src="https://www.google.com/maps?q=Rua%20Professora%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC&output=embed"></iframe></div>
-</section>
-
-<section class="end" id="contato">
- <div class="conf" id="conf">
-  <svg class="c" style="left:8%;top:14%;width:70px" viewBox="0 0 100 100"><rect width="100" height="100" rx="12" fill="#e5573f"/></svg>
-  <svg class="c" style="right:10%;top:18%;width:84px" viewBox="0 0 100 80"><path d="M50 0l50 80H0z" fill="#22314a"/></svg>
-  <svg class="c" style="left:14%;bottom:14%;width:56px" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#ffd977"/></svg>
-  <svg class="c" style="right:14%;bottom:16%;width:92px" viewBox="0 0 200 100"><path d="M0 100a100 100 0 0 1 200 0z" fill="#dfe2e8" stroke="#22314a" stroke-width="3"/></svg>
- </div>
- <div>
-  <div class="k" style="position:relative;z-index:2">Próximo passo</div>
-  <h2 class="serif rv">Vamos escolher<br><i>juntos?</i></h2>
-  <p>Conte a idade e o jeito da criança. A Uni Duni Tê ajuda a achar o brinquedo certo.</p>
-  <a class="btn f" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais.">Ver catálogo no WhatsApp</a>
- </div>
-</section>
-
-<footer><span>Uni Duni Tê · Brinquedos educativos em Florianópolis, SC</span><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">@unidunitefloripa</a></footer>
-
-<a class="wa" href="https://wa.me/554833072414?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Uni%20Duni%20T%C3%AA%20e%20quero%20saber%20mais." aria-label="Falar com a Uni Duni Tê no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.6 4.9c2 .9 2.8 1 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg><span>WhatsApp</span></a>
+</aside>
 
 <script>
 (function(){
- if(!window.gsap) return;
- if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.getElementById('hint').style.display='none';return}
+ // Contato da loja e fonte do catálogo (pode ser o link CSV de uma planilha do Google publicada na web)
+ var WHATSAPP = '554833072414';
+ var CATALOGO_URL = 'catalogo.csv';
+ // Departamentos: cada peça entra em um só (coluna linha)
+ var LINHAS = ['Todas','Madeira','Jogos','Cartas','Bebê'];
+ var CATALOGO_RESERVA = `nome,categoria,linha,descricao,preco,foto,fonte,status
+Andador Infantil,Andador,Bebê,"Andador sem pedal que ajuda no equilíbrio e na coordenação dos pequenos. Nas cores azul, rosa e vermelho.","R$ 299,00",img/andador-infantil.webp,https://www.instagram.com/reel/Dg8TdHmPtPR/,disponivel
+Gangorra Cavalinho,Balanço,Bebê,"Cavalinho de balanço com assento com encosto, apoio para os pés e punho. Azul, rosa ou vermelho.",,img/gangorra-cavalinho.webp,https://www.instagram.com/reel/Dg8TdHmPtPR/,disponivel
+Xilofone e Piano 2 em 1,Musical,Madeira,"Brinquedo musical da Yins Kids: xilofone colorido e teclado de piano na mesma base de madeira, com cartão de música.",,img/xilofone-piano.webp,https://www.instagram.com/p/DgQY0D6HZV5/,disponivel
+Balança de Equilíbrio Casa e Natureza,Equilíbrio,Madeira,"Da Yins Kids: base de madeira que balança, com casinhas e árvores para equilibrar em cima.",,img/balanca-equilibrio.webp,https://www.instagram.com/reel/DhNcjgkv4MG/,disponivel
+Boliche Faz de Conta,Boliche,Madeira,"Pinos de madeira numerados, cada um com um bichinho, e bola para derrubar.",,img/boliche-faz-de-conta.webp,https://www.instagram.com/reel/DhNenjTv7IA/,disponivel
+Casa de bonecas de madeira,Casinha,Madeira,"Casinha de madeira com telhado, janelas e móveis.",,img/casa-de-bonecas.webp,https://www.instagram.com/reel/Dgpt-NrPQ_v/,disponivel
+Trem de encaixe,Encaixe,Madeira,Trenzinho de puxar com peças coloridas de encaixar por forma e cor.,,img/trem-de-encaixe.webp,https://www.instagram.com/reel/Dgpt-NrPQ_v/,disponivel
+Quebra-Cabeça Empilhável Arco-Íris,Quebra-cabeça,Madeira,Da Yins Kids: arcos coloridos de madeira para empilhar e montar.,,img/quebra-cabeca-arco-iris.webp,https://www.instagram.com/reel/DgQSJpTvguR/,disponivel
+Quebra-cabeças sextavados,Quebra-cabeça,Madeira,"Quebra-cabeças de madeira em forma de hexágono, com frutas, legumes e bichos.",,img/quebra-cabecas-sextavados.webp,https://www.instagram.com/reel/Dgpt-NrPQ_v/,disponivel
+Quadro de Desenho Ajustável Dupla Face,Desenho,Madeira,Da Yins Kids: cavalete com lousa de um lado e quadro branco do outro.,,img/quadro-dupla-face.webp,https://www.instagram.com/reel/Dg8TdHmPtPR/,disponivel
+Cilada,Tabuleiro,Jogos,"Jogo da Estrela, nova edição, com mais de 50 desafios.",,img/cilada.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Ilustração,Tabuleiro,Jogos,Jogo de desenhar e adivinhar com 240 cartas.,,img/ilustracao.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Boa Viagem Brasil,Tabuleiro,Jogos,Jogo de tabuleiro que viaja pelo Brasil.,,img/boa-viagem-brasil.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Hora do Rush,Lógica,Jogos,"Desafio de lógica: o seu carro é o vermelho e você só tem uma saída.",,img/hora-do-rush.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Fanáticos da Bola,Tabuleiro,Jogos,Jogo de tabuleiro com tema de futebol.,,img/fanaticos-da-bola.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Tabuleiro de ludo,Tabuleiro,Jogos,Tabuleiro de madeira com ludo.,,img/tabuleiro-ludo.webp,https://www.instagram.com/reel/DgupocjvMqv/,disponivel
+Uno Flip,Cartas,Cartas,O Uno com cartas de dois lados.,,img/uno-flip.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Color Addict,Cartas,Cartas,Jogo de cartas com os nomes das cores.,,img/color-addict.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Rouba Monte Animais,Cartas,Cartas,Baralho de rouba monte com bichinhos.,,img/rouba-monte.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Cadê?,Cartas,Cartas,"Encontre as imagens iguais: de 2 a 8 jogadores, 56 cartas.",,img/cade.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Jogo da Memória Campeões Mundiais,Memória,Cartas,Jogo da memória com tema de futebol.,,img/jogo-da-memoria-campeoes.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Desafio das Operações,Matemática,Cartas,Jogo de cartas de contas com 55 cartas.,,img/desafio-das-operacoes.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Caras e Caretas,Flash cards,Cartas,"Cartas Geniais da Toyster sobre emoções, com espelho para imitar as caretas.",,img/caras-e-caretas.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Países e suas Bandeiras,Flash cards,Cartas,Cartas Geniais da Toyster com a bandeira e os dados de cada país.,,img/bandeiras.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Idiomas,Flash cards,Cartas,"Cartas Geniais da Toyster em português, inglês e espanhol.",,img/idiomas.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Animais Curiosos,Flash cards,Cartas,Cartas Geniais da Toyster sobre bichos curiosos.,,img/animais-curiosos.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Educa Frutas e Legumes,Flash cards,Cartas,Cartas com o nome e a figura de cada fruta e legume.,,img/educa-frutas-legumes.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Educa Emoções,Flash cards,Cartas,Cartas com as emoções em figuras.,,img/educa-emocoes.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel
+Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em figuras.,,img/educa-numeros.webp,https://www.instagram.com/reel/Dgu4T1NxSUX/,disponivel`;
+
+ var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
+ var waPreco = function(n){return wa('Olá! Vi o brinquedo '+n+' no site da Uni Duni Tê. Qual o preço e tem na loja?')};
+ document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá! Vi o site da Uni Duni Tê e quero saber mais.')});
+
+ function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+ function esc(s){return (s||'').toString().replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function parseCSV(txt){
+  txt=txt.replace(/^﻿/,'');
+  var rows=[],row=[],f='',q=false;
+  for(var i=0;i<txt.length;i++){
+   var c=txt[i];
+   if(q){if(c==='"'){if(txt[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+   else{
+    if(c==='"')q=true;
+    else if(c===','){row.push(f);f=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&txt[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}
+    else f+=c;
+   }
+  }
+  if(f!==''||row.length){row.push(f);rows.push(row)}
+  rows=rows.filter(function(r){return r.some(function(x){return x.trim()!==''})});
+  if(!rows.length)return [];
+  var h=rows.shift().map(norm);
+  return rows.map(function(r){var o={};h.forEach(function(k,j){o[k]=(r[j]||'').trim()});return o});
+ }
+ function linhasDe(p){return (p.linha||'').split('|').map(norm).filter(Boolean)}
+ function valor(s){var m=(s||'').replace(/\s/g,'').match(/(\d{1,3}(\.\d{3})*|\d+)(,\d{2})?/);if(!m)return null;return parseFloat(m[0].replace(/\./g,'').replace(',','.'))}
+ function reais(n){return 'R$ '+n.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+
+ var grid=document.getElementById('grid'),fl=document.getElementById('fl'),atual='Todas',PECAS={};
+ var icoMais='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 3v10M3 8h10"/></svg>';
+
+ function render(itens){
+  itens=itens.filter(function(p){return p.nome&&norm(p.status)!=='oculto'});
+  grid.innerHTML='';PECAS={};
+  itens.forEach(function(p,i){
+   var id=norm(p.nome).replace(/[^a-z0-9]+/g,'-');PECAS[id]=p;p.id=id;
+   var esg=norm(p.status)==='esgotado';
+   var el=document.createElement('article');
+   el.className='pc'+(esg?' esg':'');el.dataset.id=id;el.dataset.linhas=linhasDe(p).join('|');
+   el.innerHTML='<div class="im" role="button" tabindex="0" aria-label="Ver '+esc(p.nome)+'">'+(p.foto?'<img loading="lazy" src="'+esc(p.foto)+'" alt="'+esc(p.nome)+'">':'')+
+    (esg?'<span class="sold mono">Esgotado</span>':'<button type="button" class="qr" data-add="'+id+'">Adicionar ao carrinho '+icoMais+'</button>')+'</div>'+
+    '<div class="bd"><span class="ct mono">'+esc(p.categoria)+'</span><h3>'+esc(p.nome)+'</h3>'+
+    (p.descricao?'<p class="ds">'+esc(p.descricao)+'</p>':'')+(p.tamanhos?'<p class="tm">Tamanhos: '+esc(p.tamanhos)+'</p>':'')+
+    '<div class="rd">'+(p.preco?'<span class="pr">'+esc(p.preco)+'</span>':'<a class="pr cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço</a>')+'<button type="button" class="add" data-add="'+id+'">'+(esg?'Esgotado':icoMais+'Adicionar')+'</button></div></div>';
+   grid.appendChild(el);
+  });
+  fl.innerHTML='';
+  LINHAS.forEach(function(c){
+   var n=c==='Todas'?itens.length:itens.filter(function(p){return linhasDe(p).indexOf(norm(c))>-1}).length;
+   var b=document.createElement('button');b.type='button';b.dataset.linha=c;b.setAttribute('aria-pressed',c===atual?'true':'false');
+   b.innerHTML=esc(c)+'<sup>'+n+'</sup>';b.onclick=function(){filtrar(c)};fl.appendChild(b);
+  });
+  aplicar();
+ }
+ function aplicar(){
+  var vis=0;
+  grid.querySelectorAll('.pc').forEach(function(el){var ok=atual==='Todas'||el.dataset.linhas.split('|').indexOf(norm(atual))>-1;el.style.display=ok?'':'none';if(ok)vis++});
+  var v=grid.querySelector('.vazio');if(v)v.remove();
+  if(!vis){
+   var e=document.createElement('div');e.className='vazio';
+   e.innerHTML='<b>'+esc(atual)+'</b><p>Os brinquedos dessa coleção estão na loja. Chame no WhatsApp e peça as fotos.</p><a class="btn btn-esc" target="_blank" rel="noopener" href="'+esc(wa('Olá! Quero ver os brinquedos de '+atual+' da Uni Duni Tê.'))+'">Pedir fotos no WhatsApp</a>';
+   grid.appendChild(e);
+  }
+ }
+ function filtrar(c){
+  atual=c;
+  fl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.linha===c?'true':'false')});
+  aplicar();
+  if(!reduz)grid.querySelectorAll('.pc,.vazio').forEach(function(el,i){if(el.style.display==='none')return;el.animate([{opacity:0,transform:'translateY(18px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*40,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})});
+ }
+ // cada departamento abre a coleção dele no catálogo
+ document.querySelectorAll('[data-linha]').forEach(function(a){
+  if(a.tagName!=='A')return;
+  a.addEventListener('click',function(ev){
+   ev.preventDefault();filtrar(a.dataset.linha);
+   var y=document.getElementById('catalogo').getBoundingClientRect().top+scrollY-70;
+   scrollTo({top:y,behavior:reduz?'auto':'smooth'});
+   history.replaceState(null,'','#catalogo');
+  });
+ });
+
+ // sacola: guardada no aparelho (localStorage)
+ var CHAVE='uni-duni-te-carrinho',sacola=[];
+ try{sacola=JSON.parse(localStorage.getItem(CHAVE))||[]}catch(e){sacola=[]}
+ var veu=document.getElementById('veu'),escEl=document.getElementById('esc'),sacEl=document.getElementById('sac');
+ var escForm=document.getElementById('esc-form'),escQ=document.getElementById('esc-q'),escTam=document.getElementById('esc-tam'),pecaAtual=null,ultimoFoco=null;
+
+ function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(sacola))}catch(e){}desenhaSacola()}
+ function totalPecas(){return sacola.reduce(function(s,i){return s+i.qtd},0)}
+ function abre(el){ultimoFoco=document.activeElement;veu.classList.add('on');el.classList.add('on');el.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';var f=el.querySelector('select,input,button');if(f)setTimeout(function(){f.focus()},60)}
+ function fecha(){[escEl,sacEl].forEach(function(e){e.classList.remove('on');e.setAttribute('aria-hidden','true')});veu.classList.remove('on');document.body.style.overflow='';if(ultimoFoco)ultimoFoco.focus()}
+ veu.onclick=fecha;
+ document.querySelectorAll('[data-fecha]').forEach(function(b){b.onclick=fecha});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+
+ function opcoesTam(p){
+  var s=(p.tamanhos||'').trim(),m=s.match(/(\d+)\s*(?:ao|a|até|-)\s*(\d+)/i);
+  if(m){var a=+m[1],b=+m[2],r=[];for(var n=a;n<=b;n+=(a%2===0?2:1))r.push(String(n));return r}
+  var l=s.split(/[,;\/]/).map(function(x){return x.trim()}).filter(Boolean);if(l.length>1)return l;
+  var d=linhasDe(p);
+  if(d.indexOf('infantil')>-1)return ['1','2','3','4','6','8','10','12','14','16'];
+  if(d.indexOf('acessorios')>-1)return ['Único'];
+  return ['P','M','G','GG'];
+ }
+ function escolher(id){
+  var p=PECAS[id];if(!p)return;pecaAtual=p;
+  document.getElementById('esc-img').src=p.foto;document.getElementById('esc-img').alt=p.nome;
+  document.getElementById('esc-cat').textContent=p.categoria;
+  document.getElementById('esc-nome').textContent=p.nome;
+  document.getElementById('esc-pr').innerHTML=p.preco?esc(p.preco):'<a class="cp" target="_blank" rel="noopener" href="'+esc(waPreco(p.nome))+'">Consulte o preço no WhatsApp</a>';
+  document.getElementById('esc-ds').textContent=p.descricao||'';
+  var ig=document.getElementById('esc-ig');if(p.fonte){ig.href=p.fonte;ig.style.display=''}else ig.style.display='none';
+  escTam.style.display='none';escTam.innerHTML='<input type="hidden" id="esc-t" value="único">';var t=[];
+  if(t.length)escTam.innerHTML='<span class="mono" id="esc-tl">Tamanho</span><div class="tams" role="radiogroup" aria-labelledby="esc-tl">'+t.map(function(s){return '<button type="button" role="radio" aria-checked="false" data-tam="'+esc(s)+'">'+esc(s)+'</button>'}).join('')+'</div><input type="hidden" id="esc-t" value=""><span class="dica" id="esc-aviso">Toque no tamanho. Se não achar o seu, peça no WhatsApp.</span>';
+  escTam.querySelectorAll('[data-tam]').forEach(function(b){b.onclick=function(){escTam.querySelectorAll('[data-tam]').forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');document.getElementById('esc-t').value=b.dataset.tam;var a=document.getElementById('esc-aviso');a.classList.remove('erro');a.textContent='Tamanho '+b.dataset.tam+' escolhido.'}});
+  escQ.value='1';escQ.textContent='1';
+  abre(escEl);
+ }
+ escEl.querySelectorAll('[data-q]').forEach(function(b){b.onclick=function(){var n=Math.max(1,Math.min(20,parseInt(escQ.textContent,10)+parseInt(b.dataset.q,10)));escQ.textContent=n}});
+ escForm.onsubmit=function(e){
+  e.preventDefault();
+  var tam=document.getElementById('esc-t').value.trim();if(!tam){var av=document.getElementById('esc-aviso');av.textContent='Escolha um tamanho para continuar.';av.classList.add('erro');var b1=escTam.querySelector('[data-tam]');if(b1)b1.focus();return}
+  var q=parseInt(escQ.textContent,10)||1,p=pecaAtual;
+  var ja=sacola.filter(function(i){return i.id===p.id&&norm(i.tamanho)===norm(tam)})[0];
+  if(ja)ja.qtd=Math.min(20,ja.qtd+q);else sacola.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
+  salvar();fecha();
+  grid.querySelectorAll('[data-add="'+p.id+'"].add').forEach(function(b){b.classList.add('ok');b.innerHTML='No carrinho ✓';setTimeout(function(){b.classList.remove('ok');b.innerHTML=icoMais+'Adicionar'},1800)});
+  document.querySelectorAll('.sacfix,.sac-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
+ };
+ grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b)return escolher(b.dataset.add);var v=e.target.closest('.im,h3');var c=v&&v.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)});
+ grid.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('im')){e.preventDefault();var c=e.target.closest('.pc');if(c&&!c.classList.contains('esg'))escolher(c.dataset.id)}});
+ document.querySelectorAll('[data-abre-sacola]').forEach(function(b){b.onclick=function(){abre(sacEl)}});
+
+ function mensagem(){
+  var l=['Olá! Montei meu pedido no site da Uni Duni Tê:',''];
+  sacola.forEach(function(i,k){l.push((k+1)+'. '+i.nome);l.push('   Quantidade: '+i.qtd+' | Preço: '+(i.preco||'a consultar'))});
+  var tt=totalValor();if(tt!==null)l.push('','Total: '+reais(tt));
+  l.push('','Pode confirmar se tem na loja e como faço para pagar e retirar?');
+  return l.join('\n');
+ }
+ function totalValor(){var s=0;for(var k=0;k<sacola.length;k++){var v=valor(sacola[k].preco);if(v===null)return null;s+=v*sacola[k].qtd}return sacola.length?s:null}
+ function desenhaSacola(){
+  var n=totalPecas(),txt=n+(n===1?' item':' itens');
+  document.querySelectorAll('[data-n]').forEach(function(e){e.textContent=n});
+  document.querySelectorAll('[data-n-txt]').forEach(function(e){e.textContent=txt});
+  document.body.classList.toggle('tem',n>0);
+  var ul=document.getElementById('sac-lista');
+  if(!sacola.length){ul.innerHTML='<li class="nada" style="display:block;border:0">Seu carrinho está vazio. Toque em Adicionar nos brinquedos que você gostou.</li>'}
+  else ul.innerHTML=sacola.map(function(i,k){
+   return '<li><img src="'+esc(i.foto)+'" alt=""><div><h4>'+esc(i.nome)+'</h4><p>'+(i.preco?esc(i.preco):'Consulte o preço')+'</p>'+
+    '<div class="qtd"><button type="button" data-mexe="'+k+'" data-d="-1" aria-label="Menos uma">−</button><output>'+i.qtd+'</output><button type="button" data-mexe="'+k+'" data-d="1" aria-label="Mais uma">+</button></div></div>'+
+    '<button type="button" class="tira" data-tira="'+k+'">Tirar</button></li>';
+  }).join('');
+  document.getElementById('sac-qt').textContent=txt;
+  var tt=totalValor();document.getElementById('sac-tt').textContent=tt!==null?reais(tt):(sacola.length?'Valores pelo WhatsApp':'');
+  var env=document.getElementById('sac-env');
+  env.href=sacola.length?wa(mensagem()):'#';
+  env.style.opacity=sacola.length?'':'.45';env.style.pointerEvents=sacola.length?'':'none';
+ }
+ document.getElementById('sac-lista').addEventListener('click',function(e){
+  var m=e.target.closest('[data-mexe]'),t=e.target.closest('[data-tira]');
+  if(m){var i=sacola[+m.dataset.mexe];i.qtd+=+m.dataset.d;if(i.qtd<1)sacola.splice(+m.dataset.mexe,1);else i.qtd=Math.min(20,i.qtd);salvar()}
+  if(t){sacola.splice(+t.dataset.tira,1);salvar()}
+ });
+ desenhaSacola();
+
+ var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})
+  .then(function(t){var d=parseCSV(t);if(!d.length)throw new Error('vazio');render(d)})
+  .catch(function(){render(parseCSV(CATALOGO_RESERVA))});
+
+ // revelação ao rolar; sem suporte, tudo aparece
+ var rv=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)||reduz){rv.forEach(function(e){e.classList.add('on')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+ rv.forEach(function(e){io.observe(e)});
+ setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
+})();
+</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+
+<script>
+(function(){
+ var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var grid=document.getElementById('grid');
+ // segunda vista no hover (detalhe ampliado da mesma foto)
+ function v2(){grid.querySelectorAll('.pc .im').forEach(function(im){var i=im.querySelector('img');if(!i||im.querySelector('.v2'))return;var c=i.cloneNode();c.className='v2';c.alt='';c.setAttribute('aria-hidden','true');c.loading='lazy';im.insertBefore(c,i.nextSibling)})}
+ // revelar ao rolar com escalonamento
+ var io='IntersectionObserver' in window&&!reduz?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
+ function marca(el,cls,d){if(el.dataset.mk)return;el.dataset.mk=1;el.classList.add(cls);if(d!=null)el.style.setProperty('--d',d+'s');if(io)io.observe(el);else el.classList.add('on')}
+ function cards(){var k=0;grid.querySelectorAll('.pc').forEach(function(p){if(p.style.display==='none')return;marca(p,'rvi',(k++%4)*0.08)})}
+ new MutationObserver(function(){v2();cards();progresso()}).observe(grid,{childList:true});
+ document.querySelectorAll('.fotos figure,.info,.mapa').forEach(function(e,i){marca(e,'rv2',i*0.08)});
+ document.querySelectorAll('.fotos figure').forEach(function(e){marca(e,'zm')});
+ document.querySelectorAll('.final h2,.final .bts,.indice a').forEach(function(e,i){marca(e,'rv2',(i%3)*0.07)});
+ setTimeout(function(){document.querySelectorAll('.rv2,.zm,.rvi').forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('on')})},2600);
+ // topo encolhe ao rolar
+ var hd=document.querySelector('header');addEventListener('scroll',function(){hd.classList.toggle('min',scrollY>40)},{passive:true});
+ // carrossel: barra de progresso no celular
+ var ar=document.createElement('div');ar.className='arrasta mono';ar.innerHTML='<span>Arraste</span><span class="barra"><i></i></span>';grid.parentNode.insertBefore(ar,grid.nextSibling);
+ var bi=ar.querySelector('i');
+ function progresso(){var m=grid.scrollWidth-grid.clientWidth;var w=grid.clientWidth/Math.max(grid.scrollWidth,1);bi.style.width=(w*100)+'%';bi.style.transform='translateX('+(m>0?grid.scrollLeft/m*(1/w-1)*100:0)+'%)'}
+ grid.addEventListener('scroll',progresso,{passive:true});addEventListener('resize',progresso);
+ // microanimação ao adicionar: a foto voa até o carrinho
+ var origem=null;
+ grid.addEventListener('click',function(e){var b=e.target.closest('[data-add]');if(!b)return;var pc=b.closest('.pc');var im=pc&&pc.querySelector('.im img');origem={r:(im||b).getBoundingClientRect(),src:im?im.currentSrc||im.src:''}},true);
+ function total(){var e=document.querySelector('[data-n]');return e?parseInt(e.textContent,10)||0:0}
+ var form=document.getElementById('esc-form');var antes=0;
+ form.addEventListener('submit',function(){antes=total()},true);
+ form.addEventListener('submit',function(){setTimeout(function(){if(total()<=antes||!origem)return;
+  var alvo=[].slice.call(document.querySelectorAll('.sac-bt,.sacfix')).filter(function(x){var r=x.getBoundingClientRect();return r.width>0&&getComputedStyle(x).display!=='none'})[0];
+  if(!alvo||reduz)return;
+  alvo.querySelectorAll('.n').forEach(function(n){n.classList.remove('pula');void n.offsetWidth;n.classList.add('pula')});
+  var a=alvo.getBoundingClientRect(),o=origem.r;var v=document.createElement('div');v.className='voa';v.innerHTML=origem.src?'<img src="'+origem.src+'" alt="">':'';document.body.appendChild(v);
+  var x0=o.left+o.width/2-23,y0=o.top+o.height/2-23,x1=a.left+a.width/2-23,y1=a.top+a.height/2-23;
+  var an=v.animate([{transform:'translate('+x0+'px,'+y0+'px) scale(1.6)',opacity:0},{transform:'translate('+x0+'px,'+(y0-30)+'px) scale(1.4)',opacity:1,offset:.18},{transform:'translate('+((x0+x1)/2)+'px,'+(Math.min(y0,y1)-90)+'px) scale(1)',opacity:1,offset:.6},{transform:'translate('+x1+'px,'+y1+'px) scale(.35)',opacity:.2}],{duration:900,easing:'cubic-bezier(.5,0,.3,1)'});
+  v.style.left='0';v.style.top='0';an.onfinish=function(){v.remove()};
+ },30)});
+ // carrinho: itens entram em sequência
+ var sac=document.getElementById('sac');
+ new MutationObserver(function(){if(!sac.classList.contains('on')||reduz)return;sac.querySelectorAll('li').forEach(function(li,i){li.animate([{opacity:0,transform:'translateX(24px)'},{opacity:1,transform:'none'}],{duration:500,delay:120+i*60,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})})}).observe(sac,{attributes:true,attributeFilter:['class']});
+ v2();cards();progresso();
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+ if(!window.gsap)return;
+ var hint=document.getElementById('hint');
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){if(hint)hint.style.display='none';return}
  gsap.registerPlugin(ScrollTrigger);
- gsap.ticker.lagSmoothing(0);
- const mob=innerWidth<860;
- /* título */
- gsap.from('#h1 .w',{opacity:0,y:50,duration:1,stagger:.1,ease:'power3.out',delay:.1});
- gsap.from('.hero .hf',{opacity:0,y:24,duration:.9,stagger:.1,ease:'power3.out',delay:.5});
- /* blocos caindo com física simples (bounce) */
- const play=document.getElementById('play'),bl=gsap.utils.toArray('#play .b');
+ var mob=innerWidth<860;
+ // blocos caindo e quicando no topo
+ var play=document.getElementById('play'),bl=gsap.utils.toArray('#play .b');
  function drop(){
-  const H=play.offsetHeight;
-  gsap.killTweensOf(bl);
-  bl.forEach((b,i)=>{
-   const r=b.getBoundingClientRect(),pr=play.getBoundingClientRect();
-   const fall=(r.bottom-pr.top)+H*.35;
-   const rot=i===0?0:gsap.utils.random(-28,28);
-   const tl=gsap.timeline({delay:.35+i*.22});
+  var H=play.offsetHeight;gsap.killTweensOf(bl);
+  bl.forEach(function(b,i){
+   gsap.set(b,{y:0,rotation:0,scaleX:1,scaleY:1});
+   var r=b.getBoundingClientRect(),pr=play.getBoundingClientRect();
+   var fall=(r.bottom-pr.top)+H*.35,rot=i===0?0:gsap.utils.random(-28,28);
+   var tl=gsap.timeline({delay:.35+i*.22});
    tl.fromTo(b,{y:-fall,rotation:rot,opacity:1},{y:0,duration:.95,ease:'bounce.out'})
      .to(b,{rotation:0,duration:.55,ease:'elastic.out(1,.45)'},'-=.55')
      .fromTo(b,{scaleY:1,scaleX:1},{scaleY:.9,scaleX:1.06,transformOrigin:'50% 100%',duration:.08,yoyo:true,repeat:1,ease:'power1.out'},.34);
   });
  }
- drop();
- play.addEventListener('click',drop);
- /* leve balanço com o mouse */
- if(!mob)play.addEventListener('mousemove',e=>{const r=play.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;gsap.to(bl.slice(1),{x:i=>x*(6+i*4),duration:.8,ease:'power2.out',overwrite:'auto'})});
- /* contadores */
- document.querySelectorAll('.cnt').forEach(c=>{const to=+c.dataset.to,d=+c.dataset.d,o={v:0};
-  gsap.to(o,{v:to,duration:2,ease:'power2.out',scrollTrigger:{trigger:c,start:'top 97%',once:true},onUpdate(){c.textContent=o.v.toFixed(d).replace('.',',')},onComplete(){c.textContent=to.toFixed(d).replace('.',',')}})});
- gsap.utils.toArray('.st').forEach((s,i)=>gsap.from(s,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 97%',once:true}}));
- /* cards que viram (flip 3D) */
- gsap.utils.toArray('.card').forEach((c,i)=>gsap.fromTo(c,{rotationY:180,y:30},{rotationY:0,y:0,duration:1.2,delay:mob?0:i*.14,ease:'power3.inOut',scrollTrigger:{trigger:c,start:'top 97%',once:true}}));
- /* revelações */
- gsap.utils.toArray('.rv,section .k').forEach(e=>gsap.from(e,{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:e,start:'top 97%',once:true}}));
- gsap.utils.toArray('.dif').forEach((d,i)=>{gsap.from(d,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 97%',once:true}});
-  gsap.from(d.querySelector('.ic'),{y:-80,rotation:-40,duration:1,delay:mob?.1:.1+i*.12,ease:'bounce.out',scrollTrigger:{trigger:d,start:'top 97%',once:true}})});
+ drop();play.addEventListener('click',drop);
+ if(!mob)play.addEventListener('mousemove',function(e){var r=play.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5;gsap.to(bl.slice(1),{x:function(i){return x*(6+i*4)},duration:.8,ease:'power2.out',overwrite:'auto'})});
+ // cards das coleções que viram
+ gsap.utils.toArray('.card').forEach(function(c,i){gsap.fromTo(c,{rotationY:180,y:30},{rotationY:0,y:0,duration:1.2,delay:mob?(i%2)*.12:i*.14,ease:'power3.inOut',scrollTrigger:{trigger:c,start:'top 95%',once:true}})});
+ // ícones que caem e quicam
+ gsap.utils.toArray('.dif').forEach(function(d,i){
+  gsap.from(d,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 95%',once:true}});
+  gsap.from(d.querySelector('.ic'),{y:-80,rotation:-40,duration:1,delay:mob?.1:.1+i*.12,ease:'bounce.out',scrollTrigger:{trigger:d,start:'top 95%',once:true}});
+ });
+ // foto da loja desliza devagar (só transform, sem filtro)
  gsap.to('#simg',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.strip',start:'top bottom',end:'bottom top',scrub:true}});
- gsap.from('.map',{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.map',start:'top 97%',once:true}});
- gsap.utils.toArray('#conf .c').forEach((c,i)=>{gsap.from(c,{y:-300,rotation:gsap.utils.random(-90,90),opacity:0,duration:1.2,delay:i*.15,ease:'bounce.out',scrollTrigger:{trigger:'.end',start:'top 90%',once:true}});
-  gsap.to(c,{yPercent:(i%2?-1:1)*60,ease:'none',scrollTrigger:{trigger:'.end',start:'top bottom',end:'bottom top',scrub:true}})});
- gsap.from('.end p,.end .btn',{opacity:0,y:24,duration:.9,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.end',start:'top 90%',once:true}});
+ // confete no final
+ gsap.utils.toArray('#conf .c').forEach(function(c,i){
+  gsap.from(c,{y:-300,rotation:gsap.utils.random(-90,90),opacity:0,duration:1.2,delay:i*.15,ease:'bounce.out',scrollTrigger:{trigger:'.final',start:'top 90%',once:true}});
+ });
 })();
-</script></body></html>
+</script>
+</body></html>
