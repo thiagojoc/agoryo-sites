@@ -1,12 +1,12 @@
-nome,linha,preco,foto,fonte,descricao
-Secador Philco 4 em 1,Eletros,,img/secador-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,"Secador Fast Dry com bocais, um dos eletros que mais saem na loja."
-Prancha Lizze Extreme 127V,Eletros,,img/prancha-lizze.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,Prancha Lizze Extreme na versão 127V.
-Escova rotativa Philco,Eletros,,img/escova-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,Escova secadora rotativa da Philco.
-Modelador cacheador Philco,Eletros,,img/modelador-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,Modelador da Philco para cachos.
-Love Kit Fran,Maquiagem|Presentes,,img/love-kit-fran.jpg,https://www.instagram.com/p/Demo1IuzGQC/,"Kit da Fran by Franciny Ehlke que chega num coração, em caixa de presente."
-Bride Kit Fran,Maquiagem|Presentes,,img/bride-kit-fran.jpg,https://www.instagram.com/p/Demo1IuzGQC/,"Lip, blush e shine dentro de um anel, em caixa de presente."
-Linha Fix Vizzela,Maquiagem,,img/vizzela-fix.jpg,https://www.instagram.com/p/DeNhN95zb4q/,Lançamento da Vizzela trazido da Beauty Fair 2026.
-Truss Uso Obrigatório,Cabelo,,img/truss-uso-obrigatorio.jpg,https://www.instagram.com/p/DePCfHkx0cu/,"Linha para fortalecer, reparar e devolver vitalidade aos fios."
-Truss Hydra Air,Cabelo,,img/truss-hydra-air.jpg,https://www.instagram.com/p/DePCfHkx0cu/,Hidratação e fios mais macios.
-Truss Nutri Infusion,Cabelo,,img/truss-nutri-infusion.jpg,https://www.instagram.com/p/DePCfHkx0cu/,"Nutrição e cabelo sedoso, cheio de brilho."
-Lady in Red Kiss New York,Presentes,,img/lady-in-red.jpg,https://www.instagram.com/p/DggREQhTW9E/,"Loção, body wash e creme da linha, o kit que as meninas da loja indicaram pro amigo secreto."
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Secador Philco 4 em 1,Secador,Eletros,"Secador Fast Dry com bocais, um dos eletros que mais saem na loja.",,,img/secador-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,disponivel
+Prancha Lizze Extreme 127V,Prancha,Eletros,Prancha Lizze Extreme na versão 127V.,,,img/prancha-lizze.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,disponivel
+Escova rotativa Philco,Escova secadora,Eletros,Escova secadora rotativa da Philco.,,,img/escova-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,disponivel
+Modelador cacheador Philco,Modelador,Eletros,Modelador da Philco para cachos.,,,img/modelador-philco.jpg,https://www.instagram.com/p/Df-4xwNTR0V/,disponivel
+Love Kit Fran,Kit de maquiagem,Maquiagem|Presentes,"Kit da Fran by Franciny Ehlke que chega num coração, em caixa de presente.",,,img/love-kit-fran.jpg,https://www.instagram.com/p/Demo1IuzGQC/,disponivel
+Bride Kit Fran,Kit de maquiagem,Maquiagem|Presentes,"Lip, blush e shine dentro de um anel, em caixa de presente.",,,img/bride-kit-fran.jpg,https://www.instagram.com/p/Demo1IuzGQC/,disponivel
+Linha Fix Vizzela,Maquiagem,Maquiagem,Lançamento da Vizzela trazido da Beauty Fair 2026.,,,img/vizzela-fix.jpg,https://www.instagram.com/p/DeNhN95zb4q/,disponivel
+Truss Uso Obrigatório,Tratamento,Cabelo,"Linha para fortalecer, reparar e devolver vitalidade aos fios.",,,img/truss-uso-obrigatorio.jpg,https://www.instagram.com/p/DePCfHkx0cu/,disponivel
+Truss Hydra Air,Tratamento,Cabelo,Hidratação e fios mais macios.,,,img/truss-hydra-air.jpg,https://www.instagram.com/p/DePCfHkx0cu/,disponivel
+Truss Nutri Infusion,Tratamento,Cabelo,"Nutrição e cabelo sedoso, cheio de brilho.",,,img/truss-nutri-infusion.jpg,https://www.instagram.com/p/DePCfHkx0cu/,disponivel
+Lady in Red Kiss New York,Corpo e banho,Presentes,"Loção, body wash e creme da linha, o kit que as meninas da loja indicaram pro amigo secreto.",,,img/lady-in-red.jpg,https://www.instagram.com/p/DggREQhTW9E/,disponivel

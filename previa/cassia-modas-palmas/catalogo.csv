@@ -1,13 +1,13 @@
-nome,linha,preco,foto,fonte
-Sandália com pingentes nude,Calçados,"R$ 39,90 à vista",img/papete-nude.jpg,https://www.instagram.com/p/DgvSnZxkSiL/
-Sandália com pingentes marinho,Calçados,"R$ 39,90",img/papete-marinho.jpg,https://www.instagram.com/p/DgvVVZ9lNE7/
-Sandália com corrente branca,Calçados,,img/papete-branca.jpg,https://www.instagram.com/p/DgvUvZQlA2F/
-Sandália com pingentes preta,Calçados,,img/papete-preta.jpg,https://www.instagram.com/p/DgvYDHmFJaS/
-Chinelo com pedraria caramelo,Calçados,,img/chinelo-caramelo.jpg,https://www.instagram.com/p/DgYKyLFD4E2/
-Chinelo com pedraria preto,Calçados,,img/chinelo-preto.jpg,https://www.instagram.com/p/DgYKblUj-3K/
-Chinelo com pedraria marrom,Calçados,,img/chinelo-marrom.jpg,https://www.instagram.com/p/DgYILSYD7gk/
-Rasteira RAFITTHY preta,Calçados,,img/rasteira-preta.jpg,https://www.instagram.com/p/DgaEgSfkos1/
-Rasteira RAFITTHY bege,Calçados,,img/rasteira-bege.jpg,https://www.instagram.com/p/DgaFDliEsVQ/
-Bolsa RAFITTHY preta,Bolsas e acessórios,,img/bolsa-preta.jpg,https://www.instagram.com/p/DgaEgSfkos1/
-Bolsa RAFITTHY caramelo,Bolsas e acessórios,,img/bolsa-caramelo.jpg,https://www.instagram.com/p/DgaFDliEsVQ/
-Conjunto RAFITTHY preto,Bolsas e acessórios,,img/conjunto-preto.jpg,https://www.instagram.com/p/DgaEgSfkos1/
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Sandália com pingentes nude,Sandálias,Calçados,"Trançada, com pingentes de borboleta, flor e pérola.","R$ 39,90 à vista",,img/papete-nude.jpg,https://www.instagram.com/p/DgvSnZxkSiL/,disponivel
+Sandália com pingentes marinho,Sandálias,Calçados,"Azul-marinho, com pingentes coloridos nas tiras.","R$ 39,90",,img/papete-marinho.jpg,https://www.instagram.com/p/DgvVVZ9lNE7/,disponivel
+Sandália com corrente branca,Sandálias,Calçados,"Trançada, com corrente dourada e pingentes de brilho.",,,img/papete-branca.jpg,https://www.instagram.com/p/DgvUvZQlA2F/,disponivel
+Sandália com pingentes preta,Sandálias,Calçados,"Preta, com pingentes de flor, coração e borboleta.",,,img/papete-preta.jpg,https://www.instagram.com/p/DgvYDHmFJaS/,disponivel
+Chinelo com pedraria caramelo,Chinelos,Calçados,Plataforma com tira de pedraria dourada.,,,img/chinelo-caramelo.jpg,https://www.instagram.com/p/DgYKyLFD4E2/,disponivel
+Chinelo com pedraria preto,Chinelos,Calçados,Plataforma matelassê com tira de pedraria dourada.,,,img/chinelo-preto.jpg,https://www.instagram.com/p/DgYKblUj-3K/,disponivel
+Chinelo com pedraria marrom,Chinelos,Calçados,Plataforma marrom com tira de pedraria.,,,img/chinelo-marrom.jpg,https://www.instagram.com/p/DgYILSYD7gk/,disponivel
+Rasteira RAFITTHY preta,Rasteiras,Calçados,Tiras cruzadas com o monograma RR.,,,img/rasteira-preta.jpg,https://www.instagram.com/p/DgaEgSfkos1/,disponivel
+Rasteira RAFITTHY bege,Rasteiras,Calçados,Tiras claras com o monograma RR.,,,img/rasteira-bege.jpg,https://www.instagram.com/p/DgaFDliEsVQ/,disponivel
+Bolsa RAFITTHY preta,Bolsas,Bolsas e acessórios,Tiracolo com fecho triangular dourado e alça larga com monograma.,,,img/bolsa-preta.jpg,https://www.instagram.com/p/DgaEgSfkos1/,disponivel
+Bolsa RAFITTHY caramelo,Bolsas,Bolsas e acessórios,"Aba caramelo, base com monograma e alça larga.",,,img/bolsa-caramelo.jpg,https://www.instagram.com/p/DgaFDliEsVQ/,disponivel
+Conjunto RAFITTHY preto,Conjuntos,Bolsas e acessórios,"Rasteira e bolsa pretas da mesma linha, com alça de monograma.",,,img/conjunto-preto.jpg,https://www.instagram.com/p/DgaEgSfkos1/,disponivel

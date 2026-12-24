@@ -1,9 +1,9 @@
-nome,linha,preco,foto,fonte,descricao
-Solar tartaruga,Solar,,img/solar-tartaruga.jpg,https://www.instagram.com/p/DhAs23iEVrN/,Óculos de sol que a Colibri também faz com o seu grau.
-Armação cristal fina,Grau|Coleção Exclusiva,,img/cristal-dourada.jpg,https://www.instagram.com/p/DhDYGBCFvzG/,Da Coleção Exclusiva Colibri. Peças limitadas.
-Preta marcante,Grau,,img/preta-quadrada.jpg,https://www.instagram.com/p/DhQL8qFEQtQ/,Preto que não tem nada de básico: estiloso e moderno.
-Translúcida clara,Grau,,img/gatinho-rose.jpg,https://www.instagram.com/p/DhS_EpyHYMb/,Da coleção nova e exclusiva da loja.
-Gatinho fumê,Grau,,img/gatinho-preta.jpg,https://www.instagram.com/p/DhS6C-FnUau/,Da coleção nova e exclusiva da loja.
-Azul bicolor,Grau|Coleção Exclusiva,,img/azul-exclusiva.jpg,https://www.instagram.com/reel/DhDVM7miIze/,"Moderna e marcante, da Coleção Exclusiva Colibri."
-Animal print,Grau,,img/animal-print.jpg,https://www.instagram.com/reel/DhNkihvi1aj/,"Elegante, moderna e cheia de personalidade."
-Preta elegante,Grau,,img/preta-corrente.jpg,https://www.instagram.com/reel/DhNmVnJi9Vz/,Clássica com presença: elegância nos detalhes.
+nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
+Solar tartaruga,Óculos de sol,Solar,Óculos de sol que a Colibri também faz com o seu grau.,,,img/solar-tartaruga.jpg,https://www.instagram.com/p/DhAs23iEVrN/,disponivel
+Armação cristal fina,Armação de grau,Grau|Coleção Exclusiva,Da Coleção Exclusiva Colibri. Peças limitadas.,,,img/cristal-dourada.jpg,https://www.instagram.com/p/DhDYGBCFvzG/,disponivel
+Preta marcante,Armação de grau,Grau,Preto que não tem nada de básico: estiloso e moderno.,,,img/preta-quadrada.jpg,https://www.instagram.com/p/DhQL8qFEQtQ/,disponivel
+Translúcida clara,Armação de grau,Grau,Da coleção nova e exclusiva da loja.,,,img/gatinho-rose.jpg,https://www.instagram.com/p/DhS_EpyHYMb/,disponivel
+Gatinho fumê,Armação de grau,Grau,Da coleção nova e exclusiva da loja.,,,img/gatinho-preta.jpg,https://www.instagram.com/p/DhS6C-FnUau/,disponivel
+Azul bicolor,Armação de grau,Grau|Coleção Exclusiva,"Moderna e marcante, da Coleção Exclusiva Colibri.",,,img/azul-exclusiva.jpg,https://www.instagram.com/reel/DhDVM7miIze/,disponivel
+Animal print,Armação de grau,Grau,"Elegante, moderna e cheia de personalidade.",,,img/animal-print.jpg,https://www.instagram.com/reel/DhNkihvi1aj/,disponivel
+Preta elegante,Armação de grau,Grau,Clássica com presença: elegância nos detalhes.,,,img/preta-corrente.jpg,https://www.instagram.com/reel/DhNmVnJi9Vz/,disponivel
