@@ -483,6 +483,7 @@ header.min .logo img{height:44px;width:44px}
  <span class="mono">Botas <i></i> Chapéus <i></i> Calças <i></i> Camisas <i></i> Av. Ernesto Geisel, 5500 <i></i> Campo Grande, MS <i></i></span>
 </div></div>
 
+<div class="corda" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet"><path pathLength="1" d="M8,72 C150,40 330,104 520,70 C590,58 625,40 650,44 C712,52 716,108 652,108 C592,108 590,52 652,46 C700,42 735,52 780,62 C920,92 1060,96 1186,60"/><circle cx="1186" cy="62" r="5"/></svg></div>
 <section id="departamentos">
  <div class="wrap">
   <div class="cab rv">
@@ -499,6 +500,7 @@ header.min .logo img{height:44px;width:44px}
  </div>
 </section>
 
+<div class="corda flip" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet"><path pathLength="1" d="M8,72 C150,40 330,104 520,70 C590,58 625,40 650,44 C712,52 716,108 652,108 C592,108 590,52 652,46 C700,42 735,52 780,62 C920,92 1060,96 1186,60"/><circle cx="1186" cy="62" r="5"/></svg></div>
 <section id="catalogo">
  <div class="wrap">
   <div class="cab rv">
@@ -510,6 +512,24 @@ header.min .logo img{height:44px;width:44px}
  </div>
 </section>
 
+<section id="bota" aria-labelledby="bota-t">
+ <div class="wrap bota-g">
+  <div class="bota-tx rv">
+   <span class="rot mono">Antes de pedir</span>
+   <h2 id="bota-t">Descubra seu <em>número de bota.</em></h2>
+   <p>Pisa num papel no chão, encostado na parede, e marca a ponta do dedão. Mede do calcanhar até a marca e arrasta aqui.</p>
+  </div>
+  <div class="bota-cx rv">
+   <label for="bota-cm" class="mono">Seu pé mede</label>
+   <div class="bota-cm"><output id="bota-cm-o">25</output><span>cm</span></div>
+   <input type="range" id="bota-cm" min="21" max="31" step="0.5" value="25" aria-describedby="bota-nota">
+   <div class="bota-res"><span class="mono">Sua bota</span><b id="bota-n">38</b></div>
+   <div class="bota-bts"><a class="btn btn-am" id="bota-wa" target="_blank" rel="noopener" href="#">Pedir bota nesse número</a><a class="btn btn-cl" data-linha="Botas" href="#catalogo">Ver as botas</a></div>
+   <p class="dica" id="bota-nota">Referência da numeração brasileira. Cada forma calça de um jeito, então na loja a gente confirma no seu pé.</p>
+  </div>
+ </div>
+</section>
+<div class="corda" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet"><path pathLength="1" d="M8,72 C150,40 330,104 520,70 C590,58 625,40 650,44 C712,52 716,108 652,108 C592,108 590,52 652,46 C700,42 735,52 780,62 C920,92 1060,96 1186,60"/><circle cx="1186" cy="62" r="5"/></svg></div>
 <section id="visita">
  <div class="wrap">
   <div class="cab rv">
@@ -533,6 +553,7 @@ header.min .logo img{height:44px;width:44px}
  </div>
 </section>
 
+<div class="corda flip" aria-hidden="true"><svg viewBox="0 0 1200 120" preserveAspectRatio="xMidYMid meet"><path pathLength="1" d="M8,72 C150,40 330,104 520,70 C590,58 625,40 650,44 C712,52 716,108 652,108 C592,108 590,52 652,46 C700,42 735,52 780,62 C920,92 1060,96 1186,60"/><circle cx="1186" cy="62" r="5"/></svg></div>
 <section class="final">
  <div class="wrap">
   <span class="mono">Rancho Salim · Campo Grande</span>
@@ -732,7 +753,7 @@ Bota em couro cabeça,Botas,Botas,"Bota country preta em couro cabeça, com sola
   var q=parseInt(escQ.textContent,10)||1,p=pecaAtual;
   var ja=carrinho.filter(function(i){return i.id===p.id&&norm(i.tamanho)===norm(tam)})[0];
   if(ja)ja.qtd=Math.min(20,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
-  salvar();fecha();
+  salvar();fecha();if(window.ferro)window.ferro(p.id);
   grid.querySelectorAll('[data-add="'+p.id+'"].add').forEach(function(b){b.classList.add('ok');b.innerHTML='No carrinho ✓';setTimeout(function(){b.classList.remove('ok');b.innerHTML=icoMais+'Adicionar'},1800)});
   document.querySelectorAll('.sacfix,.sac-bt').forEach(function(b){b.classList.remove('pulsa');void b.offsetWidth;b.classList.add('pulsa')});
  };
@@ -830,6 +851,71 @@ Bota em couro cabeça,Botas,Botas,"Bota country preta em couro cabeça, com sola
  var sac=document.getElementById('sac');
  new MutationObserver(function(){if(!sac.classList.contains('on')||reduz)return;sac.querySelectorAll('li').forEach(function(li,i){li.animate([{opacity:0,transform:'translateX(24px)'},{opacity:1,transform:'none'}],{duration:500,delay:120+i*60,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})})}).observe(sac,{attributes:true,attributeFilter:['class']});
  v2();cards();progresso();
+})();
+</script>
+<style>
+/* laço de corda que se desenha ao rolar (só stroke-dashoffset de SVG) */
+.corda{height:0;position:relative;z-index:3;pointer-events:none;--hc:clamp(44px,9vw,120px)}
+.corda svg{position:absolute;left:0;width:100%;height:var(--hc);top:calc(var(--hc) / -2);display:block;overflow:hidden}
+.corda path{fill:none;stroke:#a0481a;stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.corda circle{fill:#a0481a;opacity:0;transition:opacity .4s}
+.corda.fim circle{opacity:1}
+.corda.flip svg{transform:scaleX(-1)}
+@media (max-width:640px){.corda path{stroke-width:10}.corda circle{r:9px}}
+.sem-mov .corda path{stroke-dashoffset:0}.sem-mov .corda circle{opacity:1}
+/* ferro de marcar na peça adicionada */
+.ferro{position:absolute;right:10px;top:10px;width:64px;height:64px;z-index:3;pointer-events:none;border-radius:50%;background:rgba(244,236,224,.78)}
+.ferro svg{width:100%;height:100%;display:block}
+@media (prefers-reduced-motion:no-preference){.ferro.bate{animation:ferro .7s cubic-bezier(.2,1.5,.4,1) both}}
+@keyframes ferro{0%{opacity:0;transform:scale(2.4) rotate(-25deg)}60%{opacity:1;transform:scale(.9) rotate(4deg)}100%{opacity:1;transform:none}}
+/* número de bota */
+#bota{background:var(--verde);color:var(--marfim)}
+.bota-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:center}
+.bota-tx{grid-column:1/span 6}.bota-cx{grid-column:8/span 5}
+.bota-tx h2{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.4vw,72px);line-height:1;letter-spacing:-.02em;margin:14px 0 22px}
+.bota-tx h2 em{color:#e8b77d}
+.bota-tx p{color:#d9c5ab;font-size:18px;line-height:1.6;max-width:44ch}
+.bota-cx{background:#3a2618;border:1px solid var(--linhac);border-radius:22px;padding:clamp(22px,3vw,36px)}
+.bota-cx label{color:#d9c5ab}
+.bota-cm{display:flex;align-items:baseline;gap:8px;margin:6px 0 14px}
+.bota-cm output{font-family:var(--serif);font-size:56px;font-weight:600;line-height:1}
+.bota-cm span{color:#d9c5ab;font-size:18px}
+#bota-cm{width:100%;accent-color:#e6ad6a;height:32px}
+.bota-res{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--linhac);margin-top:16px;padding-top:16px}
+.bota-res span{color:#d9c5ab}
+.bota-res b{font-family:var(--serif);font-size:64px;line-height:1;color:#e8b77d}
+.bota-bts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px}
+.bota-bts .btn{flex:1 1 200px;justify-content:center}
+.bota-cx .dica{color:#cdb79b;font-size:14px;line-height:1.5}
+@media (max-width:900px){.bota-tx,.bota-cx{grid-column:1/-1}}
+</style>
+<script>
+(function(){
+ var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ // laço: o traço acompanha a rolagem, um rAF por quadro
+ var cs=[].slice.call(document.querySelectorAll('.corda'));
+ if(reduz){document.documentElement.classList.add('sem-mov')}
+ else if(cs.length){
+  var ps=cs.map(function(c){return c.querySelector('path')}),pend=false;
+  function desenha(){pend=false;var vh=innerHeight;cs.forEach(function(c,i){var r=c.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;var p=Math.max(0,Math.min(1,(vh-r.top)/(vh*.75)));ps[i].style.strokeDashoffset=(1-p).toFixed(3);c.classList.toggle('fim',p>=1)})}
+  addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(desenha)}},{passive:true});
+  addEventListener('resize',desenha);desenha();
+ }
+ // ferro de marcar: a peça adicionada ganha a marca da Rancho, uma vez por clique
+ var FERRO='<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#3a1a0c" stroke-width="7"/><circle cx="50" cy="50" r="34" fill="none" stroke="#3a1a0c" stroke-width="2.5"/><path d="M14 62c8 5.6 20 8.6 36 8.6s28-3 36-8.6c-7.2 1.4-12.8 1-16.8-.6-1-12.8-4-29.2-9.6-29.2-2.8 0-4.6 2.6-7.6 2.6s-4.8-2.6-7.6-2.6c-5.6 0-8.6 16.4-9.6 29.2-4 1.6-9.6 2-16.8.6z" fill="#3a1a0c"/></svg>';
+ window.ferro=function(id){
+  document.querySelectorAll('#grid .pc[data-id="'+id+'"] .im').forEach(function(im){
+   var f=im.querySelector('.ferro');if(f)f.remove();
+   f=document.createElement('span');f.className='ferro bate';f.setAttribute('aria-hidden','true');f.innerHTML=FERRO;im.appendChild(f);
+  });
+ };
+ // número de bota: comprimento do pé em cm para a numeração brasileira
+ var T=[[21,33],[22,34],[23,35],[23.5,36],[24,37],[25,38],[25.5,39],[26.5,40],[27,41],[27.5,42],[28.5,43],[29,44],[30,45],[31,46]];
+ var cm=document.getElementById('bota-cm'),o=document.getElementById('bota-cm-o'),n=document.getElementById('bota-n'),w=document.getElementById('bota-wa');
+ function num(v){var r=T[0][1];for(var i=0;i<T.length;i++){if(v>=T[i][0]-.001)r=T[i][1]}return r}
+ function atu(){var v=parseFloat(cm.value),b=num(v);o.textContent=String(v).replace('.',',');n.textContent=b;
+  w.href='https://wa.me/556730447101?text='+encodeURIComponent('Oi! Vi no site da Rancho Salim que meu pé mede '+String(v).replace('.',',')+' cm, que dá bota número '+b+'. Que botas vocês têm nesse número?')}
+ if(cm){cm.addEventListener('input',atu);atu()}
 })();
 </script>
 </body></html>
