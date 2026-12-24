@@ -975,8 +975,8 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
   gsap.from(d,{opacity:0,y:40,duration:1,delay:mob?0:i*.12,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 95%',once:true}});
   gsap.from(d.querySelector('.ic'),{y:-80,rotation:-40,duration:1,delay:mob?.1:.1+i*.12,ease:'bounce.out',scrollTrigger:{trigger:d,start:'top 95%',once:true}});
  });
- // foto da loja desliza devagar (só transform, sem filtro)
- gsap.to('#simg',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.strip',start:'top bottom',end:'bottom top',scrub:true}});
+ // foto da loja entra deslizando uma vez (só transform, sem filtro, sem acompanhar a rolagem)
+ gsap.from('#simg',{yPercent:12,scale:1.06,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:'.strip',start:'top 85%',once:true}});
  // confete no final
  gsap.utils.toArray('#conf .c').forEach(function(c,i){
   gsap.from(c,{y:-300,rotation:gsap.utils.random(-90,90),opacity:0,duration:1.2,delay:i*.15,ease:'bounce.out',scrollTrigger:{trigger:'.final',start:'top 90%',once:true}});
