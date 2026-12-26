@@ -480,6 +480,7 @@ html:not(.js) .risco path{stroke-dashoffset:0}
  .dgrid{grid-template-columns:1fr;gap:44px}
  .beijo{width:76px;height:76px;right:10px;top:10px}
 }
+.hero h1 .ln{padding:0 .1em .26em .12em;margin:0 -.1em -.2em -.12em}
 </style>
 </head>
 <body>
@@ -665,7 +666,7 @@ Truss Nutri Infusion,Tratamento,Cabelo,"Nutrição e cabelo sedoso, cheio de bri
 Lady in Red Kiss New York,Corpo e banho,Presentes,"Loção, body wash e creme da linha, o kit que as meninas da loja indicaram pro amigo secreto.",,,img/lady-in-red.jpg,https://www.instagram.com/p/DggREQhTW9E/,disponivel`;
 
  var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
- var waPreco = function(n){return wa('Oi! Vi o '+n+' no site da Ludi Cosméticos. Qual o valor e tem na loja?')};
+ var waPreco = function(n){return wa('Oi! Vi este produto no site da Ludi Cosméticos: '+n+'. Qual o valor e tem na loja?')};
  document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Oi! Vi o site da Ludi Cosméticos e queria tirar uma dúvida.')});
 
  function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}

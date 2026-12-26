@@ -468,6 +468,7 @@ header.min .logo img{height:40px}
  .rod .logo img{height:48px}
  #grid{padding-top:38px}
 }
+.hero h1 .ln{padding-bottom:.24em;margin-bottom:-.18em}
 </style>
 </head>
 <body>
@@ -524,7 +525,6 @@ header.min .logo img{height:40px}
    <a data-linha="Grau" href="#catalogo"><span class="num mono">01</span><span class="nm">Grau</span><span class="ds">Do clássico preto ao animal print</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
    <a data-linha="Solar" href="#catalogo"><span class="num mono">02</span><span class="nm">Solar</span><span class="ds">Óculos de sol, também com o seu grau</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
    <a data-linha="Coleção Exclusiva" href="#catalogo"><span class="num mono">03</span><span class="nm">Coleção Exclusiva</span><span class="ds">Peças limitadas da casa</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
-   <a data-linha="Kids" href="#catalogo"><span class="num mono">04</span><span class="nm">Kids</span><span class="ds">Armações para os pequenos</span><span class="seta"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span></a>
   </div>
  </div>
 </section>
@@ -657,7 +657,7 @@ header.min .logo img{height:40px}
  var WHATSAPP = '5596984181571';
  var CATALOGO_URL = 'catalogo.csv';
  // Departamentos: cada peça entra em um só (coluna linha)
- var LINHAS = ['Todas','Grau','Solar','Coleção Exclusiva','Kids'];
+ var LINHAS = ['Todas','Grau','Solar','Coleção Exclusiva'];
  var CATALOGO_RESERVA = `nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
 Solar tartaruga,Óculos de sol,Solar,Óculos de sol que a Colibri também faz com o seu grau.,,,img/solar-tartaruga.jpg,https://www.instagram.com/p/DhAs23iEVrN/,disponivel
 Armação cristal fina,Armação de grau,Grau|Coleção Exclusiva,Da Coleção Exclusiva Colibri. Peças limitadas.,,,img/cristal-dourada.jpg,https://www.instagram.com/p/DhDYGBCFvzG/,disponivel
@@ -669,7 +669,7 @@ Animal print,Armação de grau,Grau,"Elegante, moderna e cheia de personalidade.
 Preta elegante,Armação de grau,Grau,Clássica com presença: elegância nos detalhes.,,,img/preta-corrente.jpg,https://www.instagram.com/reel/DhNmVnJi9Vz/,disponivel`;
 
  var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
- var waPreco = function(n){return wa('Olá! Vi a armação '+n+' no site da Óticas Colibri. Qual o valor dela com as lentes?')};
+ var waPreco = function(n){return wa('Olá! Vi este modelo no site da Óticas Colibri: '+n+'. Qual o valor dele com as lentes?')};
  document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá! Vi o site da Óticas Colibri e quero falar com uma consultora.')});
 
  function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
