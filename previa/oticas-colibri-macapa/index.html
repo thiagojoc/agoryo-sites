@@ -468,6 +468,7 @@ header.min .logo img{height:40px}
  .rod .logo img{height:48px}
  #grid{padding-top:38px}
 }
+.hero h1 .ln{padding-bottom:.24em;margin-bottom:-.18em}
 </style>
 </head>
 <body>
@@ -668,7 +669,7 @@ Animal print,Armação de grau,Grau,"Elegante, moderna e cheia de personalidade.
 Preta elegante,Armação de grau,Grau,Clássica com presença: elegância nos detalhes.,,,img/preta-corrente.jpg,https://www.instagram.com/reel/DhNmVnJi9Vz/,disponivel`;
 
  var wa = function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
- var waPreco = function(n){return wa('Olá! Vi a armação '+n+' no site da Óticas Colibri. Qual o valor dela com as lentes?')};
+ var waPreco = function(n){return wa('Olá! Vi este modelo no site da Óticas Colibri: '+n+'. Qual o valor dele com as lentes?')};
  document.querySelectorAll('[data-contato]').forEach(function(a){a.href=wa('Olá! Vi o site da Óticas Colibri e quero falar com uma consultora.')});
 
  function norm(s){return (s||'').toString().trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
