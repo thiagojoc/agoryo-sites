@@ -1,11 +1,10 @@
 nome,categoria,linha,descricao,preco,opcao,variacoes,foto,fonte,status
-NexGard tablete mastigável,Antipulgas,Medicamentos,Antipulgas e carrapatos para cães. Caixa com 1 comprimido; escolha pelo peso do seu cão.,"R$ 64,90",Peso do cão,"Cães de 2 a 4 kg=R$ 64,90;Cães de 4 a 10 kg=R$ 69,90;Cães de 25 a 50 kg=R$ 89,90",img/nexgard.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Vermífugo Mectal Plus 30 kg,Vermífugo,Medicamentos,Para cães de grande porte. Caixa com 4 comprimidos.,"R$ 79,90",,,img/mectal-plus.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Royal Canin Medium Adulto 12 kg,Cães,Rações,Ração para cães adultos de porte médio.,"R$ 289,90",,,img/royal-canin-medium.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-N&D Ancestral Grain Filhotes 15 kg,Cães filhotes,Rações,Para filhotes de raças médias.,"R$ 379,90",,,img/nd-ancestral-filhotes.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-"Matisse Gatos Castrados Cordeiro 7,5 kg",Gatos,Rações,Ração para gatos castrados.,"R$ 189,90",,,img/matisse-castrados.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Petisco Bark 60 g,Cães,Petiscos,Snack premium em tiras.,"R$ 6,90",Sabor,Vegetais com manga;Frutas com mamão e quinoa,img/petisco-bark.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Nutrisco Snack Cremoso,Gatos,Petiscos,Petisco cremoso para gatos.,"R$ 14,90",,,img/nutrisco-snack.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Panetone Pet,Cães,Petiscos,Panetone para cães com flocos de carne.,"R$ 12,50",,,img/panetone-pet.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Areia Mais Cat 4 kg,Gatos,Higiene e acessórios,Granulado higiênico para gatos.,"R$ 22,90",,,img/areia-mais-cat.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
-Tapete Dog Rug 7 unidades,Cães,Higiene e acessórios,Tapete higiênico para cães.,"R$ 29,90",,,img/tapete-dog-rug.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+NexGard tablete mastigável,Antipulgas,Medicamentos,Antipulgas e carrapatos para cães. Caixa com 1 comprimido; escolha pelo peso do seu cão.,,Peso do cão,Cães de 2 a 4 kg;Cães de 4 a 10 kg;Cães de 25 a 50 kg,img/nexgard.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Vermífugo Mectal Plus 30 kg,Vermífugo,Medicamentos,Para cães de grande porte. Caixa com 4 comprimidos.,,,,img/mectal-plus.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Royal Canin Medium Adulto 12 kg,Cães,Rações,Ração para cães adultos de porte médio.,,,,img/royal-canin-medium.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+N&D Ancestral Grain Filhotes 15 kg,Cães filhotes,Rações,Para filhotes de raças médias.,,,,img/nd-ancestral-filhotes.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+"Matisse Gatos Castrados Cordeiro 7,5 kg",Gatos,Rações,Ração para gatos castrados.,,,,img/matisse-castrados.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Petisco Bark 60 g,Cães,Petiscos,Snack premium em tiras.,,Sabor,Vegetais com manga;Frutas com mamão e quinoa,img/petisco-bark.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Nutrisco Snack Cremoso,Gatos,Petiscos,Petisco cremoso para gatos.,,,,img/nutrisco-snack.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Areia Mais Cat 4 kg,Gatos,Higiene e acessórios,Granulado higiênico para gatos.,,,,img/areia-mais-cat.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
+Tapete Dog Rug 7 unidades,Cães,Higiene e acessórios,Tapete higiênico para cães.,,,,img/tapete-dog-rug.jpg,https://www.instagram.com/p/DhDebLPHrRx/,disponivel
