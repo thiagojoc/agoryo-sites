@@ -418,14 +418,14 @@ p{text-wrap:pretty}
   var TODOS = [42,44,46,48,50,52,54,56,58,60];
   var LINHAS = ['Vestidos','Blusas','Calças e bermudas','Conjuntos e macacões'];
   var PECAS = [
-    {id:'vestido-linho',nome:'Vestido de linho com elastano',linha:'Vestidos',desc:'Midi em linho com elastano, amarração na cintura e abertura na frente. Na legenda, a loja chama de praticidade pros seus dias.',preco:'R$ 265,00',tam:[44,54],foto:'img/vestido-linho.webp'},
+    {id:'vestido-linho',nome:'Vestido de linho com elastano',linha:'Vestidos',desc:'Midi em linho com elastano, amarração na cintura e abertura na frente. Prático pro dia a dia.',preco:'R$ 265,00',tam:[44,54],foto:'img/vestido-linho.webp'},
     {id:'vestido-longo-verde',nome:'Vestido longo de lese',linha:'Vestidos',desc:'Alça fina, botões na frente e bordado vazado até a barra. Vem em duas cores: o verde da foto e um off white com detalhes dourados.',preco:'R$ 239,99',tam:[44,52],foto:'img/vestido-longo-verde.webp'},
     {id:'vestido-midi-estampado',nome:'Vestido midi estampado',linha:'Vestidos',desc:'Alça larga, estampa de folhas em vermelho sobre fundo branco e barra recortada.',preco:'R$ 239,99',tam:[46,52],foto:'img/vestido-midi-estampado.webp'},
-    {id:'vestido-longo-estampado',nome:'Vestido longo de alça',linha:'Vestidos',desc:'Decote em V e saia ampla até o pé. A estampa da foto acabou: a loja tem o mesmo modelo em outras estampas.',preco:'R$ 189,00',tam:null,foto:'img/vestido-longo-estampado.webp'},
+    {id:'vestido-longo-estampado',nome:'Vestido longo de alça',linha:'Vestidos',desc:'Decote em V e saia ampla até o pé. Esta estampa acabou, tem em outras estampas.',preco:'R$ 189,00',tam:null,foto:'img/vestido-longo-estampado.webp'},
     {id:'vestido-liberty',nome:'Vestido longo floral Liberty',linha:'Vestidos',desc:'Floral miudinho, alça com babado e saia em camadas, leve e fluida.',preco:'',tam:[42,52],foto:'img/vestido-liberty.webp'},
     {id:'blusa-off-white',nome:'Blusa off white de manga curta',linha:'Blusas',desc:'Decote canoa, tecido leve e manga solta. Na foto, com a bermuda listrada.',preco:'R$ 145,00',tam:[46,54],foto:'img/blusa-off-white.webp'},
     {id:'blusa-vermelha',nome:'Blusa vermelha de gola alta',linha:'Blusas',desc:'Sem manga, gola alta e barra assimétrica. Na foto, com a calça pantalona off white.',preco:'R$ 145,00',tam:null,foto:'img/blusa-vermelha.webp'},
-    {id:'blusa-peplum',nome:'Blusa de lastex com babado',linha:'Blusas',desc:'Tomara que caia com lastex no corpo e babado na barra. Na publicação aparece em vermelho, branco e outras cores.',preco:'R$ 199,00',tam:null,foto:'img/blusa-peplum.webp'},
+    {id:'blusa-peplum',nome:'Blusa de lastex com babado',linha:'Blusas',desc:'Tomara que caia com lastex no corpo e babado na barra. Em vermelho, branco e outras cores.',preco:'R$ 199,00',tam:null,foto:'img/blusa-peplum.webp'},
     {id:'bermuda-listrada',nome:'Bermuda listrada',linha:'Calças e bermudas',desc:'Cintura alta, listras finas e comprimento na altura do joelho.',preco:'R$ 155,00',tam:[44,54],foto:'img/bermuda-listrada.webp'},
     {id:'calca-pantalona',nome:'Calça pantalona off white',linha:'Calças e bermudas',desc:'Cintura alta e perna larga até o chão. Combina com a blusa vermelha de gola alta.',preco:'R$ 220,00',tam:[42,52],foto:'img/calca-pantalona.webp'},
     {id:'macaquito',nome:'Macaquito linha premium',linha:'Conjuntos e macacões',desc:'Um ombro só, manga aberta e cinto. Da coleção Fascínio, em vermelho, amarelo manteiga e verde.',preco:'',tam:null,foto:'img/macaquito.webp'},
@@ -529,8 +529,8 @@ p{text-wrap:pretty}
     var et = $('#esc-tam'); et.innerHTML='';
     g.forEach(function(t){ var b=document.createElement('button'); b.type='button'; b.textContent=t; b.dataset.t=t; b.setAttribute('aria-pressed', String(t===escolhido)); et.appendChild(b); });
     var obs = '';
-    if(!p.tam) obs = 'Essa peça não tem grade na legenda: marque seu número e a equipe confere antes de separar.';
-    else if(meu && !escolhido) obs = 'Seu ' + meu + ' não aparece na grade publicada dessa peça.';
+    if(!p.tam) obs = 'Marque seu número: a equipe confere o caimento no WhatsApp antes de separar esta peça.';
+    else if(meu && !escolhido) obs = 'Seu ' + meu + ' não está na grade que a loja publicou desta peça.';
     else if(escolhido) obs = 'Já veio marcado o seu ' + escolhido + ', do Provador.';
     $('#j-obs').textContent = obs;
     $('#j-q').textContent = q; $('#j-aviso').textContent = '';
