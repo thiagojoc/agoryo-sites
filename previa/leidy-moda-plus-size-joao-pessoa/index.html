@@ -369,13 +369,8 @@ em{font-style:italic}
       <address>Av. Centenário, 1227, Cruz das Armas<span>João Pessoa, PB, 58085-300</span></address>
       <table class="horas" id="horas">
         <tbody>
-          <tr data-d="1"><td>Segunda</td><td>9h às 19h</td></tr>
-          <tr data-d="2"><td>Terça</td><td>9h às 19h</td></tr>
-          <tr data-d="3"><td>Quarta</td><td>9h às 19h</td></tr>
-          <tr data-d="4"><td>Quinta</td><td>9h às 19h</td></tr>
-          <tr data-d="5"><td>Sexta</td><td>9h às 19h</td></tr>
-          <tr data-d="6"><td>Sábado</td><td>9h às 19h</td></tr>
-          <tr data-d="0"><td>Domingo</td><td>9h às 13h</td></tr>
+          <tr data-dias="1 2 3 4 5 6"><td>Seg a Sáb</td><td>9h às 19h</td></tr>
+          <tr data-dias="0"><td>Dom</td><td>9h às 13h</td></tr>
         </tbody>
       </table>
       <p class="feriado">Em véspera de feriado a porta pode fechar mais cedo; antes de sair de casa, vale uma mensagem rápida.</p>
@@ -584,7 +579,7 @@ em{font-style:italic}
     gravar('leidy-carrinho', carrinho); pintaCarrinho();
   });
 
-  var hoje = new Date().getDay(); var trH = document.querySelector('#horas tr[data-d="' + hoje + '"]'); if(trH) trH.className = 'hoje';
+  var hoje = new Date().getDay(); var trH = Array.prototype.filter.call(document.querySelectorAll('#horas tr[data-dias]'), function(r){ return (' ' + r.getAttribute('data-dias') + ' ').indexOf(' ' + hoje + ' ') > -1; })[0]; if(trH) trH.className = 'hoje';
   pintaCarrinho();
 })();
 </script>
