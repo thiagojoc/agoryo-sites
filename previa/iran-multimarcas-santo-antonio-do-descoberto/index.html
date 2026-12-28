@@ -209,7 +209,7 @@ fieldset{border:0}legend{font-weight:600;margin-bottom:8px}
   <p class="av" id="ja" role="alert"></p><button class="btn ouro" type="submit">Adicionar ao carrinho</button></form>
 </div></div>
 <div class="veu" id="veu"></div>
-<aside class="car" id="car" aria-label="Carrinho" aria-hidden="true"><header><h2>Carrinho</h2><button class="fx" type="button" data-fc aria-label="Fechar o carrinho">&times;</button></header><ul id="its"></ul><footer><p>O pagamento e a entrega você combina direto com a loja.</p><a class="btn ouro" id="env" target="_blank" rel="noopener" href="https://wa.me/5561985560137">Enviar pedido no WhatsApp</a></footer></aside>
+<aside class="car" id="car" aria-label="Carrinho" aria-hidden="true"><header><h2>Carrinho</h2><button class="fx" type="button" data-fc aria-label="Fechar o carrinho">&times;</button></header><ul id="its"></ul><footer><p>Pagamento, retirada e entrega você acerta na conversa com a loja.</p><a class="btn ouro" id="env" target="_blank" rel="noopener" href="https://wa.me/5561985560137">Enviar pedido no WhatsApp</a></footer></aside>
 
 <script>
 (function(){
@@ -277,7 +277,7 @@ jan.classList.add('on');jan.setAttribute('aria-hidden','false');jan.querySelecto
 function fechaJ(){jan.classList.remove('on');jan.setAttribute('aria-hidden','true');document.body.style.overflow='';if(foco)foco.focus({preventScroll:true})}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-p]');if(b)abre(M[b.dataset.p])});
 jan.addEventListener('click',function(e){if(e.target===jan||e.target.closest('[data-fj]'))fechaJ();var t=e.target.closest('[data-t]');if(t){esc=t.dataset.t;$$('#jt button').forEach(function(x){x.setAttribute('aria-pressed',x===t)});$('#ja').textContent=''}var d=e.target.closest('[data-q]');if(d){q=Math.max(1,Math.min(20,q+ +d.dataset.q));$('#jq').textContent=q}});
-$('#jform').addEventListener('submit',function(e){e.preventDefault();if(!esc){$('#ja').textContent='Toque no seu tamanho antes de adicionar.';return}var a=car.filter(function(i){return i.id==at.id&&i.t==esc})[0];if(a)a.q=Math.min(20,a.q+q);else car.push({id:at.id,t:esc,q:q});pinta();fechaJ();abreC()});
+$('#jform').addEventListener('submit',function(e){e.preventDefault();if(!esc){$('#ja').textContent='Falta marcar o tamanho dessa peça.';return}var a=car.filter(function(i){return i.id==at.id&&i.t==esc})[0];if(a)a.q=Math.min(20,a.q+q);else car.push({id:at.id,t:esc,q:q});pinta();fechaJ();abreC()});
 
 /* carrinho */
 var car=[];try{car=(JSON.parse(localStorage.getItem(CH))||[]).filter(function(i){return M[i.id]})}catch(e){}
@@ -287,7 +287,7 @@ $$('[data-car]').forEach(function(b){b.onclick=abreC});$('[data-fc]').onclick=fe
 document.addEventListener('keydown',function(e){if(e.key=='Escape'){if(jan.classList.contains('on'))fechaJ();else fechaC()}});
 function tt(t){return t=='Único'?'tamanho único':'tamanho '+t}
 function pinta(){try{localStorage.setItem(CH,JSON.stringify(car))}catch(e){}var n=0;
-$('#its').innerHTML=car.map(function(i,k){var p=M[i.id];n+=i.q;return'<li><img src="'+p.foto+'" alt="" width="66" height="88"><div><h3>'+p.nome+'</h3><small>'+tt(i.t).replace('t','T')+'</small><small>'+(p.preco||'Preço a consultar')+'</small><div class="ln"><div class="qt"><button type="button" data-k="'+k+'" data-d="-1" aria-label="Diminuir">&minus;</button><output>'+i.q+'</output><button type="button" data-k="'+k+'" data-d="1" aria-label="Aumentar">+</button></div><button class="tira" type="button" data-x="'+k+'">Remover</button></div></div></li>'}).join('')||'<li class="vz">Seu carrinho está vazio. Escolha uma peça nas coleções para começar.</li>';
+$('#its').innerHTML=car.map(function(i,k){var p=M[i.id];n+=i.q;return'<li><img src="'+p.foto+'" alt="" width="66" height="88"><div><h3>'+p.nome+'</h3><small>'+tt(i.t).replace('t','T')+'</small><small>'+(p.preco||'Preço a consultar')+'</small><div class="ln"><div class="qt"><button type="button" data-k="'+k+'" data-d="-1" aria-label="Diminuir">&minus;</button><output>'+i.q+'</output><button type="button" data-k="'+k+'" data-d="1" aria-label="Aumentar">+</button></div><button class="tira" type="button" data-x="'+k+'">Remover</button></div></div></li>'}).join('')||'<li class="vz">Ainda não tem peça aqui. Acenda um estilo lá em cima e escolha a primeira.</li>';
 $$('[data-n]').forEach(function(b){b.textContent=n});
 $('#env').href=car.length?wa('Olá! Montei este pedido no site da Iran Multimarcas:\n\n'+car.map(function(i){return i.q+'x '+M[i.id].nome+' ('+tt(i.t)+')'}).join('\n')+'\n\nTem tudo? Qual fica o valor?'):wa('Olá! Estou no site da Iran Multimarcas e quero ajuda pra escolher.')}
 $('#its').addEventListener('click',function(e){var a=e.target.closest('[data-k]'),x=e.target.closest('[data-x]');if(a){var i=car[+a.dataset.k];i.q=Math.max(1,Math.min(20,i.q+ +a.dataset.d))}else if(x)car.splice(+x.dataset.x,1);else return;pinta()});
