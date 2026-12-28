@@ -537,7 +537,7 @@ header.min .logo img{height:42px}
   <div class="janela">
    <figure><div class="ft"><img src="img/sofa-off-white.jpg" alt="Sofá off-white com encosto capitonê diante da parede verde do showroom da Casa do Estofado" fetchpriority="high"></div><figcaption><b>O showroom</b><span class="mono">01</span></figcaption></figure>
    <figure><div class="ft"><img src="img/poltronas-azul-petroleo.jpg" alt="Par de poltronas azul-petróleo arredondadas sobre tapete"></div><figcaption><b>Poltronas</b><span class="mono">02</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/recamier-bege.jpg" alt="Recamier bege com almofada cilíndrica e base de madeira"></div><figcaption><b>Recamier</b><span class="mono">03</span></figcaption></figure>
+   <figure><div class="ft"><img loading="lazy" decoding="async" src="img/recamier-bege.jpg" alt="Recamier bege com almofada cilíndrica e base de madeira"></div><figcaption><b>Recamier</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
  <div class="peitoril"></div>
@@ -640,8 +640,8 @@ header.min .logo img{height:42px}
     <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=Casa%20do%20Estofado%2C%20Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO" target="_blank" rel="noopener">Como chegar</a></div>
    </div>
    <div class="fotos">
-    <figure class="vid"><div class="ft"><video src="video/sofa-off-white-showroom.mp4" poster="video/sofa-off-white-showroom-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá off-white no showroom da Casa do Estofado"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/Dg7nl84hcP_/" target="_blank" rel="noopener">O showroom</a></figcaption></figure>
-    <figure class="vid"><div class="ft"><video src="video/sofa-terracota.mp4" poster="video/sofa-terracota-capa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do sofá terracota em veludo"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhF6w_8yMv7/" target="_blank" rel="noopener">Sofá terracota</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/sofa-off-white-showroom.mp4" data-poster="video/sofa-off-white-showroom-capa.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo do sofá off-white no showroom da Casa do Estofado"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/Dg7nl84hcP_/" target="_blank" rel="noopener">O showroom</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/sofa-terracota.mp4" data-poster="video/sofa-terracota-capa.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo do sofá terracota em veludo"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhF6w_8yMv7/" target="_blank" rel="noopener">Sofá terracota</a></figcaption></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Casa do Estofado, Av. Carlos Gomes, 1450, Porto Velho" src="https://www.google.com/maps?q=Av.%20Carlos%20Gomes%2C%201450%2C%20Centro%2C%20Porto%20Velho%2C%20RO%2C%2076801-109&amp;output=embed"></iframe></div>
   </div>
@@ -678,7 +678,7 @@ header.min .logo img{height:42px}
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/sofa-off-white.jpg" alt="Foto do modelo" width="720" height="900"></div>
+ <div class="fi"><img loading="lazy" decoding="async" id="esc-img" src="img/sofa-off-white.jpg" alt="Foto do modelo" width="720" height="900"></div>
  <form class="cx" id="esc-form">
   <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
@@ -904,7 +904,7 @@ Conjunto de mesinhas,Mesinhas,Mesinhas,"Acabamento amadeirado, formas arredondad
  setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
 })();
 </script>
-<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 
 <script>
 (function(){

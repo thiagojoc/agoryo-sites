@@ -264,7 +264,7 @@ p{text-wrap:pretty}
       <div class="regua" aria-hidden="true"><span>42</span><span>44</span><span>46</span><span>48</span><span>50</span><span>52</span><span>54</span><span>56</span><span>58</span><span>60</span></div>
     </div>
     <figure class="quadro">
-      <video src="video/fascinio.mp4" autoplay muted loop playsinline preload="metadata" poster="img/fascinio-poster.webp" aria-label="Peças da coleção Fascínio vestidas no cenário da Vitrini">
+      <video src="video/fascinio.mp4" data-auto muted loop playsinline preload="none" data-poster="img/fascinio-poster.webp" aria-label="Peças da coleção Fascínio vestidas no cenário da Vitrini">
       </video>
       <figcaption>Coleção Fascínio, na loja</figcaption>
     </figure>
@@ -380,7 +380,7 @@ p{text-wrap:pretty}
 <div class="janela" id="janela" aria-hidden="true">
   <div class="caixa" role="dialog" aria-modal="true" aria-labelledby="j-nome">
     <button class="fechar" type="button" data-fecha-janela aria-label="Fechar">&times;</button>
-    <img id="j-foto" src="img/vestido-linho.webp" alt="" width="900" height="1200">
+    <img loading="lazy" decoding="async" id="j-foto" src="img/vestido-linho.webp" alt="" width="900" height="1200">
     <form class="corpo" id="esc-form" novalidate>
       <span class="eti" id="j-lin"></span>
       <h3 id="j-nome"></h3>
@@ -590,5 +590,6 @@ p{text-wrap:pretty}
   pintaMeu(); pintaCarrinho();
 })();
 </script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 </body>
 </html>

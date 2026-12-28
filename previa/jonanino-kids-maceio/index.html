@@ -300,7 +300,7 @@ a.consulta{font-size:14px;font-weight:600;color:var(--ouro-e);text-decoration:un
     <svg class="fio" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4 Q50 22 100 4" fill="none" stroke="#b9892d" stroke-width=".5"/></svg>
     <div class="peca"><i class="pre"></i><figure><img src="img/vestido-charlote.jpg" alt="Vestido Charlote branco sobre a mesa" width="720" height="900"><figcaption>Vestido Charlote</figcaption></figure></div>
     <div class="peca"><i class="pre"></i><figure><img src="img/camisa-social.jpg" alt="Camisa Social Premium verde" width="720" height="900"><figcaption>Camisa Social</figcaption></figure></div>
-    <div class="peca"><i class="pre"></i><figure><img src="img/sapatenis.jpg" alt="Sapatênis caramelo" width="720" height="900"><figcaption>Sapatênis</figcaption></figure></div>
+    <div class="peca"><i class="pre"></i><figure><img loading="lazy" decoding="async" src="img/sapatenis.jpg" alt="Sapatênis caramelo" width="720" height="900"><figcaption>Sapatênis</figcaption></figure></div>
   </div>
 </section>
 
@@ -360,7 +360,7 @@ a.consulta{font-size:14px;font-weight:600;color:var(--ouro-e);text-decoration:un
   </div>
   <div class="perto">
     <article class="rv">
-      <video src="video/aruba.mp4" poster="img/poster-aruba.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <video src="video/aruba.mp4" data-poster="img/poster-aruba.jpg" data-auto muted loop playsinline preload="none"></video>
       <div>
         <span class="etq">Meninos</span>
         <h3>T-shirt Aruba Premium</h3>
@@ -369,7 +369,7 @@ a.consulta{font-size:14px;font-weight:600;color:var(--ouro-e);text-decoration:un
       </div>
     </article>
     <article class="rv">
-      <video src="video/charlote.mp4" poster="img/poster-charlote.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <video src="video/charlote.mp4" data-poster="img/poster-charlote.jpg" data-auto muted loop playsinline preload="none"></video>
       <div>
         <span class="etq">Meninas</span>
         <h3>Vestido Charlote</h3>
@@ -436,7 +436,7 @@ a.consulta{font-size:14px;font-weight:600;color:var(--ouro-e);text-decoration:un
 <div id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome">
   <button class="fecha" type="button" data-fecha aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <form id="esc-form" novalidate>
-    <div class="ft"><img id="esc-foto" src="img/vestido-charlote.jpg" alt=""></div>
+    <div class="ft"><img loading="lazy" decoding="async" id="esc-foto" src="img/vestido-charlote.jpg" alt=""></div>
     <div class="cx">
       <span class="etq" id="esc-linha">Coleção</span>
       <h3 id="esc-nome">Peça</h3>
@@ -661,5 +661,6 @@ fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error
   .then(function(t){var d=parseCSV(t);if(!d.length)throw new Error('vazio');render(d)})
   .catch(function(){render(parseCSV(CATALOGO_RESERVA))});
 </script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 </body>
 </html>

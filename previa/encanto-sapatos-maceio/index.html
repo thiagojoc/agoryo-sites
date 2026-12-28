@@ -308,7 +308,7 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
  <div class="arco-wrap">
   <span class="linha-arco" aria-hidden="true"></span>
   <div class="arco">
-   <video src="video/loja.mp4" poster="img/loja.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Cliente na loja Encanto Sapatos usando sandália dourada"></video>
+   <video src="video/loja.mp4" data-poster="img/loja.jpg" data-auto muted loop playsinline preload="none" aria-label="Cliente na loja Encanto Sapatos usando sandália dourada"></video>
    <span class="selo">Av. Moreira Lima, 252</span>
   </div>
  </div>
@@ -348,7 +348,7 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
 <section id="caixa" aria-labelledby="caixa-t">
  <div class="cx-grid">
   <figure class="cx-video rv">
-   <video src="video/caixa.mp4" poster="img/caixa.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mule dourada com laço saindo da caixa"></video>
+   <video src="video/caixa.mp4" data-poster="img/caixa.jpg" data-auto muted loop playsinline preload="none" aria-label="Mule dourada com laço saindo da caixa"></video>
    <figcaption>A mule com laço saindo da caixa, direto do nosso reel.</figcaption>
   </figure>
   <div class="cx-jogo">
@@ -358,10 +358,10 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
    <div class="palco" id="palco" role="button" tabindex="0" aria-label="Abrir a caixa de sapato">
     <div class="fantasma" aria-hidden="true">?<small>Toque para abrir</small></div>
     <div class="fundo-cx"></div>
-    <div class="par" id="cx-par"><img id="cx-img" src="img/rasteira-leticia.jpg" alt="" width="720" height="900"></div>
+    <div class="par" id="cx-par"><img loading="lazy" decoding="async" id="cx-img" src="img/rasteira-leticia.jpg" alt="" width="720" height="900"></div>
     <span class="papel e"></span><span class="papel d"></span>
-    <div class="base"><img src="img/logo-encanto.png" alt="" width="450" height="450"></div>
-    <div class="tampa"><img src="img/logo-encanto.png" alt="" width="450" height="450"></div>
+    <div class="base"><img loading="lazy" decoding="async" src="img/logo-encanto.png" alt="" width="450" height="450"></div>
+    <div class="tampa"><img loading="lazy" decoding="async" src="img/logo-encanto.png" alt="" width="450" height="450"></div>
    </div>
    <div class="cx-info" aria-live="polite">
     <span class="nm" id="cx-nome">Qual par está aí dentro?</span>
@@ -396,7 +396,7 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
 
 <section class="fim">
  <div>
-  <img src="img/logo-encanto-claro.png" alt="Encanto Sapatos" width="450" height="450">
+  <img loading="lazy" decoding="async" src="img/logo-encanto-claro.png" alt="Encanto Sapatos" width="450" height="450">
   <h2 class="tit rv">Já sabe qual vai <em>calçar primeiro?</em></h2>
   <p class="rv">Manda o carrinho ou só a foto do modelo. A Encanto responde com o seu número e o jeito mais rápido de chegar até você.</p>
   <div class="bts rv">
@@ -408,7 +408,7 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
 </main>
 
 <footer>
- <a class="lg" href="#topo" aria-label="Encanto Sapatos, voltar ao início"><img class="logo" src="img/logo-encanto-claro.png" alt="Encanto Sapatos" width="450" height="450"></a>
+ <a class="lg" href="#topo" aria-label="Encanto Sapatos, voltar ao início"><img loading="lazy" decoding="async" class="logo" src="img/logo-encanto-claro.png" alt="Encanto Sapatos" width="450" height="450"></a>
  <div>Av. Moreira Lima, 252, Centro, Maceió, AL<br><small>Encanto Sapatos · rasteiras, saltos e bolsas</small></div>
  <div class="rd">
   <a data-contato href="https://wa.me/5582988866195" target="_blank" rel="noopener" aria-label="WhatsApp da Encanto Sapatos"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
@@ -424,7 +424,7 @@ body.tem .carfix{transform:none;opacity:1;pointer-events:auto}
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/rasteira-leticia.jpg" alt="Foto do modelo" width="720" height="900"></div>
+ <div class="fi"><img loading="lazy" decoding="async" id="esc-img" src="img/rasteira-leticia.jpg" alt="Foto do modelo" width="720" height="900"></div>
  <form id="esc-form">
   <span class="ct" id="esc-cat"></span>
   <h3 id="esc-nome"></h3>
@@ -675,6 +675,6 @@ Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de m�
  var hd=document.querySelector('header');function topo(){hd.classList.toggle('min',scrollY>30)}addEventListener('scroll',topo,{passive:true});topo();
 })();
 </script>
-<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else e.target.pause()})},{threshold:.15});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 </body>
 </html>

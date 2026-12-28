@@ -544,7 +544,7 @@ header.min .logo img{height:38px}
   <div class="janela">
    <figure><div class="ft"><img src="img/loja-letreiro.webp" alt="Entrada da Uni Duni Tê, com o letreiro colorido e brinquedos pendurados no teto" fetchpriority="high"></div><figcaption><b>A loja no Estreito</b><span class="mono">01</span></figcaption></figure>
    <figure><div class="ft"><img src="img/xilofone-piano.webp" alt="Xilofone e piano de madeira 2 em 1"></div><figcaption><b>Xilofone e piano</b><span class="mono">02</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/quebra-cabeca-arco-iris.webp" alt="Arco-íris de madeira para empilhar"></div><figcaption><b>Arco-íris de madeira</b><span class="mono">03</span></figcaption></figure>
+   <figure><div class="ft"><img loading="lazy" decoding="async" src="img/quebra-cabeca-arco-iris.webp" alt="Arco-íris de madeira para empilhar"></div><figcaption><b>Arco-íris de madeira</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
  <div class="peitoril"></div>
@@ -613,8 +613,8 @@ header.min .logo img{height:38px}
     <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Profa.%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC" target="_blank" rel="noopener">Como chegar</a></div>
    </div>
    <div class="fotos">
-    <figure class="vid"><div class="ft"><video src="video/loja.mp4" poster="img/loja-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da Uni Duni Tê por dentro"></video></div><figcaption class="mono"><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">A loja por dentro</a></figcaption></figure>
-    <figure class="vid"><div class="ft"><video src="video/xilofone.mp4" poster="img/xilofone-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do xilofone e piano de madeira"></video></div><figcaption class="mono"><a href="https://www.instagram.com/p/DgQY0D6HZV5/" target="_blank" rel="noopener">Xilofone e piano</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/loja.mp4" data-poster="img/loja-poster.webp" data-auto muted loop playsinline preload="none" aria-label="Vídeo da Uni Duni Tê por dentro"></video></div><figcaption class="mono"><a href="https://www.instagram.com/unidunitefloripa/" target="_blank" rel="noopener">A loja por dentro</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/xilofone.mp4" data-poster="img/xilofone-poster.webp" data-auto muted loop playsinline preload="none" aria-label="Vídeo do xilofone e piano de madeira"></video></div><figcaption class="mono"><a href="https://www.instagram.com/p/DgQY0D6HZV5/" target="_blank" rel="noopener">Xilofone e piano</a></figcaption></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Uni Duni Tê, R. Profa. Antonieta de Barros, 68, Estreito, Florianópolis" src="https://www.google.com/maps?q=R.%20Profa.%20Antonieta%20de%20Barros%2C%2068%2C%20Estreito%2C%20Florian%C3%B3polis%2C%20SC&amp;output=embed"></iframe></div>
   </div>
@@ -657,7 +657,7 @@ header.min .logo img{height:38px}
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/loja-por-dentro.webp" alt="Foto do brinquedo" width="720" height="900"></div>
+ <div class="fi"><img loading="lazy" decoding="async" id="esc-img" src="img/loja-por-dentro.webp" alt="Foto do brinquedo" width="720" height="900"></div>
  <form class="cx" id="esc-form">
   <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
@@ -901,7 +901,7 @@ Educa Números,Flash cards,Cartas,Cartas com os números e as quantidades em fig
  setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
 })();
 </script>
-<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 
 <script>
 (function(){

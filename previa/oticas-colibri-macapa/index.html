@@ -506,7 +506,7 @@ header.min .logo img{height:40px}
   <div class="janela">
    <figure><div class="ft"><img src="img/fachada.jpg" alt="Fachada azul da Óticas Colibri na Rua São José, Centro de Macapá" fetchpriority="high"></div><figcaption><b>A loja na São José</b><span class="mono">01</span></figcaption></figure>
    <figure><div class="ft"><img src="img/cristal-dourada.jpg" alt="Cliente com a armação cristal fina da Coleção Exclusiva Colibri"></div><figcaption><b>Coleção Exclusiva</b><span class="mono">02</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/solar-tartaruga.jpg" alt="Óculos de sol tartaruga da Óticas Colibri"></div><figcaption><b>Solar com grau</b><span class="mono">03</span></figcaption></figure>
+   <figure><div class="ft"><img loading="lazy" decoding="async" src="img/solar-tartaruga.jpg" alt="Óculos de sol tartaruga da Óticas Colibri"></div><figcaption><b>Solar com grau</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
  <div class="peitoril"></div>
@@ -590,8 +590,8 @@ header.min .logo img{height:40px}
     <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20S%C3%A3o%20Jos%C3%A9%2C%201664%20A%2C%20Centro%2C%20Macap%C3%A1%2C%20AP%2C%2068900-110" target="_blank" rel="noopener">Como chegar</a></div>
    </div>
    <div class="fotos">
-    <figure class="vid"><div class="ft"><video src="video/azul-exclusiva.mp4" poster="img/azul-exclusiva-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da armação azul da Coleção Exclusiva sendo provada na loja"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhDVM7miIze/" target="_blank" rel="noopener">Coleção Exclusiva</a></figcaption></figure>
-    <figure class="vid"><div class="ft"><video src="video/animal-print.mp4" poster="img/animal-print-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da armação animal print sendo provada na loja"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhNkihvi1aj/" target="_blank" rel="noopener">Animal print</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/azul-exclusiva.mp4" data-poster="img/azul-exclusiva-poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo da armação azul da Coleção Exclusiva sendo provada na loja"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhDVM7miIze/" target="_blank" rel="noopener">Coleção Exclusiva</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/animal-print.mp4" data-poster="img/animal-print-poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo da armação animal print sendo provada na loja"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhNkihvi1aj/" target="_blank" rel="noopener">Animal print</a></figcaption></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Óticas Colibri, Rua São José, 1664 A, Centro, Macapá" src="https://www.google.com/maps?q=R.%20S%C3%A3o%20Jos%C3%A9%2C%201664%20A%2C%20Centro%2C%20Macap%C3%A1%2C%20AP%2C%2068900-110&amp;output=embed"></iframe></div>
   </div>
@@ -628,7 +628,7 @@ header.min .logo img{height:40px}
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/preta-quadrada.jpg" alt="Foto da armação" width="720" height="900"></div>
+ <div class="fi"><img loading="lazy" decoding="async" id="esc-img" src="img/preta-quadrada.jpg" alt="Foto da armação" width="720" height="900"></div>
  <form class="cx" id="esc-form">
   <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
@@ -852,7 +852,7 @@ Preta elegante,Armação de grau,Grau,Clássica com presença: elegância nos de
  setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
 })();
 </script>
-<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 
 <script>
 (function(){

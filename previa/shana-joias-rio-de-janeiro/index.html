@@ -491,7 +491,7 @@ header.min .logo img{height:42px;width:42px}
   <div class="janela">
    <figure><div class="ft"><img src="img/solitario-moissanite.jpg" alt="Anel solitário de moissanite em ouro 18k no estojo" fetchpriority="high"></div><figcaption><b>Solitário de moissanite</b><span class="mono">01</span></figcaption></figure>
    <figure><div class="ft"><img src="img/mix-correntes.jpg" alt="Correntes finas de ouro usadas juntas no colo"></div><figcaption><b>Correntes</b><span class="mono">02</span></figcaption></figure>
-   <figure><div class="ft"><img src="img/pulseira-coracoes.jpg" alt="Pulseiras de ouro com corações vazados no pulso"></div><figcaption><b>Pulseiras</b><span class="mono">03</span></figcaption></figure>
+   <figure><div class="ft"><img loading="lazy" decoding="async" src="img/pulseira-coracoes.jpg" alt="Pulseiras de ouro com corações vazados no pulso"></div><figcaption><b>Pulseiras</b><span class="mono">03</span></figcaption></figure>
   </div>
  </div>
  <div class="peitoril"></div>
@@ -585,8 +585,8 @@ header.min .logo img{height:42px;width:42px}
     <div class="bx"><a class="btn btn-am" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20da%20Alf%C3%A2ndega%2C%20268%2C%20Centro%2C%20Rio%20de%20Janeiro%2C%20RJ" target="_blank" rel="noopener">Como chegar · Alfândega</a><a class="btn btn-cl" style="width:100%" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Sr.%20dos%20Passos%2C%20203%2C%20Centro%2C%20Rio%20de%20Janeiro%2C%20RJ" target="_blank" rel="noopener">Como chegar · Sr. dos Passos</a></div>
    </div>
    <div class="fotos">
-    <figure class="vid"><div class="ft"><video src="video/moissanite.mp4" poster="img/moissanite-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do anel com moissanite em ouro 18k na mão"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhDKlESP3bW/" target="_blank" rel="noopener">Anel com moissanite</a></figcaption></figure>
-    <figure class="vid"><div class="ft"><video src="video/anel-coracao.mp4" poster="img/anel-coracao-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do anel de corações cravejado no estojo"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhS6U5zKdYr/" target="_blank" rel="noopener">Anel de corações</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/moissanite.mp4" data-poster="img/moissanite-poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo do anel com moissanite em ouro 18k na mão"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhDKlESP3bW/" target="_blank" rel="noopener">Anel com moissanite</a></figcaption></figure>
+    <figure class="vid"><div class="ft"><video src="video/anel-coracao.mp4" data-poster="img/anel-coracao-poster.jpg" data-auto muted loop playsinline preload="none" aria-label="Vídeo do anel de corações cravejado no estojo"></video></div><figcaption class="mono"><a href="https://www.instagram.com/reel/DhS6U5zKdYr/" target="_blank" rel="noopener">Anel de corações</a></figcaption></figure>
    </div>
    <div class="mapa"><iframe loading="lazy" title="Mapa da Shana Jóias, Rua da Alfândega, 268, Centro do Rio" src="https://www.google.com/maps?q=R.%20da%20Alf%C3%A2ndega%2C%20268%2C%20Centro%2C%20Rio%20de%20Janeiro%2C%20RJ&amp;output=embed"></iframe></div>
   </div>
@@ -624,7 +624,7 @@ header.min .logo img{height:42px;width:42px}
 
 <div class="esc" id="esc" role="dialog" aria-modal="true" aria-labelledby="esc-nome" aria-hidden="true">
  <button type="button" class="fecha" data-fecha aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
- <div class="fi"><img id="esc-img" src="img/solitario-moissanite.jpg" alt="Foto da joia" width="720" height="900"></div>
+ <div class="fi"><img loading="lazy" decoding="async" id="esc-img" src="img/solitario-moissanite.jpg" alt="Foto da joia" width="720" height="900"></div>
  <form class="cx" id="esc-form">
   <span class="mono" id="esc-cat" style="color:var(--cinza)"></span>
   <h3 id="esc-nome"></h3>
@@ -861,7 +861,7 @@ Pulseira de elos ovais,Pulseira · ref. 3.4ESP,Pulseiras,Elos ovais encorpados p
  setTimeout(function(){rv.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight*1.5)e.classList.add('on')})},2500);
 })();
 </script>
-<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[autoplay]'));function toca(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}vs.forEach(function(v){v.muted=true;v.addEventListener('canplay',function(){toca(v)},{once:true})});if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target)})},{threshold:.2});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(toca)},{once:true,passive:true})})()</script>
+<script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
 
 <script>
 (function(){
