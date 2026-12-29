@@ -141,7 +141,7 @@ h2{font-size:clamp(42px,5.6vw,84px)}
 <canvas id="ziper" aria-hidden="true"></canvas>
 <script>/* abertura: o ziper desce e o jeans abre. Uma vez por visita. */
 (function(){var cv=document.getElementById('ziper'),g,W,H,D,pat,logo,ini,fim=0;
-try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||sessionStorage.getItem('iran-ziper')||!cv.getContext)return;sessionStorage.setItem('iran-ziper',1)}catch(e){return}
+if(!cv.getContext||matchMedia('(prefers-reduced-motion: reduce)').matches)return;try{if(sessionStorage.getItem('iran-ziper'))return;sessionStorage.setItem('iran-ziper',1)}catch(e){}
 cv.style.display='block';g=cv.getContext('2d');D=Math.min(devicePixelRatio||1,2);
 function mede(){W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;g.setTransform(D,0,0,D,0,0)}mede();
 function acaba(){if(!fim){fim=1;cv.remove()}}
