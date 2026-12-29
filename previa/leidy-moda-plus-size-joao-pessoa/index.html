@@ -444,6 +444,7 @@ em{font-style:italic}
 
 <script>
 (function(){
+  var CATALOGO_URL = 'catalogo.csv';
   var WA = '5583986570870';
   var LIVRE = [44,46,48,50,52,54,56];
   var LINHAS = ['Réveillon','Jeans','Blusas','Acessórios'];
@@ -459,13 +460,24 @@ em{font-style:italic}
     {id:'blusa-cereja',nome:'Blusa de cerejinhas',linha:'Blusas',desc:'Azul clarinho com estampa de cereja, manga curta e argola dourada na frente.',tam:null,foto:'img/blusa-cereja.webp'},
     {id:'oculos-de-sol',nome:'Óculos de sol',linha:'Acessórios',desc:'Modelos variados no balcão da loja: armação dourada, lente colorida e máscara. Conte qual chamou sua atenção.',tam:'unico',foto:'img/oculos-de-sol.webp'}
   ];
+  /* o catalogo vem do arquivo (ou do painel da loja); se falhar, fica a lista acima */
+  function limpo(t){ return String(t).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function cru(t){ var d=document.createElement('textarea'); d.innerHTML=t; return d.value; }
+  function leCSV(t){var ls=[],c='',l=[],q=false;t=t.replace(/^\uFEFF/,'');for(var i=0;i<t.length;i++){var x=t[i];if(q){if(x=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=x}else if(x=='"')q=true;else if(x==','){l.push(c);c=''}else if(x=='\n'||x=='\r'){if(x=='\r'&&t[i+1]=='\n')i++;l.push(c);c='';if(l.join('').trim())ls.push(l);l=[]}else c+=x}if(c||l.length){l.push(c);if(l.join('').trim())ls.push(l)}var cab=ls.shift()||[];return ls.map(function(v){var o={};cab.forEach(function(k,j){o[k.trim()]=(v[j]||'').trim()});return o})}
+  function tams(t){ var m=/(\d+)\s*(?:ao|a|-)\s*(\d+)/.exec(t||''), r=[]; if(m){ for(var n=+m[1]; n<=+m[2]; n+=2) r.push(n); return r; } r=(t||'').split(/[\s,;\/]+/).filter(Boolean); if(!r.length) return null; if(/^[uú]nico$/i.test(r.join(''))) return 'unico'; return r.map(function(x){ return isNaN(x) ? limpo(x) : +x; }); }
+  function pecas(t){ return leCSV(t).filter(function(o){ return o.nome && o.foto && o.status!=='esgotado' && o.status!=='oculto'; }).map(function(o,i){ return {id:limpo(o.id||'p'+i), nome:limpo(o.nome), linha:limpo(o.linha||o.categoria||'Novidades'), desc:o.descricao||'', preco:limpo(o.preco||''), tam:tams(o.tamanhos), foto:limpo(o.foto)}; }); }
+  PECAS.forEach(function(p){ p.preco = p.preco || ''; if(p.tam && p.tam!=='unico'){ var a=[]; for(var t=p.tam[0]; t<=p.tam[1]; t+=2) a.push(t); p.tam=a; } });
+  fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(t){ var n=pecas(t); if(!n.length) throw 0; return n; }).catch(function(){ return PECAS; }).then(monta);
+  function monta(PECAS){
+  PECAS.forEach(function(p){ if(LINHAS.indexOf(p.linha)<0) LINHAS.push(p.linha); });
   var porId = {}; PECAS.forEach(function(p){ porId[p.id] = p; });
   var $ = function(s){ return document.querySelector(s); };
   var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function grade(p){ if(p.tam==='unico') return ['Único']; if(!p.tam) return LIVRE.slice(); var a=[]; for(var t=p.tam[0];t<=p.tam[1];t+=2) a.push(t); return a; }
-  function gradeTxt(p){ if(p.tam==='unico') return 'Tamanho único'; return p.tam ? 'Do ' + p.tam[0] + ' ao ' + p.tam[1] : 'Número a combinar com a loja'; }
+  function grade(p){ return p.tam==='unico' ? ['Único'] : (p.tam || LIVRE).slice(); }
+  function seguida(g){ return g.length>1 && g.every(function(t,i){ return typeof t==='number' && (!i || t-g[i-1]===2); }); }
+  function gradeTxt(p){ if(p.tam==='unico') return 'Tamanho único'; return !p.tam ? 'Número a combinar com a loja' : seguida(p.tam) ? 'Do ' + p.tam[0] + ' ao ' + p.tam[p.tam.length-1] : 'Tamanho ' + p.tam.join(', '); }
   function waLink(txt){ return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt); }
-  function consulta(p){ return waLink('Olá, Leidy! Quero saber o valor de: ' + p.nome); }
+  function consulta(p){ return waLink('Olá, Leidy! Quero saber o valor de: ' + cru(p.nome)); }
   function ler(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
   function gravar(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
 
@@ -491,7 +503,7 @@ em{font-style:italic}
     corAtual = b.dataset.id; $('#cor-nome').textContent = b.textContent.trim();
     if(!reduz){ brilho.classList.remove('passa'); void brilho.offsetWidth; brilho.classList.add('passa'); }
   });
-  $('#cor-separar').addEventListener('click', function(){ abreJanela(corAtual); });
+  $('#cor-separar').addEventListener('click', function(){ if(porId[corAtual]) abreJanela(corAtual); else grid.scrollIntoView(); });
 
   /* catalogo */
   var grid = $('#grid'), fl = $('#fl');
@@ -500,7 +512,7 @@ em{font-style:italic}
   PECAS.forEach(function(p){
     var c = document.createElement('article'); c.className='pc'; c.dataset.linha=p.linha; c.dataset.id=p.id;
     c.innerHTML = '<button class="foto" type="button" data-abre="' + p.id + '" aria-label="Abrir ' + p.nome + '"><img src="' + p.foto + '" alt="' + p.nome + '" loading="lazy" decoding="async" width="900" height="1200"></button>' +
-      '<div class="info"><span class="lin">' + p.linha + '</span><h3><button type="button" data-abre="' + p.id + '">' + p.nome + '</button></h3><span class="grade">' + gradeTxt(p) + '</span><span class="pre"><a href="' + consulta(p) + '" target="_blank" rel="noopener">Consulte o preço</a></span>' +
+      '<div class="info"><span class="lin">' + p.linha + '</span><h3><button type="button" data-abre="' + p.id + '">' + p.nome + '</button></h3><span class="grade">' + gradeTxt(p) + '</span><span class="pre">' + (p.preco || '<a href="' + consulta(p) + '" target="_blank" rel="noopener">Consulte o preço</a>') + '</span>' +
       '<button class="add" type="button" data-abre="' + p.id + '">Escolher tamanho</button></div>';
     grid.appendChild(c);
   });
@@ -519,10 +531,10 @@ em{font-style:italic}
   var jan = $('#janela'), atual = null, escolhido = null, q = 1, ultimoFoco = null;
   function abreJanela(id){
     var p = porId[id]; if(!p) return; atual = p; q = 1; ultimoFoco = document.activeElement;
-    $('#j-foto').src = p.foto; $('#j-foto').alt = p.nome;
-    $('#j-lin').textContent = p.linha; $('#j-nome').textContent = p.nome; $('#j-desc').textContent = p.desc;
-    $('#j-pre').innerHTML = '<a href="' + consulta(p) + '" target="_blank" rel="noopener">Consulte o preço no WhatsApp</a>';
-    $('#j-grade').textContent = (p.tam && p.tam!=='unico') ? 'Grade publicada pela loja: do ' + p.tam[0] + ' ao ' + p.tam[1] + '.' : '';
+    $('#j-foto').src = p.foto; $('#j-foto').alt = cru(p.nome);
+    $('#j-lin').textContent = p.linha; $('#j-nome').innerHTML = p.nome; $('#j-desc').textContent = p.desc;
+    $('#j-pre').innerHTML = p.preco ? p.preco : '<a href="' + consulta(p) + '" target="_blank" rel="noopener">Consulte o preço no WhatsApp</a>';
+    $('#j-grade').textContent = (p.tam && p.tam!=='unico') ? 'Grade publicada pela loja: ' + gradeTxt(p).replace(/^./, function(c){ return c.toLowerCase(); }) + '.' : '';
     var g = grade(p); escolhido = (p.tam==='unico') ? 'Único' : null;
     var et = $('#esc-tam'); et.innerHTML='';
     g.forEach(function(t){ var b=document.createElement('button'); b.type='button'; b.textContent=t; b.dataset.t=t; b.setAttribute('aria-pressed', String(String(t)===String(escolhido))); et.appendChild(b); });
@@ -558,7 +570,7 @@ em{font-style:italic}
     carrinho.forEach(function(i, n){
       var p = porId[i.id]; total += i.q;
       var li = document.createElement('li');
-      li.innerHTML = '<img src="' + p.foto + '" alt="' + p.nome + '" width="64" height="85"><div><b>' + p.nome + '</b><small>' + tamTxt(i.t).replace(/^t/,'T') + '</small><small>Valor a consultar</small></div>' +
+      li.innerHTML = '<img src="' + p.foto + '" alt="' + p.nome + '" width="64" height="85"><div><b>' + p.nome + '</b><small>' + tamTxt(i.t).replace(/^t/,'T') + '</small><small>' + (p.preco || 'Valor a consultar') + '</small></div>' +
         '<div class="ctl"><div class="qtd"><button type="button" data-m="' + n + '" data-d="-1" aria-label="Menos uma">&minus;</button><output>' + i.q + '</output><button type="button" data-m="' + n + '" data-d="1" aria-label="Mais uma">+</button></div><button type="button" class="tirar" data-tira="' + n + '">Tirar</button></div>';
       ul.appendChild(li);
     });
@@ -566,7 +578,7 @@ em{font-style:italic}
     document.querySelectorAll('[data-n]').forEach(function(el){ el.textContent = total; });
     var env = $('#sac-env');
     if(carrinho.length){
-      var linhas = carrinho.map(function(i, n){ var p = porId[i.id]; return (n+1) + '. ' + p.nome + ', ' + tamTxt(i.t) + ', ' + i.q + (i.q>1 ? ' peças' : ' peça'); });
+      var linhas = carrinho.map(function(i, n){ var p = porId[i.id]; return (n+1) + '. ' + cru(p.nome) + ', ' + tamTxt(i.t) + ', ' + i.q + (i.q>1 ? ' peças' : ' peça') + (p.preco ? ' (' + p.preco + ')' : ''); });
       env.href = waLink('Olá, Leidy! Montei este pedido pelo site:\n\n' + linhas.join('\n') + '\n\nTotal: ' + total + (total>1 ? ' peças' : ' peça') + '. Pode me dizer se tem tudo e o valor?');
       env.removeAttribute('aria-disabled');
     } else { env.href = waLink('Olá, Leidy! Cheguei pelo site de vocês.'); env.setAttribute('aria-disabled','true'); }
@@ -581,6 +593,7 @@ em{font-style:italic}
 
   var hoje = new Date().getDay(); var trH = Array.prototype.filter.call(document.querySelectorAll('#horas tr[data-dias]'), function(r){ return (' ' + r.getAttribute('data-dias') + ' ').indexOf(' ' + hoje + ' ') > -1; })[0]; if(trH) trH.className = 'hoje';
   pintaCarrinho();
+  }
 })();
 </script>
 <script>(function(){var vs=[].slice.call(document.querySelectorAll('video[data-auto]'));function toca(v){v.muted=true;if(v.dataset.poster&&!v.poster)v.poster=v.dataset.poster;if(v.preload!=='auto')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}function para(v){if(!v.paused)v.pause()}if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)toca(e.target);else para(e.target)})},{rootMargin:'600px 0px',threshold:0});vs.forEach(function(v){io.observe(v)})}else vs.forEach(toca);document.addEventListener('touchstart',function(){vs.forEach(function(v){var r=v.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200)toca(v)})},{once:true,passive:true})})()</script>
