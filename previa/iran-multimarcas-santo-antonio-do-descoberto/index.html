@@ -213,6 +213,7 @@ fieldset{border:0}legend{font-weight:600;margin-bottom:8px}
 
 <script>
 (function(){
+var CATALOGO_URL = 'catalogo.csv';
 var WA='5561985560137',CH='iran-carrinho',R=['P','M','G','GG'],C=['36','38','40','42','44','46'],U=['Único'];
 var L=['Country','Feminino','Masculino','Fitness','Perfumes'];
 var P=[
@@ -249,6 +250,14 @@ var P=[
 ['perfume-asad','Perfume Asad, Lattafa','Perfumes','Eau de parfum árabe, 100 ml.',U,'R$ 230,00'],
 ['perfume-24-carat','Perfume 24 Carat Pure Gold','Perfumes','Eau de parfum árabe, 100 ml.',U]
 ].map(function(a){return{id:a[0],nome:a[1],lin:a[2],desc:a[3],tam:a[4],preco:a[5],foto:'img/'+a[0]+'.webp'}});
+/* o catalogo vem do arquivo (ou do painel da loja); se falhar, fica a lista acima */
+function limpo(t){return String(t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function leCSV(t){var ls=[],c='',l=[],q=false;t=t.replace(/^\uFEFF/,'');for(var i=0;i<t.length;i++){var x=t[i];if(q){if(x=='"'){if(t[i+1]=='"'){c+='"';i++}else q=false}else c+=x}else if(x=='"')q=true;else if(x==','){l.push(c);c=''}else if(x=='\n'||x=='\r'){if(x=='\r'&&t[i+1]=='\n')i++;l.push(c);c='';if(l.join('').trim())ls.push(l);l=[]}else c+=x}if(c||l.length){l.push(c);if(l.join('').trim())ls.push(l)}var cab=ls.shift()||[];return ls.map(function(v){var o={};cab.forEach(function(k,j){o[k.trim()]=(v[j]||'').trim()});return o})}
+function tams(t){var m=/(\d+)\s*(?:ao|a|-)\s*(\d+)/.exec(t||''),r=[];if(m){for(var n=+m[1];n<=+m[2];n+=(+m[1]%2==0&&+m[1]>=34?2:1))r.push(String(n));return r}r=(t||'').split(/[\s,;\/]+/).filter(Boolean);return !r.length||/^[uú]nico$/i.test(r.join(''))?U:r.map(limpo)}
+function pecas(t){return leCSV(t).filter(function(o){return o.nome&&o.foto&&o.status!='esgotado'&&o.status!='oculto'}).map(function(o,i){return{id:limpo(o.id||'p'+i),nome:limpo(o.nome),lin:limpo(o.linha||o.categoria||'Novidades'),desc:o.descricao||'',tam:tams(o.tamanhos),preco:limpo(o.preco||''),foto:limpo(o.foto)}})}
+fetch(CATALOGO_URL,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var n=pecas(t);if(!n.length)throw 0;return n}).catch(function(){return P}).then(monta);
+function monta(P){
+P.forEach(function(p){if(L.indexOf(p.lin)<0)L.push(p.lin)});L=L.filter(function(l){return P.some(function(p){return p.lin==l})});
 var M={};P.forEach(function(p){M[p.id]=p});
 function $(s){return document.querySelector(s)}function $$(s){return[].slice.call(document.querySelectorAll(s))}
 var calma=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -257,6 +266,7 @@ function preco(p){return p.preco?'<b>'+p.preco+'</b>':'<a target="_blank" rel="n
 
 /* lampadas */
 var H=[['Country','camiseta-ariat'],['Feminino','vestido-vermelho'],['Masculino','polo-bege'],['Fitness','conjunto-top-ziper']];
+H=H.map(function(h){if(M[h[1]])return h;var p=P.filter(function(p){return p.lin==h[0]})[0];return p&&[h[0],p.id]}).filter(Boolean);
 H.forEach(function(h,i){var b=document.createElement('button');b.type='button';b.className='ponto';b.dataset.l=h[0];b.setAttribute('aria-label','Ver coleção '+h[0]);
 b.innerHTML='<span class="lamp"><i></i><svg viewBox="0 0 64 82" aria-hidden="true"><defs><radialGradient id="g'+i+'"><stop offset="0" stop-color="#FFC65C" stop-opacity=".6"/><stop offset="1" stop-color="#FFC65C" stop-opacity="0"/></radialGradient></defs><circle class="halo" cx="32" cy="48" r="74" fill="url(#g'+i+')"/><rect x="25" y="0" width="14" height="17" rx="2" fill="#0a0908" stroke="#4a4540"/><circle class="vidro" cx="32" cy="48" r="31"/><path class="fio" d="M29 17v22l-6 15 6-10 3 12 3-12 6 10-6-15V17"/></svg></span><span class="quadro"><img src="'+M[h[1]].foto+'" alt="'+M[h[1]].nome+'" width="720" height="960"'+(i<2?' fetchpriority="high"':'')+'></span><span class="nome">'+h[0]+' <small>'+P.filter(function(p){return p.lin==h[0]}).length+' peças</small></span>';
 $('#varal').appendChild(b);
@@ -265,13 +275,13 @@ b.addEventListener('click',function(){var l=b.querySelector('.lamp');l.classList
 
 /* colecoes */
 ['Tudo'].concat(L).forEach(function(l){var b=document.createElement('button');b.type='button';b.dataset.l=l;b.setAttribute('aria-pressed',l=='Tudo');b.innerHTML=l+'<small>'+P.filter(function(p){return l=='Tudo'||p.lin==l}).length+'</small>';b.onclick=function(){filtra(l)};$('#fl').appendChild(b)});
-var topo=H.map(function(h){return h[1]}),porL=L.map(function(l){var a=P.filter(function(p){return p.lin==l&&topo.indexOf(p.id)<0});P.forEach(function(p){if(p.lin==l&&topo.indexOf(p.id)>=0)a.splice(3,0,p)});return a}),ordem=[];for(var i=0;i<12;i++)porL.forEach(function(a){if(a[i])ordem.push(a[i])});
+var topo=H.map(function(h){return h[1]}),porL=L.map(function(l){var a=P.filter(function(p){return p.lin==l&&topo.indexOf(p.id)<0});P.forEach(function(p){if(p.lin==l&&topo.indexOf(p.id)>=0)a.splice(3,0,p)});return a}),ordem=[];for(var i=0;i<P.length;i++)porL.forEach(function(a){if(a[i])ordem.push(a[i])});
 ordem.forEach(function(p){var a=document.createElement('article');a.className='pc';a.dataset.l=p.lin;a.innerHTML='<button class="foto" type="button" data-p="'+p.id+'" aria-label="Ver '+p.nome+'"><img src="'+p.foto+'" alt="'+p.nome+'" width="720" height="960" loading="lazy" decoding="async"></button><h3><button type="button" data-p="'+p.id+'">'+p.nome+'</button></h3><p class="pre">'+preco(p)+'</p><button class="add" type="button" data-p="'+p.id+'">'+(p.tam===U?'Escolher':'Escolher tamanho')+'</button>';$('#grid').appendChild(a)});
 function filtra(l){$$('#fl button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==l)});$$('.pc').forEach(function(a){a.hidden=!(l=='Tudo'||a.dataset.l==l)})}
 
 /* peca */
 var at,esc,q,foco,jan=$('#jan');
-function abre(p){at=p;q=1;esc=p.tam===U?'Único':null;foco=document.activeElement;$('#jf').src=p.foto;$('#jf').alt=p.nome;$('#jn').textContent=p.nome;$('#jd').textContent=p.desc;$('#jp').innerHTML=preco(p);$('#jq').textContent=1;$('#ja').textContent='';
+function abre(p){at=p;q=1;esc=p.tam===U?'Único':null;foco=document.activeElement;$('#jf').src=p.foto;$('#jf').alt=p.nome;$('#jn').innerHTML=p.nome;$('#jd').textContent=p.desc;$('#jp').innerHTML=preco(p);$('#jq').textContent=1;$('#ja').textContent='';
 $('#jo').textContent=p.tam===U?'':'Marque o que você usa. A loja confirma se tem na resposta.';$('#jt').innerHTML=p.tam.map(function(t){return'<button type="button" data-t="'+t+'" aria-pressed="'+(t==esc)+'">'+t+'</button>'}).join('');
 jan.classList.add('on');jan.setAttribute('aria-hidden','false');jan.querySelector('.cx').scrollTop=0;document.body.style.overflow='hidden';setTimeout(function(){jan.querySelector('.fx').focus()},60)}
 function fechaJ(){jan.classList.remove('on');jan.setAttribute('aria-hidden','true');document.body.style.overflow='';if(foco)foco.focus({preventScroll:true})}
@@ -292,6 +302,7 @@ $$('[data-n]').forEach(function(b){b.textContent=n});
 $('#env').href=car.length?wa('Olá! Montei este pedido no site da Iran Multimarcas:\n\n'+car.map(function(i){return i.q+'x '+M[i.id].nome+' ('+tt(i.t)+')'}).join('\n')+'\n\nTem tudo? Qual fica o valor?'):wa('Olá! Estou no site da Iran Multimarcas e quero ajuda pra escolher.')}
 $('#its').addEventListener('click',function(e){var a=e.target.closest('[data-k]'),x=e.target.closest('[data-x]');if(a){var i=car[+a.dataset.k];i.q=Math.max(1,Math.min(20,i.q+ +a.dataset.d))}else if(x)car.splice(+x.dataset.x,1);else return;pinta()});
 pinta();
+}
 })();
 </script>
 </body>
