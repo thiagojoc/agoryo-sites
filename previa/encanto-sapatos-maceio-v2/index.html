@@ -60,7 +60,7 @@ h1,h2,h3,h4{font-family:var(--t);font-weight:400;text-wrap:balance}
 .dizer .l>span{display:block;transform:translateY(118%);animation:sobe 1.1s var(--sai) forwards;animation-delay:calc(var(--e) + var(--i)*.09s)}
 .hero{--e:1.55s}.visto .hero{--e:.1s}
 @keyframes sobe{to{transform:none}}
-.pe-sap{position:absolute;left:50%;top:59%;width:min(116vw,60svh);transform:translate(-50%,-50%)}
+.pe-sap{position:absolute;left:50%;top:59%;width:min(91vw,60svh);transform:translate(-50%,-50%)}
 .pe-sap .entra{animation:pousa 1.5s var(--e) var(--sai) backwards}
 .pe-sap img{width:100%;height:auto;position:relative}
 .pe-sap .sombra{position:absolute;left:8%;right:2%;bottom:-3%;height:42%;transform:rotate(27deg);border-radius:50%;background:radial-gradient(closest-side,rgba(20,0,6,.5),rgba(20,0,6,0))}
@@ -77,18 +77,16 @@ h1,h2,h3,h4{font-family:var(--t);font-weight:400;text-wrap:balance}
 .cores i::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1.5px solid currentColor;transform:scale(.7);opacity:0;transition:transform .4s var(--sai),opacity .3s}
 .cores [aria-pressed=true] i::after{transform:none;opacity:1}
 
-/* o laco: duas mules entram com a rolagem */
-.laco{height:210vh;height:210svh;position:relative}
-.laco .fixo{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.laco img{position:absolute;will-change:transform}
-.laco .dour{width:min(80vw,46svh);right:-13vw;top:0;filter:drop-shadow(-10px 22px 22px rgba(60,20,30,.22))}
-.laco .cara{width:min(66vw,37svh);left:-15vw;bottom:-4%;filter:drop-shadow(12px 20px 22px rgba(60,20,30,.24))}
-.laco .cara>*{width:100%}
-.laco .tx{position:absolute;left:var(--m);top:clamp(96px,17svh,170px);width:46vw}
-.laco h2{font-size:clamp(34px,min(11.6vw,6.2svh),72px);line-height:1;letter-spacing:-.02em}
-.laco .pd{position:absolute;right:var(--m);bottom:104px;width:44vw;display:grid;gap:16px;justify-items:start}
-.laco .pd p{color:var(--cinza);line-height:1.45}
-.link{font-weight:600;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/100% 1.5px no-repeat;text-align:left}
+/* o laco: a peca aparece inteira, nunca encosta na borda da tela */
+.laco{height:180vh;height:180svh;position:relative}
+.laco .fixo{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;overflow:hidden;padding:84px var(--m) 0}
+.laco h2{font-size:clamp(34px,min(12vw,6.4svh),72px);line-height:1;letter-spacing:-.02em}
+.laco .dour{width:min(100%,42svh);aspect-ratio:3/2;margin:16px 0 0 auto;overflow:hidden;background:#A79C92;will-change:clip-path}
+.laco video{width:100%;height:100%;object-fit:cover}
+.laco .cara{position:absolute;left:calc(var(--m) + 6px);bottom:26px;height:min(41svh,calc(100svh - 400px));height:min(37svh,calc(100svh - 190px - 34svh));width:auto;max-width:none;will-change:transform;filter:drop-shadow(10px 18px 18px rgba(60,20,30,.24))}
+.laco .pd{position:absolute;right:var(--m);bottom:96px;width:41vw;display:grid;gap:12px;justify-items:start}
+.laco .pd p{color:var(--cinza);line-height:1.4}
+.link{white-space:nowrap;font-weight:600;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 9px)/100% 1.5px no-repeat;text-align:left}
 
 /* pares */
 .pares{padding:clamp(56px,10vw,120px) 0 clamp(80px,12vw,150px)}
@@ -103,7 +101,7 @@ h1,h2,h3,h4{font-family:var(--t);font-weight:400;text-wrap:balance}
 .pc .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--sai)}
 .pc h3{font-size:18px;line-height:1.2;margin:13px 4px 3px}
 .pc .pr{margin:0 4px;font-size:15px;color:var(--cinza)}
-.mais{position:absolute;right:0;bottom:0;width:44px;height:44px;display:grid;place-items:center;background:#fff;color:var(--vinho)}
+.mais{float:right;width:44px;height:44px;margin:4px -8px 0 0;display:grid;place-items:center;color:var(--vinho);cursor:pointer}
 .mais svg{width:17px;height:17px}
 .js .pc.rv .im{clip-path:inset(100% 0 0 0);transition:clip-path 1.1s var(--d,0s) var(--sai)}
 .js .pc.rv .im img{transform:scale(1.22)}
@@ -180,14 +178,16 @@ body.tem:not(.no-hero) .carfix{transform:none;visibility:visible}
 .voa{position:fixed;left:0;top:0;z-index:90;width:48px;height:60px;overflow:hidden;pointer-events:none}
 .voa img{width:100%;height:100%;object-fit:cover}
 
+@media(max-width:380px){.laco .pd{font-size:15px}.laco .cara{left:12px}}
 @media(min-width:900px){
 .topo nav{display:flex;gap:36px}.topo nav a{text-decoration:none;font-weight:500}
 .dizer{font-size:min(8vw,17svh);top:50%;transform:translateY(-54%);right:auto}
-.pe-sap{left:71%;top:51%;width:min(56vw,96svh)}
+.pe-sap{left:71%;top:51%;width:min(50vw,92svh)}
 .barra{justify-content:flex-start;gap:26px;bottom:44px}.barra .cores{order:2}
-.laco .tx{top:20svh;width:40vw}.laco h2{font-size:min(6.4vw,13svh)}
-.laco .dour{width:min(32vw,58svh);right:3vw}.laco .cara{width:min(29vw,54svh);left:41vw;bottom:-10%}
-.laco .pd{right:auto;left:var(--m);bottom:70px;width:23vw}
+.laco .fixo{padding:0}.laco .tx{position:absolute;left:var(--m);top:20svh}.laco h2{font-size:min(5.6vw,13svh)}
+.laco .dour{position:absolute;right:var(--m);top:50%;margin:-11vw 0 0;width:33vw}
+.laco .cara{left:38.5vw;bottom:auto;top:16svh;height:72svh}
+.laco .pd{right:auto;left:var(--m);bottom:70px;width:24vw}
 #grid{grid-template-columns:repeat(4,1fr);gap:56px 20px;padding:0 var(--m)}
 .pc h3{font-size:21px;margin-inline:0}.pc .pr{margin-inline:0}
 .loja .quadro{inset:0 0 0 50%}.loja .quadro::after{display:none}
@@ -216,11 +216,11 @@ body.tem:not(.no-hero) .carfix{transform:none;visibility:visible}
 <section class="hero" id="hero" aria-label="Encanto Sapatos">
  <div class="cena c1 on">
   <h1 class="dizer"><span class="l" style="--i:0"><span>Encanto</span></span><span class="l" style="--i:1"><span>aos seus pés</span></span></h1>
-  <div class="pe-sap"><div class="entra"><span class="sombra"></span><img src="img/leticia-clara.webp" width="944" height="790" alt="Rasteira Letícia clara, com fivela dourada" fetchpriority="high"></div></div>
+  <div class="pe-sap"><div class="entra"><span class="sombra"></span><img src="img/leticia-clara.webp" width="956" height="802" alt="Rasteira Letícia clara, com fivela dourada" fetchpriority="high"></div></div>
  </div>
  <div class="cena c2">
   <div class="dizer" aria-hidden="true"><span class="l" style="--i:0"><span>Encanto</span></span><span class="l" style="--i:1"><span>aos seus pés</span></span></div>
-  <div class="pe-sap"><div class="entra"><span class="sombra"></span><img src="img/leticia-escura.webp" width="750" height="643" alt="Rasteira Letícia escura, com fivela dourada" decoding="async"></div></div>
+  <div class="pe-sap"><div class="entra"><span class="sombra"></span><img src="img/leticia-escura.webp" width="762" height="655" alt="Rasteira Letícia escura, com fivela dourada" decoding="async"></div></div>
  </div>
  <div class="barra" id="barra">
   <div class="cores" role="group" aria-label="Cor da Rasteira Letícia"><button type="button" aria-pressed="true" aria-label="Clara"><i style="background:#E4DCD2"></i></button><button type="button" aria-pressed="false" aria-label="Escura"><i style="background:#7A2A22"></i></button></div>
@@ -230,9 +230,9 @@ body.tem:not(.no-hero) .carfix{transform:none;visibility:visible}
 
 <section class="laco" id="laco" aria-label="Mule com laço">
  <div class="fixo">
-  <img class="dour" src="img/mule-dourada.webp" width="579" height="736" alt="Mule dourada com laço" loading="lazy" decoding="async">
-  <img class="cara" src="img/mule-caramelo.webp" width="525" height="859" alt="Mule caramelo com laço" loading="lazy" decoding="async">
-  <div class="tx"><h2>Um laço, dois jeitos</h2></div>
+  <div class="tx"><h2>Um laço,<br>dois jeitos</h2></div>
+  <div class="dour"><video src="video/mule-dourada.mp4" data-poster="img/mule-dourada-video.jpg" data-auto muted loop playsinline preload="none" aria-label="Mule dourada com laço, inteira, na mão da loja"></video></div>
+  <img class="cara" src="img/mule-caramelo.webp" width="537" height="871" alt="Mule caramelo com laço" loading="lazy" decoding="async">
   <div class="pd"><p>Mule com laço, em caramelo e em dourado.</p><button type="button" class="link" id="quero-mule">Escolher meu número</button></div>
  </div>
 </section>
@@ -299,18 +299,18 @@ body.tem:not(.no-hero) .carfix{transform:none;visibility:visible}
  var CATALOGO_RESERVA=`nome,categoria,linha,descricao,preco,tamanhos,foto,fonte,status
 Rasteira Letícia,Rasteira,Rasteiras,"Entre dedos com fivela dourada em gota e tira no calcanhar. Em caramelo, off-white e dourado.",,,img/leticia-cartao.jpg,https://www.instagram.com/reel/DgxwpNQttmv/,disponivel
 Mule com laço,Mule,Conforto,"Laço na frente, em caramelo e em dourado. Saiu no post Conforto que amamos.",,,img/mule-cartao.jpg,https://www.instagram.com/reel/Dg_QC8bByyT/,disponivel
-Rasteira de festa prata,Rasteira,Rasteiras,"Prata, com pedras grandes que brilham na tira.",,,img/rasteira-festa-prata.jpg,https://www.instagram.com/reel/Dg-_envhvKY/,disponivel
-Rasteira Lina,Rasteira,Rasteiras,Tiras finas com brilho sobre o solado caramelo.,,,img/rasteira-lina.jpg,https://www.instagram.com/reel/DgshslFt7k9/,disponivel
+Rasteira de festa prata,Rasteira,Rasteiras,"Prata, com pedras grandes que brilham na tira.",,,img/rasteira-festa-prata.jpg,https://www.instagram.com/reel/Dg-_envhvKY/,oculto
+Rasteira Lina,Rasteira,Rasteiras,Tiras finas com brilho sobre o solado caramelo.,,,img/rasteira-lina.jpg,https://www.instagram.com/reel/DgshslFt7k9/,oculto
 Sandália de pedras,Saltinho,Saltos,"Entre dedos com pedras e saltinho, em dourado e em off-white. Acabou de chegar.",,,img/sandalia-pedras.jpg,https://www.instagram.com/reel/DhTYO5UtF29/,disponivel
-Clássica dourada,Rasteira,Conforto,"Tira larga dourada, sem fivela, do jeito que combina com tudo.","R$ 99,90",,img/classica.jpg,https://www.instagram.com/p/DhQs_hntmWL/,disponivel
+Clássica dourada,Rasteira,Conforto,"Tira larga dourada, sem fivela, do jeito que combina com tudo.","R$ 99,90",,img/classica.jpg,https://www.instagram.com/p/DhQs_hntmWL/,oculto
 Saltinho Brilho,Salto bloco,Saltos,Salto bloco baixo com tiras cheias de brilho.,,,img/saltinho-brilho.jpg,https://www.instagram.com/reel/Dg2urWptH4g/,disponivel
-Rasteira de dedo acolchoada,Rasteira de dedo,Conforto,"Palmilha acolchoada e tira com brilho, em caramelo e off-white. A reposição mais esperada.",R$ 90,,img/rasteira-dedo.jpg,https://www.instagram.com/reel/Dg-fn68tM1H/,disponivel
+Rasteira de dedo acolchoada,Rasteira de dedo,Conforto,"Palmilha acolchoada e tira com brilho, em caramelo e off-white. A reposição mais esperada.",R$ 90,,img/rasteira-dedo.jpg,https://www.instagram.com/reel/Dg-fn68tM1H/,oculto
 Plataforma dourada,Plataforma,Saltos,Plataforma metalizada com fivela dourada em gota.,,,img/plataforma-dourada.jpg,https://www.instagram.com/reel/DgvQucHNQpy/,disponivel
-Rasteira dourada com tachas,Rasteira,Rasteiras,"Dourada, com tiras cruzadas e tachas no contorno. Acabou de chegar.",R$ 130,,img/rasteira-tachas.jpg,https://www.instagram.com/p/DhTNVwIt45z/,disponivel
+Rasteira dourada com tachas,Rasteira,Rasteiras,"Dourada, com tiras cruzadas e tachas no contorno. Acabou de chegar.",R$ 130,,img/rasteira-tachas.jpg,https://www.instagram.com/p/DhTNVwIt45z/,oculto
 Rasteira festa,Rasteira,Rasteiras,Tiras finas com brilho e amarração no tornozelo.,,,img/rasteira-festa.jpg,https://www.instagram.com/reel/DguruRANoy0/,disponivel
 Salto bloco dourado,Salto bloco,Saltos,"Dourado, com tira no tornozelo e salto bloco. Faz parte do combo de festa.",,,img/salto-bloco.jpg,https://www.instagram.com/reel/DhBflD_t3MT/,disponivel
 Combo bolsa e plataforma,Combo,Bolsas e combos,Bolsa baguete dourada com alça de corrente e a plataforma metalizada.,,,img/combo-bolsa-plataforma.jpg,https://www.instagram.com/reel/DgvQucHNQpy/,disponivel
-Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de mão e zíper duplo. Saiu no post Combo festa.",,,img/bolsa-trancada.jpg,https://www.instagram.com/p/DhVjEO5NVSc/,disponivel`;
+Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de mão e zíper duplo. Saiu no post Combo festa.",,,img/bolsa-trancada.jpg,https://www.instagram.com/p/DhVjEO5NVSc/,oculto`;
 
  var wa=function(t){return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(t)};
  var waPreco=function(n){return wa('Olá, Encanto! Vi o modelo '+n+' no site. Qual o valor e tem no meu número?')};
@@ -352,7 +352,7 @@ Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de m�
    var esg=norm(p.status)==='esgotado';if(!esg)LISTA.push(p);
    var el=document.createElement('article');
    el.className='pc rv';el.style.setProperty('--d',((i%4)*0.07)+'s');el.dataset.id=id;el.dataset.linhas=linhasDe(p).join('|');
-   el.innerHTML='<div class="im" role="button" tabindex="0" aria-label="Escolher '+esc(p.nome)+'">'+(p.foto?'<img loading="lazy" decoding="async" src="'+esc(p.foto)+'" alt="" width="720" height="900">':'')+(esg?'':'<span class="mais" aria-hidden="true">'+icoMais+'</span>')+'</div>'+
+   el.innerHTML='<div class="im" role="button" tabindex="0" aria-label="Escolher '+esc(p.nome)+'">'+(p.foto?'<img loading="lazy" decoding="async" src="'+esc(p.foto)+'" alt="" width="720" height="900">':'')+'</div>'+(esg?'':'<span class="mais" aria-hidden="true">'+icoMais+'</span>')+
     '<h3>'+esc(p.nome)+'</h3><p class="pr">'+(esg?'Esgotado':p.preco?esc(p.preco):'Preço no WhatsApp')+'</p>';
    grid.appendChild(el);
   });
@@ -428,7 +428,7 @@ Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de m�
   if(ja)ja.qtd=Math.min(10,ja.qtd+q);else carrinho.push({id:p.id,nome:p.nome,tamanho:tam,qtd:q,preco:p.preco||'',foto:p.foto});
   salvar();fecha();voa(p);
  };
- grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b){origem=b.closest('.pc');return escolher(b.dataset.add)}var v=e.target.closest('.im,h3');var c=v&&v.closest('.pc');if(c){origem=c;escolher(c.dataset.id)}});
+ grid.addEventListener('click',function(e){if(e.target.closest('a'))return;var b=e.target.closest('[data-add]');if(b){origem=b.closest('.pc');return escolher(b.dataset.add)}var v=e.target.closest('.im,h3,.pr,.mais');var c=v&&v.closest('.pc');if(c){origem=c;escolher(c.dataset.id)}});
  grid.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('im')){e.preventDefault();var c=e.target.closest('.pc');origem=c;escolher(c.dataset.id)}});
  document.querySelectorAll('[data-abre-sacola]').forEach(function(b){b.onclick=function(){abre(carEl)}});
 
@@ -516,16 +516,16 @@ Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de m�
 
  // rolagem: so transform e clip-path, um calculo por quadro
  var laco=$('#laco'),dour=$('.dour'),cara=$('.cara'),loja=$('#loja'),quadro=$('#quadro'),ltx=$('#loja-tx'),saps=document.querySelectorAll('.pe-sap'),ped=false;
- function lim(v){return v<0?0:v>1?1:v}function suave(t){return 1-Math.pow(1-t,3)}
+ var GIRO=innerWidth<900?16:12;function lim(v){return v<0?0:v>1?1:v}function suave(t){return 1-Math.pow(1-t,3)}
  function quadroDe(){
   ped=false;var y=scrollY,H=innerHeight,h=hero.offsetHeight;
   topo.classList.toggle('min',y>h-70);document.body.classList.toggle('no-hero',y<h*.55);
   if(R)return;
-  if(y<h)saps.forEach(function(s){s.style.transform='translate(-50%,-50%) translateY('+(-y*.22)+'px) rotate('+(-y/h*9)+'deg)'});
+  if(y<h)saps.forEach(function(s){s.style.transform='translate(-50%,-50%) translateY('+(-y*.22)+'px) rotate('+(-y/h*4)+'deg)'});
   var a=laco.getBoundingClientRect();
-  if(a.top<H&&a.bottom>0){var t=lim((H*.35-a.top)/(H*1.25)),d=suave(lim(t/.62)),c=suave(lim((t-.2)/.62));
-   dour.style.transform='translateY('+(-104*(1-d))+'%) rotate('+(10*(1-d))+'deg)';dour.style.transformOrigin='50% 0';
-   cara.style.transform='translate('+(-115*(1-c))+'%,'+(22*(1-c))+'%) rotate('+(-24*(1-c)+9)+'deg)'}
+  if(a.top<H&&a.bottom>0){var t=lim((H*.55-a.top)/(H*1.05)),d=suave(lim(t/.62)),c=suave(lim((t-.2)/.62));
+   dour.style.clipPath='inset('+(100*(1-d))+'% 0 0 0)';
+   cara.style.transform='translateY('+(9*(1-c))+'%) rotate('+(-26*(1-c)+GIRO)+'deg) scale('+(.86+.14*c)+')';cara.style.opacity=lim(c*1.6)}
   var b=loja.getBoundingClientRect();
   if(b.top<H&&b.bottom>0){var q=lim((H*.7-b.top)/(H*.95)),e=suave(q),v=(1-e);quadro.style.clipPath='inset('+(24*v)+'% '+(20*v)+'% '+(24*v)+'% '+(20*v)+'%)';
    ltx.style.opacity=lim((q-.55)/.35)}
@@ -534,7 +534,7 @@ Bolsa baú trançada,Bolsa,Bolsas e combos,"Dourada e trançada, com alça de m�
  addEventListener('scroll',pede,{passive:true});addEventListener('resize',pede);quadroDe();
  $('#quero-mule').onclick=function(){window.encantoEscolher('mule-com-laco',dour)};
  // video so perto da tela
- var v=$('video[data-auto]');if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting){if(!v.poster)v.poster=v.dataset.poster;v.muted=true;if(!R){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else v.pause()},{rootMargin:'400px 0px'}).observe(v);
+ document.querySelectorAll('video[data-auto]').forEach(function(v){if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){if(!v.poster)v.poster=v.dataset.poster;v.muted=true;if(!R){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else v.pause()},{rootMargin:'400px 0px'}).observe(v);else v.poster=v.dataset.poster});
 })();
 
 </script>
